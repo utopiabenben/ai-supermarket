@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="theme-color" content="#EAF1F8" />
+<meta name="description" content="AI 入口：先选年龄，再选家长或孩子。" />
+<title>AI 入口</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --ink:#101828;
+  --ink2:#667085;
+  --bg:#EAF1F8;
+  --panel:rgba(255,255,255,.78);
+  --line:rgba(16,24,40,.10);
+  --pick:#2563EB;
+  --go:#111827;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  min-height:100vh;
+  color:var(--ink);
+  font-family:"Outfit","Noto Sans SC",system-ui,sans-serif;
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
+
+.stage{
+  position:relative;
+  width:min(100%,440px);
+  margin:0 auto;
+  min-height:100vh;
+  overflow:hidden;
+  isolation:isolate;
+}
+.sky{
+  position:absolute;inset:0;z-index:-2;
+  background:
+    linear-gradient(165deg, #C9DDF3 0%, #EAF1F8 38%, #F5F8FC 100%);
+}
+.art{
+  position:absolute;inset:0 0 auto 0;height:52%;
+  z-index:-1;pointer-events:none;
+}
+.art svg{width:100%;height:100%;display:block}
+.floatA{animation:floatY 7s ease-in-out infinite}
+.floatB{animation:floatY 9s ease-in-out infinite reverse}
+
+.pad{
+  min-height:100vh;
+  padding:30px 22px 36px;
+  display:flex;flex-direction:column;
+}
+
+.brand{
+  font-size:clamp(40px,11vw,50px);
+  font-weight:800;
+  letter-spacing:-.05em;
+  line-height:0.95;
+  animation:rise .65s ease both;
+}
+.brand i{
+  display:block;
+  margin-top:10px;
+  font-style:normal;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.2em;
+  color:var(--ink2);
+  text-transform:uppercase;
+}
+
+.lead{
+  margin-top:26px;
+  max-width:15em;
+  animation:rise .7s .05s ease both;
+}
+.lead h1{
+  margin:0;
+  font-size:clamp(24px,6.5vw,28px);
+  font-weight:700;
+  letter-spacing:-.03em;
+  line-height:1.28;
+}
+.lead p{
+  margin:10px 0 0;
+  font-size:14px;
+  line-height:1.65;
+  color:var(--ink2);
+  font-weight:500;
+}
+
+.block{margin-top:28px;animation:rise .75s .1s ease both}
+.block.who{animation-delay:.16s}
+.label{
+  margin-bottom:10px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.18em;
+  color:var(--ink2);
+  text-transform:uppercase;
+}
+
+.ages{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+}
+.age{
+  text-align:left;
+  padding:14px 14px 12px;
+  border-radius:16px;
+  background:var(--panel);
+  border:1.5px solid transparent;
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  transition:border-color .15s ease, background .15s ease, transform .12s ease;
+}
+.age:active{transform:scale(.985)}
+.age.is-on{
+  background:#fff;
+  border-color:var(--pick);
+}
+.age b{
+  display:block;
+  font-size:15px;
+  font-weight:700;
+  letter-spacing:-.02em;
+}
+.age small{
+  display:block;
+  margin-top:4px;
+  font-size:11px;
+  color:var(--ink2);
+  font-weight:600;
+}
+
+.roles{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+}
+.role{
+  text-align:left;
+  padding:16px 14px;
+  min-height:92px;
+  border-radius:16px;
+  background:var(--panel);
+  border:1.5px solid transparent;
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  transition:border-color .15s ease, background .15s ease, transform .12s ease;
+}
+.role:active{transform:scale(.985)}
+.role.is-on{
+  background:#fff;
+  border-color:var(--pick);
+}
+.role b{
+  display:block;
+  font-size:18px;
+  font-weight:750;
+  letter-spacing:-.02em;
+}
+.role span{
+  display:block;
+  margin-top:6px;
+  font-size:12px;
+  color:var(--ink2);
+  font-weight:500;
+  line-height:1.4;
+}
+
+.go{
+  margin-top:24px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  width:100%;
+  min-height:54px;
+  border-radius:16px;
+  background:var(--go);
+  color:#F8FAFC;
+  font-size:15px;
+  font-weight:700;
+  letter-spacing:.01em;
+  transition:transform .12s ease, filter .15s ease;
+  animation:rise .8s .22s ease both;
+}
+.go:hover{filter:brightness(1.08)}
+.go:active{transform:scale(.985)}
+.go em{font-style:normal;opacity:.45}
+
+.meta{
+  margin-top:12px;
+  font-size:12.5px;
+  font-weight:600;
+  color:var(--ink2);
+  animation:rise .85s .26s ease both;
+}
+.meta strong{color:var(--ink);font-weight:750}
+
+.foot{
+  margin-top:auto;
+  padding-top:28px;
+  display:flex;gap:16px;
+  font-size:12px;font-weight:650;color:var(--ink2);
+  animation:rise .9s .3s ease both;
+}
+.foot a{border-bottom:1px solid rgba(16,24,40,.18);opacity:.75}
+.foot a:hover{opacity:1}
+
+@keyframes rise{
+  from{opacity:0;transform:translateY(12px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes floatY{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-8px)}
+}
+
+@media (min-width:900px){
+  body{
+    display:grid;place-items:center;
+    padding:28px 16px;
+    background:
+      radial-gradient(800px 480px at 15% 0%, #C9DDF3 0%, transparent 55%),
+      radial-gradient(700px 420px at 90% 20%, #DCE7F4 0%, transparent 50%),
+      #D9E3EE;
+  }
+  .stage{
+    border-radius:28px;
+    min-height:min(860px, calc(100vh - 56px));
+    box-shadow:0 24px 60px rgba(16,24,40,.12);
+  }
+}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="sky" aria-hidden="true"></div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 440 360" preserveAspectRatio="xMidYMid slice">
+      <g class="floatA" fill="#fff" opacity=".55">
+        <ellipse cx="70" cy="78" rx="48" ry="18"/>
+        <ellipse cx="98" cy="72" rx="28" ry="14"/>
+      </g>
+      <g class="floatB" fill="#fff" opacity=".4">
+        <ellipse cx="280" cy="100" rx="54" ry="18"/>
+        <ellipse cx="314" cy="94" rx="26" ry="12"/>
+      </g>
+      <circle cx="360" cy="70" r="36" fill="#F8FBFF" opacity=".65"/>
+      <path d="M0 230 C80 200 130 250 200 220 C270 190 320 245 440 210 L440 360 L0 360 Z" fill="#F5F8FC" opacity=".7"/>
+    </svg>
+  </div>
+
+  <div class="pad">
+    <div class="brand">AI 入口<i>ShareDAO</i></div>
+
+    <div class="lead">
+      <h1>先选年龄，再选身份</h1>
+      <p>家长看进度，孩子做练习。选完直接进入。</p>
+    </div>
+
+    <div class="block">
+      <div class="label">年龄</div>
+      <div class="ages" role="listbox" aria-label="孩子年龄">
+        <button class="age" type="button" data-age="k" role="option"><b>幼儿园</b><small>3–6 岁</small></button>
+        <button class="age" type="button" data-age="lo" role="option"><b>小学低段</b><small>1–2 年级</small></button>
+        <button class="age is-on" type="button" data-age="mid" role="option" aria-selected="true"><b>小学中段</b><small>3–4 年级</small></button>
+        <button class="age" type="button" data-age="hi" role="option"><b>小学高段</b><small>5–6 年级</small></button>
+      </div>
+    </div>
+
+    <div class="block who">
+      <div class="label">身份</div>
+      <div class="roles" role="listbox" aria-label="身份">
+        <button class="role is-on" type="button" data-role="parent" role="option" aria-selected="true">
+          <b>家长</b><span>看进度、确认手记</span>
+        </button>
+        <button class="role" type="button" data-role="child" role="option">
+          <b>孩子</b><span>做今天的练习</span>
+        </button>
+      </div>
+    </div>
+
+    <a class="go" id="goBtn" href="#">进入工作台 <em>→</em></a>
+    <div class="meta" id="summary">小学中段 · 家长端</div>
+
+    <div class="foot">
+      <a href="https://kid-growth-diary.app.workbuddy.host/?sharecode=2AZWTFR3DW" target="_blank" rel="noopener">云端台账</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var AGE_KEY = "ai_portal_age_v1";
+  var ROLE_KEY = "ai_portal_role_v1";
+  var routes = {
+    k: {
+      label: "幼儿园",
+      parent: "./儿童成长工作台-mvp/ages/kindergarten/index.html",
+      child: "./儿童成长工作台-mvp/ages/kindergarten/index.html"
+    },
+    lo: {
+      label: "小学低段",
+      parent: "./儿童成长工作台-mvp/parent/index.html",
+      child: "./儿童成长工作台-mvp/child/index.html"
+    },
+    mid: {
+      label: "小学中段",
+      parent: "./儿童成长工作台-mvp/parent/index.html",
+      child: "./儿童成长工作台-mvp/child/index.html"
+    },
+    hi: {
+      label: "小学高段",
+      parent: "./儿童成长工作台-mvp/parent/index.html",
+      child: "./legacy-marketplace.html"
+    }
+  };
+
+  var age = "mid";
+  var role = "parent";
+  var goBtn = document.getElementById("goBtn");
+  var summary = document.getElementById("summary");
+
+  function sync(){
+    document.querySelectorAll("[data-age]").forEach(function(el){
+      var on = el.getAttribute("data-age") === age;
+      el.classList.toggle("is-on", on);
+      el.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    document.querySelectorAll("[data-role]").forEach(function(el){
+      var on = el.getAttribute("data-role") === role;
+      el.classList.toggle("is-on", on);
+      el.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    var conf = routes[age] || routes.mid;
+    goBtn.href = role === "child" ? conf.child : conf.parent;
+    summary.innerHTML = "<strong>" + conf.label + "</strong> · " + (role === "child" ? "孩子端" : "家长端");
+    try{
+      localStorage.setItem(AGE_KEY, age);
+      localStorage.setItem(ROLE_KEY, role);
+    }catch(e){}
+  }
+
+  document.querySelectorAll("[data-age]").forEach(function(el){
+    el.addEventListener("click", function(){ age = el.getAttribute("data-age"); sync(); });
+  });
+  document.querySelectorAll("[data-role]").forEach(function(el){
+    el.addEventListener("click", function(){ role = el.getAttribute("data-role"); sync(); });
+  });
+
+  try{
+    var sa = localStorage.getItem(AGE_KEY);
+    var sr = localStorage.getItem(ROLE_KEY);
+    if(routes[sa]) age = sa;
+    if(sr === "parent" || sr === "child") role = sr;
+  }catch(e){}
+  sync();
+})();
+</script>
+</body>
+</html>

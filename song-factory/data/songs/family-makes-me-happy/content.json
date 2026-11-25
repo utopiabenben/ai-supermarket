@@ -1,0 +1,1515 @@
+{
+  "meta": {
+    "id": "family-makes-me-happy",
+    "titleEn": "Family Makes Me Happy",
+    "titleZh": "快乐的一家",
+    "badge": "SONG 01",
+    "titlePage": "Family Makes Me Happy · 快乐的一家",
+    "cover": "assets/cover.png",
+    "song": "assets/song.m4a",
+    "backing": "assets/backing.m4a",
+    "backingMode": "karaoke",
+    "createdAt": "2026-11-17T09:51:14.529134+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "My family is happy, come and see,",
+      "zh": "我的家很快乐，快来看看吧，",
+      "keys": [
+        "family",
+        "happy"
+      ]
+    },
+    {
+      "en": "My mother and father take care of me.",
+      "zh": "爸爸妈妈把我照顾得好好的。",
+      "keys": [
+        "mother",
+        "father",
+        "take"
+      ]
+    },
+    {
+      "en": "My mum says hello, my dad says hi,",
+      "zh": "妈妈说「你好」，爸爸说「嗨」，",
+      "keys": [
+        "mum",
+        "says",
+        "hello"
+      ]
+    },
+    {
+      "en": "My sister and brother wave to the sky.",
+      "zh": "兄弟姐妹朝着天空挥挥手。",
+      "keys": [
+        "sister",
+        "brother",
+        "wave"
+      ]
+    },
+    {
+      "en": "Come along, come along, gather near,",
+      "zh": "来吧来吧，大家聚过来，",
+      "keys": [
+        "along",
+        "gather",
+        "near"
+      ]
+    },
+    {
+      "en": "There's a place for everyone right here.",
+      "zh": "这里人人都有位置。",
+      "keys": [
+        "there's",
+        "place",
+        "everyone"
+      ]
+    },
+    {
+      "en": "Laugh together, sing together all day long,",
+      "zh": "整天一起笑、一起唱，",
+      "keys": [
+        "laugh",
+        "together",
+        "sing"
+      ]
+    },
+    {
+      "en": "Family makes a happy little song.",
+      "zh": "家庭奏出快乐的小曲。",
+      "keys": [
+        "family",
+        "makes",
+        "happy"
+      ]
+    },
+    {
+      "en": "My grandpa tells stories, my grandma sings,",
+      "zh": "爷爷讲故事，奶奶唱着歌，",
+      "keys": [
+        "grandpa",
+        "tells",
+        "stories"
+      ]
+    },
+    {
+      "en": "My grandfather smiles at the wonderful things.",
+      "zh": "祖父对着这些美好的事微笑。",
+      "keys": [
+        "grandfather",
+        "smiles",
+        "wonderful"
+      ]
+    },
+    {
+      "en": "My grandmother dances, my uncle says,",
+      "zh": "祖母跳起舞，叔叔开口说，",
+      "keys": [
+        "grandmother",
+        "dances",
+        "uncle"
+      ]
+    },
+    {
+      "en": "Let's have some fun on our family days!",
+      "zh": "家庭相聚的日子，一起玩个痛快！",
+      "keys": [
+        "let's",
+        "have",
+        "some"
+      ]
+    },
+    {
+      "en": "Come along, come along, gather near,",
+      "zh": "来吧来吧，大家聚过来，",
+      "keys": [
+        "along",
+        "gather",
+        "near"
+      ]
+    },
+    {
+      "en": "There's a place for everyone right here.",
+      "zh": "这里人人都有位置。",
+      "keys": [
+        "there's",
+        "place",
+        "everyone"
+      ]
+    },
+    {
+      "en": "Laugh together, sing together all day long,",
+      "zh": "整天一起笑、一起唱，",
+      "keys": [
+        "laugh",
+        "together",
+        "sing"
+      ]
+    },
+    {
+      "en": "Family makes a happy little song.",
+      "zh": "家庭奏出快乐的小曲。",
+      "keys": [
+        "family",
+        "makes",
+        "happy"
+      ]
+    },
+    {
+      "en": "We set the table, pass the peas,",
+      "zh": "我们摆好桌子，把豌豆传一传，",
+      "keys": [
+        "set",
+        "table",
+        "pass"
+      ]
+    },
+    {
+      "en": "Tell our favorite jokes with ease,",
+      "zh": "轻松讲起最爱的笑话，",
+      "keys": [
+        "tell",
+        "favorite",
+        "jokes"
+      ]
+    },
+    {
+      "en": "Cousins come and join the game,",
+      "zh": "表亲们也来加入游戏，",
+      "keys": [
+        "cousins",
+        "join",
+        "game"
+      ]
+    },
+    {
+      "en": "Every visit feels the same.",
+      "zh": "每次相聚感觉都一样好。",
+      "keys": [
+        "every",
+        "visit",
+        "feels"
+      ]
+    },
+    {
+      "en": "Big ones, little ones side by side,",
+      "zh": "大的小的肩并肩，",
+      "keys": [
+        "big",
+        "ones",
+        "little"
+      ]
+    },
+    {
+      "en": "Every hand is welcome in the circle wide.",
+      "zh": "圆圈里欢迎每一双手。",
+      "keys": [
+        "every",
+        "hand",
+        "welcome"
+      ]
+    },
+    {
+      "en": "If you're near or far away,",
+      "zh": "无论你在近处还是远方，",
+      "keys": [
+        "you're",
+        "near",
+        "far"
+      ]
+    },
+    {
+      "en": "You're in our hearts on family day.",
+      "zh": "家庭日你都在我们心里。",
+      "keys": [
+        "you're",
+        "hearts",
+        "family"
+      ]
+    },
+    {
+      "en": "Come along, come along, gather near,",
+      "zh": "来吧来吧，大家聚过来，",
+      "keys": [
+        "along",
+        "gather",
+        "near"
+      ]
+    },
+    {
+      "en": "There's a place for everyone right here.",
+      "zh": "这里人人都有位置。",
+      "keys": [
+        "there's",
+        "place",
+        "everyone"
+      ]
+    },
+    {
+      "en": "Laugh together, sing together all day long,",
+      "zh": "整天一起笑、一起唱，",
+      "keys": [
+        "laugh",
+        "together",
+        "sing"
+      ]
+    },
+    {
+      "en": "Family makes a happy little song.",
+      "zh": "家庭奏出快乐的小曲。",
+      "keys": [
+        "family",
+        "makes",
+        "happy"
+      ]
+    },
+    {
+      "en": "My family is happy, come and see,",
+      "zh": "我的家很快乐，快来看看吧，",
+      "keys": [
+        "family",
+        "happy"
+      ]
+    },
+    {
+      "en": "There's love for you and love for me.",
+      "zh": "有给你的爱，也有给我的爱。",
+      "keys": [
+        "there's",
+        "love"
+      ]
+    }
+  ],
+  "sung": [
+    {
+      "time": 8.02,
+      "en": "My family is happy, come and see,",
+      "zh": "我的家很快乐，快来看看吧，",
+      "words": [
+        {
+          "t": 8.02,
+          "e": 9.22,
+          "text": "My"
+        },
+        {
+          "t": 9.22,
+          "e": 10.42,
+          "text": "family"
+        },
+        {
+          "t": 10.42,
+          "e": 11.04,
+          "text": "is"
+        },
+        {
+          "t": 11.04,
+          "e": 11.46,
+          "text": "happy,"
+        },
+        {
+          "t": 11.46,
+          "e": 12.62,
+          "text": "come"
+        },
+        {
+          "t": 12.62,
+          "e": 13.24,
+          "text": "and"
+        },
+        {
+          "t": 13.24,
+          "e": 13.68,
+          "text": "see,"
+        }
+      ]
+    },
+    {
+      "time": 13.68,
+      "en": "My mother and father take care of me.",
+      "zh": "爸爸妈妈把我照顾得好好的。",
+      "words": [
+        {
+          "t": 13.68,
+          "e": 14.64,
+          "text": "My"
+        },
+        {
+          "t": 14.64,
+          "e": 15.22,
+          "text": "mother"
+        },
+        {
+          "t": 15.22,
+          "e": 15.78,
+          "text": "and"
+        },
+        {
+          "t": 15.78,
+          "e": 16.4,
+          "text": "father"
+        },
+        {
+          "t": 16.4,
+          "e": 17.02,
+          "text": "take"
+        },
+        {
+          "t": 17.02,
+          "e": 17.56,
+          "text": "care"
+        },
+        {
+          "t": 17.56,
+          "e": 18.08,
+          "text": "of"
+        },
+        {
+          "t": 18.08,
+          "e": 18.42,
+          "text": "me."
+        }
+      ]
+    },
+    {
+      "time": 18.42,
+      "en": "My mum says hello, my dad says hi,",
+      "zh": "妈妈说「你好」，爸爸说「嗨」，",
+      "words": [
+        {
+          "t": 18.42,
+          "e": 19.46,
+          "text": "My"
+        },
+        {
+          "t": 19.46,
+          "e": 19.86,
+          "text": "mum"
+        },
+        {
+          "t": 19.7,
+          "e": 20.12,
+          "text": "says"
+        },
+        {
+          "t": 20.12,
+          "e": 20.76,
+          "text": "hello,"
+        },
+        {
+          "t": 20.76,
+          "e": 21.78,
+          "text": "my"
+        },
+        {
+          "t": 21.78,
+          "e": 22.18,
+          "text": "dad"
+        },
+        {
+          "t": 22.18,
+          "e": 22.7,
+          "text": "says"
+        },
+        {
+          "t": 22.7,
+          "e": 23.34,
+          "text": "hi,"
+        }
+      ]
+    },
+    {
+      "time": 23.34,
+      "en": "My sister and brother wave to the sky.",
+      "zh": "兄弟姐妹朝着天空挥挥手。",
+      "words": [
+        {
+          "t": 23.34,
+          "e": 24.18,
+          "text": "My"
+        },
+        {
+          "t": 24.18,
+          "e": 24.72,
+          "text": "sister"
+        },
+        {
+          "t": 24.72,
+          "e": 25.42,
+          "text": "and"
+        },
+        {
+          "t": 25.42,
+          "e": 25.9,
+          "text": "brother"
+        },
+        {
+          "t": 25.9,
+          "e": 26.94,
+          "text": "wave"
+        },
+        {
+          "t": 26.94,
+          "e": 27.46,
+          "text": "to"
+        },
+        {
+          "t": 27.46,
+          "e": 27.66,
+          "text": "the"
+        },
+        {
+          "t": 27.66,
+          "e": 28.0,
+          "text": "sky."
+        }
+      ]
+    },
+    {
+      "time": 28.0,
+      "en": "Come along, come along, gather near,",
+      "zh": "来吧来吧，大家聚过来，",
+      "words": [
+        {
+          "t": 28.0,
+          "e": 28.76,
+          "text": "Come"
+        },
+        {
+          "t": 28.76,
+          "e": 29.24,
+          "text": "along,"
+        },
+        {
+          "t": 29.24,
+          "e": 29.92,
+          "text": "come"
+        },
+        {
+          "t": 30.1,
+          "e": 30.32,
+          "text": "along,"
+        },
+        {
+          "t": 30.32,
+          "e": 30.72,
+          "text": "gather"
+        },
+        {
+          "t": 30.72,
+          "e": 31.12,
+          "text": "near,"
+        }
+      ]
+    },
+    {
+      "time": 32.92,
+      "en": "There's a place for everyone right here.",
+      "zh": "这里人人都有位置。",
+      "words": [
+        {
+          "t": 32.92,
+          "e": 33.72,
+          "text": "There's"
+        },
+        {
+          "t": 33.72,
+          "e": 33.84,
+          "text": "a"
+        },
+        {
+          "t": 33.84,
+          "e": 34.3,
+          "text": "place"
+        },
+        {
+          "t": 34.3,
+          "e": 35.04,
+          "text": "for"
+        },
+        {
+          "t": 35.04,
+          "e": 35.48,
+          "text": "everyone"
+        },
+        {
+          "t": 35.48,
+          "e": 36.14,
+          "text": "right"
+        },
+        {
+          "t": 36.14,
+          "e": 36.72,
+          "text": "here."
+        }
+      ]
+    },
+    {
+      "time": 37.68,
+      "en": "Laugh together, sing together all day long,",
+      "zh": "整天一起笑、一起唱，",
+      "words": [
+        {
+          "t": 37.68,
+          "e": 38.26,
+          "text": "Laugh"
+        },
+        {
+          "t": 38.26,
+          "e": 38.74,
+          "text": "together,"
+        },
+        {
+          "t": 39.18,
+          "e": 39.46,
+          "text": "sing"
+        },
+        {
+          "t": 39.46,
+          "e": 40.08,
+          "text": "together"
+        },
+        {
+          "t": 40.08,
+          "e": 40.66,
+          "text": "all"
+        },
+        {
+          "t": 40.66,
+          "e": 41.0,
+          "text": "day"
+        },
+        {
+          "t": 41.0,
+          "e": 42.46,
+          "text": "long,"
+        }
+      ]
+    },
+    {
+      "time": 42.46,
+      "en": "Family makes a happy little song.",
+      "zh": "家庭奏出快乐的小曲。",
+      "words": [
+        {
+          "t": 42.46,
+          "e": 43.74,
+          "text": "Family"
+        },
+        {
+          "t": 43.74,
+          "e": 44.32,
+          "text": "makes"
+        },
+        {
+          "t": 44.32,
+          "e": 44.56,
+          "text": "a"
+        },
+        {
+          "t": 44.56,
+          "e": 44.96,
+          "text": "happy"
+        },
+        {
+          "t": 44.96,
+          "e": 45.56,
+          "text": "little"
+        },
+        {
+          "t": 45.56,
+          "e": 46.0,
+          "text": "song."
+        }
+      ]
+    },
+    {
+      "time": 46.92,
+      "en": "My grandpa tells stories, my grandma sings,",
+      "zh": "爷爷讲故事，奶奶唱着歌，",
+      "words": [
+        {
+          "t": 46.92,
+          "e": 48.14,
+          "text": "My"
+        },
+        {
+          "t": 48.14,
+          "e": 48.72,
+          "text": "grandpa"
+        },
+        {
+          "t": 48.72,
+          "e": 49.32,
+          "text": "tells"
+        },
+        {
+          "t": 49.32,
+          "e": 49.88,
+          "text": "stories,"
+        },
+        {
+          "t": 49.88,
+          "e": 50.58,
+          "text": "my"
+        },
+        {
+          "t": 50.58,
+          "e": 51.04,
+          "text": "grandma"
+        },
+        {
+          "t": 51.04,
+          "e": 51.86,
+          "text": "sings,"
+        }
+      ]
+    },
+    {
+      "time": 51.86,
+      "en": "My grandfather smiles at the wonderful things.",
+      "zh": "祖父对着这些美好的事微笑。",
+      "words": [
+        {
+          "t": 51.86,
+          "e": 52.9,
+          "text": "My"
+        },
+        {
+          "t": 52.9,
+          "e": 53.28,
+          "text": "grandfather"
+        },
+        {
+          "t": 53.28,
+          "e": 54.16,
+          "text": "smiles"
+        },
+        {
+          "t": 54.16,
+          "e": 55.04,
+          "text": "at"
+        },
+        {
+          "t": 55.04,
+          "e": 55.28,
+          "text": "the"
+        },
+        {
+          "t": 55.28,
+          "e": 55.96,
+          "text": "wonderful"
+        },
+        {
+          "t": 55.96,
+          "e": 56.58,
+          "text": "things."
+        }
+      ]
+    },
+    {
+      "time": 56.58,
+      "en": "My grandmother dances, my uncle says,",
+      "zh": "祖母跳起舞，叔叔开口说，",
+      "words": [
+        {
+          "t": 56.58,
+          "e": 57.7,
+          "text": "My"
+        },
+        {
+          "t": 57.7,
+          "e": 58.72,
+          "text": "grandmother"
+        },
+        {
+          "t": 58.72,
+          "e": 59.18,
+          "text": "dances,"
+        },
+        {
+          "t": 59.18,
+          "e": 59.98,
+          "text": "my"
+        },
+        {
+          "t": 59.98,
+          "e": 60.6,
+          "text": "uncle"
+        },
+        {
+          "t": 60.6,
+          "e": 61.32,
+          "text": "says,"
+        }
+      ]
+    },
+    {
+      "time": 61.32,
+      "en": "Let's have some fun on our family days!",
+      "zh": "家庭相聚的日子，一起玩个痛快！",
+      "words": [
+        {
+          "t": 61.32,
+          "e": 62.94,
+          "text": "Let's"
+        },
+        {
+          "t": 62.94,
+          "e": 63.38,
+          "text": "have"
+        },
+        {
+          "t": 63.38,
+          "e": 63.64,
+          "text": "some"
+        },
+        {
+          "t": 63.64,
+          "e": 64.02,
+          "text": "fun"
+        },
+        {
+          "t": 64.02,
+          "e": 64.56,
+          "text": "on"
+        },
+        {
+          "t": 64.56,
+          "e": 64.8,
+          "text": "our"
+        },
+        {
+          "t": 64.8,
+          "e": 65.62,
+          "text": "family"
+        },
+        {
+          "t": 65.62,
+          "e": 66.24,
+          "text": "days!"
+        }
+      ]
+    },
+    {
+      "time": 66.24,
+      "en": "Come along, come along, gather near,",
+      "zh": "来吧来吧，大家聚过来，",
+      "words": [
+        {
+          "t": 66.24,
+          "e": 67.02,
+          "text": "Come"
+        },
+        {
+          "t": 67.02,
+          "e": 67.42,
+          "text": "along,"
+        },
+        {
+          "t": 67.42,
+          "e": 68.18,
+          "text": "come"
+        },
+        {
+          "t": 68.18,
+          "e": 68.8,
+          "text": "along,"
+        },
+        {
+          "t": 69.1,
+          "e": 69.42,
+          "text": "gather"
+        },
+        {
+          "t": 69.42,
+          "e": 70.02,
+          "text": "near,"
+        }
+      ]
+    },
+    {
+      "time": 70.58,
+      "en": "There's a place for everyone right here.",
+      "zh": "这里人人都有位置。",
+      "words": [
+        {
+          "t": 70.58,
+          "e": 71.94,
+          "text": "There's"
+        },
+        {
+          "t": 71.94,
+          "e": 72.04,
+          "text": "a"
+        },
+        {
+          "t": 72.04,
+          "e": 72.6,
+          "text": "place"
+        },
+        {
+          "t": 72.6,
+          "e": 73.24,
+          "text": "for"
+        },
+        {
+          "t": 73.24,
+          "e": 74.0,
+          "text": "everyone"
+        },
+        {
+          "t": 74.0,
+          "e": 74.36,
+          "text": "right"
+        },
+        {
+          "t": 74.36,
+          "e": 75.1,
+          "text": "here."
+        }
+      ]
+    },
+    {
+      "time": 75.1,
+      "en": "Laugh together, sing together all day long,",
+      "zh": "整天一起笑、一起唱，",
+      "words": [
+        {
+          "t": 75.1,
+          "e": 75.5,
+          "text": "Laugh"
+        },
+        {
+          "t": 76.48,
+          "e": 76.96,
+          "text": "together,"
+        },
+        {
+          "t": 77.44,
+          "e": 77.68,
+          "text": "sing"
+        },
+        {
+          "t": 77.68,
+          "e": 78.24,
+          "text": "together"
+        },
+        {
+          "t": 78.24,
+          "e": 78.92,
+          "text": "all"
+        },
+        {
+          "t": 78.92,
+          "e": 79.22,
+          "text": "day"
+        },
+        {
+          "t": 79.22,
+          "e": 81.04,
+          "text": "long,"
+        }
+      ]
+    },
+    {
+      "time": 81.04,
+      "en": "Family makes a happy little song.",
+      "zh": "家庭奏出快乐的小曲。",
+      "words": [
+        {
+          "t": 81.04,
+          "e": 81.92,
+          "text": "Family"
+        },
+        {
+          "t": 81.92,
+          "e": 82.56,
+          "text": "makes"
+        },
+        {
+          "t": 82.56,
+          "e": 82.78,
+          "text": "a"
+        },
+        {
+          "t": 82.78,
+          "e": 83.2,
+          "text": "happy"
+        },
+        {
+          "t": 83.2,
+          "e": 83.78,
+          "text": "little"
+        },
+        {
+          "t": 83.78,
+          "e": 84.18,
+          "text": "song."
+        }
+      ]
+    },
+    {
+      "time": 85.98,
+      "en": "We set the table, pass the peas,",
+      "zh": "我们摆好桌子，把豌豆传一传，",
+      "words": [
+        {
+          "t": 85.98,
+          "e": 86.94,
+          "text": "We"
+        },
+        {
+          "t": 86.94,
+          "e": 87.24,
+          "text": "set"
+        },
+        {
+          "t": 87.24,
+          "e": 87.5,
+          "text": "the"
+        },
+        {
+          "t": 87.5,
+          "e": 88.08,
+          "text": "table,"
+        },
+        {
+          "t": 88.5,
+          "e": 89.44,
+          "text": "pass"
+        },
+        {
+          "t": 89.44,
+          "e": 89.92,
+          "text": "the"
+        },
+        {
+          "t": 89.92,
+          "e": 90.32,
+          "text": "peas,"
+        }
+      ]
+    },
+    {
+      "time": 90.9,
+      "en": "Tell our favorite jokes with ease,",
+      "zh": "轻松讲起最爱的笑话，",
+      "words": [
+        {
+          "t": 90.9,
+          "e": 91.78,
+          "text": "Tell"
+        },
+        {
+          "t": 91.78,
+          "e": 92.24,
+          "text": "our"
+        },
+        {
+          "t": 92.24,
+          "e": 92.8,
+          "text": "favorite"
+        },
+        {
+          "t": 92.8,
+          "e": 93.78,
+          "text": "jokes"
+        },
+        {
+          "t": 93.78,
+          "e": 94.48,
+          "text": "with"
+        },
+        {
+          "t": 94.48,
+          "e": 95.08,
+          "text": "ease,"
+        }
+      ]
+    },
+    {
+      "time": 96.24,
+      "en": "Cousins come and join the game,",
+      "zh": "表亲们也来加入游戏，",
+      "words": [
+        {
+          "t": 96.24,
+          "e": 96.64,
+          "text": "Cousins"
+        },
+        {
+          "t": 97.18,
+          "e": 97.46,
+          "text": "come"
+        },
+        {
+          "t": 97.46,
+          "e": 98.18,
+          "text": "and"
+        },
+        {
+          "t": 98.18,
+          "e": 98.7,
+          "text": "join"
+        },
+        {
+          "t": 98.7,
+          "e": 99.38,
+          "text": "the"
+        },
+        {
+          "t": 99.38,
+          "e": 99.96,
+          "text": "game,"
+        }
+      ]
+    },
+    {
+      "time": 101.18,
+      "en": "Every visit feels the same.",
+      "zh": "每次相聚感觉都一样好。",
+      "words": [
+        {
+          "t": 101.18,
+          "e": 101.62,
+          "text": "Every"
+        },
+        {
+          "t": 101.62,
+          "e": 102.22,
+          "text": "visit"
+        },
+        {
+          "t": 102.22,
+          "e": 103.54,
+          "text": "feels"
+        },
+        {
+          "t": 103.54,
+          "e": 104.18,
+          "text": "the"
+        },
+        {
+          "t": 104.18,
+          "e": 104.82,
+          "text": "same."
+        }
+      ]
+    },
+    {
+      "time": 105.66,
+      "en": "Big ones, little ones side by side,",
+      "zh": "大的小的肩并肩，",
+      "words": [
+        {
+          "t": 105.66,
+          "e": 105.72,
+          "text": "Big"
+        },
+        {
+          "t": 105.72,
+          "e": 105.98,
+          "text": "ones,"
+        },
+        {
+          "t": 106.18,
+          "e": 106.38,
+          "text": "little"
+        },
+        {
+          "t": 106.38,
+          "e": 106.6,
+          "text": "ones"
+        },
+        {
+          "t": 106.6,
+          "e": 106.92,
+          "text": "side"
+        },
+        {
+          "t": 106.92,
+          "e": 107.18,
+          "text": "by"
+        },
+        {
+          "t": 107.18,
+          "e": 107.82,
+          "text": "side,"
+        }
+      ]
+    },
+    {
+      "time": 107.82,
+      "en": "Every hand is welcome in the circle wide.",
+      "zh": "圆圈里欢迎每一双手。",
+      "words": [
+        {
+          "t": 107.82,
+          "e": 108.18,
+          "text": "Every"
+        },
+        {
+          "t": 108.18,
+          "e": 108.38,
+          "text": "hand"
+        },
+        {
+          "t": 108.38,
+          "e": 108.52,
+          "text": "is"
+        },
+        {
+          "t": 108.52,
+          "e": 108.76,
+          "text": "welcome"
+        },
+        {
+          "t": 108.76,
+          "e": 108.98,
+          "text": "in"
+        },
+        {
+          "t": 108.98,
+          "e": 109.08,
+          "text": "the"
+        },
+        {
+          "t": 109.08,
+          "e": 109.3,
+          "text": "circle"
+        },
+        {
+          "t": 109.3,
+          "e": 109.98,
+          "text": "wide."
+        }
+      ]
+    },
+    {
+      "time": 109.98,
+      "en": "If you're near or far away,",
+      "zh": "无论你在近处还是远方，",
+      "words": [
+        {
+          "t": 109.98,
+          "e": 110.5,
+          "text": "If"
+        },
+        {
+          "t": 110.5,
+          "e": 110.8,
+          "text": "you're"
+        },
+        {
+          "t": 110.8,
+          "e": 111.06,
+          "text": "near"
+        },
+        {
+          "t": 111.06,
+          "e": 111.36,
+          "text": "or"
+        },
+        {
+          "t": 111.36,
+          "e": 111.7,
+          "text": "far"
+        },
+        {
+          "t": 111.7,
+          "e": 112.1,
+          "text": "away,"
+        }
+      ]
+    },
+    {
+      "time": 112.1,
+      "en": "You're in our hearts on family day.",
+      "zh": "家庭日你都在我们心里。",
+      "words": [
+        {
+          "t": 112.1,
+          "e": 112.62,
+          "text": "You're"
+        },
+        {
+          "t": 112.62,
+          "e": 112.88,
+          "text": "in"
+        },
+        {
+          "t": 112.88,
+          "e": 113.04,
+          "text": "our"
+        },
+        {
+          "t": 113.04,
+          "e": 113.5,
+          "text": "hearts"
+        },
+        {
+          "t": 113.5,
+          "e": 113.78,
+          "text": "on"
+        },
+        {
+          "t": 113.78,
+          "e": 114.26,
+          "text": "family"
+        },
+        {
+          "t": 114.26,
+          "e": 114.5,
+          "text": "day."
+        }
+      ]
+    },
+    {
+      "time": 114.5,
+      "en": "Come along, come along, gather near,",
+      "zh": "来吧来吧，大家聚过来，",
+      "words": [
+        {
+          "t": 114.5,
+          "e": 114.82,
+          "text": "Come"
+        },
+        {
+          "t": 114.82,
+          "e": 115.02,
+          "text": "along,"
+        },
+        {
+          "t": 115.5,
+          "e": 115.86,
+          "text": "come"
+        },
+        {
+          "t": 115.86,
+          "e": 116.44,
+          "text": "along,"
+        },
+        {
+          "t": 116.84,
+          "e": 117.06,
+          "text": "gather"
+        },
+        {
+          "t": 117.06,
+          "e": 117.64,
+          "text": "near,"
+        }
+      ]
+    },
+    {
+      "time": 118.62,
+      "en": "There's a place for everyone right here.",
+      "zh": "这里人人都有位置。",
+      "words": [
+        {
+          "t": 118.62,
+          "e": 119.56,
+          "text": "There's"
+        },
+        {
+          "t": 119.56,
+          "e": 119.7,
+          "text": "a"
+        },
+        {
+          "t": 119.7,
+          "e": 120.2,
+          "text": "place"
+        },
+        {
+          "t": 120.2,
+          "e": 120.88,
+          "text": "for"
+        },
+        {
+          "t": 120.88,
+          "e": 121.64,
+          "text": "everyone"
+        },
+        {
+          "t": 121.64,
+          "e": 121.98,
+          "text": "right"
+        },
+        {
+          "t": 121.98,
+          "e": 122.74,
+          "text": "here."
+        }
+      ]
+    },
+    {
+      "time": 123.63,
+      "en": "Laugh together, sing together all day long,",
+      "zh": "整天一起笑、一起唱，",
+      "words": [
+        {
+          "t": 123.63,
+          "e": 124.1,
+          "text": "Laugh"
+        },
+        {
+          "t": 124.1,
+          "e": 124.58,
+          "text": "together,"
+        },
+        {
+          "t": 125.06,
+          "e": 125.3,
+          "text": "sing"
+        },
+        {
+          "t": 125.3,
+          "e": 125.84,
+          "text": "together"
+        },
+        {
+          "t": 125.84,
+          "e": 126.52,
+          "text": "all"
+        },
+        {
+          "t": 126.52,
+          "e": 126.84,
+          "text": "day"
+        },
+        {
+          "t": 126.84,
+          "e": 128.06,
+          "text": "long,"
+        }
+      ]
+    },
+    {
+      "time": 128.98,
+      "en": "Family makes a happy little song.",
+      "zh": "家庭奏出快乐的小曲。",
+      "words": [
+        {
+          "t": 128.98,
+          "e": 129.48,
+          "text": "Family"
+        },
+        {
+          "t": 129.48,
+          "e": 130.12,
+          "text": "makes"
+        },
+        {
+          "t": 130.12,
+          "e": 130.38,
+          "text": "a"
+        },
+        {
+          "t": 130.38,
+          "e": 130.78,
+          "text": "happy"
+        },
+        {
+          "t": 130.78,
+          "e": 131.34,
+          "text": "little"
+        },
+        {
+          "t": 131.34,
+          "e": 131.8,
+          "text": "song."
+        }
+      ]
+    },
+    {
+      "time": 132.98,
+      "en": "My family is happy, come and see,",
+      "zh": "我的家很快乐，快来看看吧，",
+      "words": [
+        {
+          "t": 132.98,
+          "e": 133.92,
+          "text": "My"
+        },
+        {
+          "t": 133.92,
+          "e": 134.5,
+          "text": "family"
+        },
+        {
+          "t": 134.5,
+          "e": 135.1,
+          "text": "is"
+        },
+        {
+          "t": 135.1,
+          "e": 135.38,
+          "text": "happy,"
+        },
+        {
+          "t": 136.64,
+          "e": 136.7,
+          "text": "come"
+        },
+        {
+          "t": 136.7,
+          "e": 137.36,
+          "text": "and"
+        },
+        {
+          "t": 137.36,
+          "e": 137.82,
+          "text": "see,"
+        }
+      ]
+    },
+    {
+      "time": 137.82,
+      "en": "There's love for you and love for me.",
+      "zh": "有给你的爱，也有给我的爱。",
+      "words": [
+        {
+          "t": 137.82,
+          "e": 139.6,
+          "text": "There's"
+        },
+        {
+          "t": 139.6,
+          "e": 139.96,
+          "text": "love"
+        },
+        {
+          "t": 139.96,
+          "e": 140.66,
+          "text": "for"
+        },
+        {
+          "t": 140.66,
+          "e": 141.18,
+          "text": "you"
+        },
+        {
+          "t": 141.18,
+          "e": 141.96,
+          "text": "and"
+        },
+        {
+          "t": 141.96,
+          "e": 142.52,
+          "text": "love"
+        },
+        {
+          "t": 142.52,
+          "e": 143.64,
+          "text": "for"
+        },
+        {
+          "t": 143.64,
+          "e": 144.32,
+          "text": "me."
+        }
+      ]
+    }
+  ]
+}

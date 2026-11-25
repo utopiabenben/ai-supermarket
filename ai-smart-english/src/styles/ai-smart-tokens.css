@@ -1,0 +1,44 @@
+:root {
+  --ai-primary: #2f7cf6;
+  --ai-primary-hover: #1f63d8;
+  --ai-bg: #eef6ff;
+  --ai-surface: #ffffff;
+  --ai-border: #d4e4fb;
+  --ai-heading: #17325c;
+  --ai-muted: #5f7396;
+  --ai-success: #3ecf8e;
+  --ai-accent-purple: #ff7a59;
+  --ai-accent-yellow: #ffb020;
+  --ai-error: #ed6c73;
+  --ai-radius-card: 26px;
+  --ai-radius-control: 18px;
+  --ai-shadow-card: 0 14px 0 rgba(47, 99, 180, 0.12), 0 18px 36px rgba(47, 99, 180, 0.1);
+  --ai-pad-nav: 200px;
+  --ai-pad-top: 72px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Nunito', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+  color: var(--ai-heading);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}

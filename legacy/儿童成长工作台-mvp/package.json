@@ -1,0 +1,14 @@
+{
+  "name": "child-growth-workbench-mvp",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "serve": "python3 -m http.server 8765",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}

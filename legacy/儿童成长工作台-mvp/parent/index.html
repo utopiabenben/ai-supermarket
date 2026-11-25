@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+<meta name="theme-color" content="#3A86FF" />
+<title>儿童成长工作台 · 家长端</title>
+<style>
+:root{
+  --bg:#FFF8F1; --card:#fff; --ink:#2C2440; --ink2:#6E6684; --ink3:#9C95AC;
+  --line:#F1E9DF; --gray:#F7F4EF;
+  --yellow:#FFC83D; --coral:#FF7455; --pink:#FF5C93; --mint:#1FCF9B;
+  --sky:#34B6F5; --grape:#8E63FF; --red:#E4443B;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(600px 400px at 0% 0%,#FFE9C7,transparent 60%),radial-gradient(600px 400px at 100% 8%,#FFDCE8,transparent 60%),var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:13px;line-height:1.55}
+.phone{max-width:430px;margin:0 auto;padding:12px 12px 40px;overflow-x:hidden}
+.hero{border-radius:20px;padding:16px;color:#fff;background:linear-gradient(135deg,#3A86FF,#6E6BFF 55%,#8E63FF);box-shadow:0 12px 30px rgba(80,80,190,.24);position:relative}
+.hero h1{margin:0 0 6px;font-size:18px;font-weight:820}
+.hero .meta{font-size:11.5px;opacity:.92;font-weight:600}
+.hero .acts{position:absolute;top:12px;right:12px;display:flex;gap:6px}
+.hero .acts button,.btn,.chip{border:0;font-family:inherit;cursor:pointer}
+.hbtn{border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:800}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px;margin-top:11px;box-shadow:0 6px 18px rgba(74,52,32,.05);overflow-x:hidden;max-width:100%}
+.sec-h{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.num{width:21px;height:21px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--sky),var(--grape))}
+.sec-t{font-size:14px;font-weight:820}
+.tri{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:420px){.tri{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--gray);border-radius:12px;padding:10px}
+.card .k{font-size:10.5px;color:var(--ink3);font-weight:700}
+.card .v{font-size:16px;font-weight:850;margin-top:2px}
+.card .s{font-size:11px;color:var(--ink2);margin-top:4px;font-weight:600}
+.row{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #F1E9DF;font-size:12px}
+.row:last-child{border-bottom:0}
+.tag{display:inline-block;font-size:10px;font-weight:800;padding:2px 7px;border-radius:6px;background:#EDE4FF;color:#7044D8}
+.tag.ok{background:#D9F8EC;color:#0E9B72}
+.tag.warn{background:#FFF4CE;color:#A27600}
+.tag.bad{background:#FFE3E1;color:#C0392B}
+.tag.muted{background:#eee;color:#888}
+.btn{border-radius:11px;padding:10px 12px;font-size:12.5px;font-weight:800}
+.btn-main{background:linear-gradient(135deg,#3A86FF,#8E63FF);color:#fff;width:100%}
+.btn-ghost{background:#fff;border:1.5px solid var(--line);color:var(--ink2)}
+.toolbar{display:flex;gap:8px;margin-top:11px;flex-wrap:wrap}
+.toolbar .btn{flex:1;min-width:90px}
+.note{font-size:11px;color:var(--ink2);font-weight:600;margin-top:8px;line-height:1.65}
+.list-item{padding:8px 0;border-bottom:1px solid #F1E9DF}
+.list-item:last-child{border-bottom:0}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 10px;font:inherit;margin-top:4px}
+label{font-size:11px;font-weight:750;color:var(--ink2)}
+.fld{margin-top:8px}
+.msg{font-size:11px;margin-top:8px;font-weight:700}
+.msg.ok{color:#0E9B72}.msg.bad{color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:11px;font-weight:750}
+.chip.on{background:#3A86FF;color:#fff;border-color:#3A86FF}
+a.link{color:#3A86FF;font-weight:750;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="phone">
+  <header class="hero">
+    <div class="acts">
+      <button class="hbtn" type="button" id="btnReset">重置</button>
+      <button class="hbtn" type="button" id="btnChild">孩子端</button>
+    </div>
+    <h1>儿童成长工作台</h1>
+    <div class="meta" id="heroMeta">家长端 · 加载中…</div>
+  </header>
+
+  <div class="toolbar">
+    <button class="btn btn-ghost" type="button" id="btnAddChild">添加孩子</button>
+    <button class="btn btn-ghost" type="button" id="btnSwitch">切换儿童</button>
+  </div>
+  <div class="chips" id="childChips"></div>
+
+  <section class="sec">
+    <div class="sec-h"><span class="num">1</span><span class="sec-t">今日三分栏</span></div>
+    <div class="tri" id="tri">
+      <div class="card"><div class="k">行动进度</div><div class="v" id="pAction">—</div><div class="s" id="pActionS">今日任务完成</div></div>
+      <div class="card"><div class="k">能力状态</div><div class="v" id="pAbility">—</div><div class="s" id="pAbilityS">已验证 / 全部</div></div>
+      <div class="card"><div class="k">目标差距</div><div class="v" id="pGap">—</div><div class="s" id="pGapS">里程碑尚未完成项</div></div>
+    </div>
+    <div class="note">行动进度 ≠ 能力达标。看完动画只算行动，不算学会。</div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="num">2</span><span class="sec-t">目标与标准</span></div>
+    <div id="goalBox"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="num">3</span><span class="sec-t">起点评估</span></div>
+    <div id="baseBox"></div>
+    <div class="fld">
+      <label>更新维度</label>
+      <select id="baseDim">
+        <option value="eng_listen">听力理解</option>
+        <option value="eng_speak">口头复述</option>
+        <option value="eng_vocab">词汇巩固</option>
+        <option value="eng_read">阅读理解</option>
+      </select>
+    </div>
+    <div class="fld"><label>水平（留空或填「待测」= 未知，不伪造）</label><input id="baseScore" placeholder="例如：待测 / 敢开口但句子短" /></div>
+    <div class="fld">
+      <label>证据类型</label>
+      <select id="baseEv">
+        <option value="unknown">unknown · 未知</option>
+        <option value="parent_report">parent_report · 家长自报</option>
+        <option value="platform_practice">platform_practice · 平台练习</option>
+        <option value="school_score">school_score · 学校成绩</option>
+      </select>
+    </div>
+    <button class="btn btn-main" type="button" id="btnBase" style="margin-top:10px">保存评估</button>
+    <div class="msg" id="baseMsg"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="num">4</span><span class="sec-t">今日任务（可反查能力）</span></div>
+    <div id="taskBox"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="num">5</span><span class="sec-t">能力验证</span></div>
+    <div id="verBox"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="num">6</span><span class="sec-t">即时纠偏 / 次日巩固</span></div>
+    <div id="adjBox"></div>
+    <div class="note" id="tmrNote"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="num">7</span><span class="sec-t">基础错题</span></div>
+    <div class="fld"><label>科目</label><input id="misSub" value="英语" /></div>
+    <div class="fld"><label>知识点</label><input id="misKnow" placeholder="如：词汇巩固" /></div>
+    <div class="fld"><label>内容</label><input id="misContent" placeholder="错题简述" /></div>
+    <button class="btn btn-main" type="button" id="btnMis" style="margin-top:10px">手录错题</button>
+    <div id="misBox" style="margin-top:10px"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="num">8</span><span class="sec-t">周趋势</span></div>
+    <div id="weekBox"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="num">9</span><span class="sec-t">成长手记（需确认）</span></div>
+    <div id="geBox"></div>
+    <div class="note">系统只推荐有意义的成长事件；你确认后才会永久保存。</div>
+  </section>
+
+  <p class="note" style="margin-top:14px">
+  <a class="link" href="../child/index.html">打开孩子端 →</a>
+  · <a class="link" href="../../index.html">回 AI 入口</a>
+  </p>
+</div>
+
+<script src="../shared/core.js"></script>
+<script>
+(function(){
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];}); }
+  function statusTag(st){
+    if(st==="已验证达标") return '<span class="tag ok">'+esc(st)+'</span>';
+    if(st==="需要复核") return '<span class="tag bad">'+esc(st)+'</span>';
+    if(st==="进行中") return '<span class="tag warn">'+esc(st)+'</span>';
+    return '<span class="tag muted">'+esc(st||"未评估")+'</span>';
+  }
+  function taskStatus(st){
+    if(st==="done") return '<span class="tag ok">已完成</span>';
+    if(st==="watched") return '<span class="tag warn">已观看≠达标</span>';
+    return '<span class="tag muted">待做</span>';
+  }
+
+  function render(){
+    var s = CGW.parentSnapshot();
+    var child = s.child;
+    document.getElementById("heroMeta").textContent = child.nick+" · "+child.grade+" · "+(s.goal&&s.goal.target_label||"");
+
+    var chips = document.getElementById("childChips");
+    chips.innerHTML = CGW.db().child_profiles.map(function(c){
+      return '<button type="button" class="chip'+(c.active?" on":"")+'" data-id="'+esc(c.child_id)+'">'+esc(c.nick)+'</button>';
+    }).join("");
+
+    document.getElementById("pAction").textContent = s.progress.done+" / "+s.progress.total;
+    document.getElementById("pActionS").textContent = "完成率 "+Math.round(s.progress.ratio*100)+"%";
+    var passed = s.verifications.filter(function(v){return v.status==="已验证达标";}).length;
+    document.getElementById("pAbility").textContent = passed+" / "+s.verifications.length;
+    document.getElementById("pAbilityS").textContent = "已验证达标的能力数";
+    var gap = s.verifications.filter(function(v){return v.status!=="已验证达标";}).length;
+    document.getElementById("pGap").textContent = gap;
+    document.getElementById("pGapS").textContent = "里程碑相关能力尚未达标";
+
+    var g = s.goal||{};
+    document.getElementById("goalBox").innerHTML =
+      '<div class="row"><span>方向</span><span><b>'+esc(g.route_name||"未设置")+'</b></span></div>'+
+      '<div class="row"><span>目标</span><span>'+esc(g.target_label||"")+'</span></div>'+
+      s.standards.map(function(st){
+        var kind = st.official_or_optional==="optional"?'<span class="tag warn">家庭自选</span>':'<span class="tag">官方参考</span>';
+        return '<div class="list-item">'+kind+' <b>'+esc(st.title)+'</b><div class="note">'+esc(st.authority)+' · '+esc(st.valid_year)+' · '+esc(st.verify_status)+'</div><div class="note">'+esc(st.criteria)+'</div></div>';
+      }).join("");
+
+    var evLabel={unknown:"未知",parent_report:"家长观察",platform_practice:"平台练习",school_score:"学校成绩",certificate:"正式证书"};
+    document.getElementById("baseBox").innerHTML = s.baselines.map(function(b){
+      var name = (CGW.COMPETENCIES[b.dimension]||{}).name||b.dimension;
+      var unknown = !b.score_or_level || b.score_or_level==="待测";
+      return '<div class="row"><span>'+esc(name)+'</span><span>'+(unknown?'<span class="tag muted">待测</span>':esc(b.score_or_level))+' · '+esc(evLabel[b.evidence_type]||b.evidence_type)+'</span></div>';
+    }).join("");
+
+    var typeLabel={watch:"观看",quiz:"练习",speak:"复述",reinforce:"巩固"};
+    document.getElementById("taskBox").innerHTML = s.todayTasks.length? s.todayTasks.map(function(t){
+      var cname=(CGW.COMPETENCIES[t.competency_id]||{}).name||t.competency_id;
+      return '<div class="list-item"><b>'+esc(t.title)+'</b> '+taskStatus(t.status)+
+        '<div class="note">对应能力：'+esc(cname)+' · '+esc(typeLabel[t.type]||t.type)+'</div></div>';
+    }).join("") : '<div class="note">今日暂无任务</div>';
+
+    document.getElementById("verBox").innerHTML = s.verifications.map(function(v){
+      var name = (CGW.COMPETENCIES[v.competency_id]||{}).name||v.competency_id;
+      return '<div class="row"><span>'+esc(name)+'</span><span>'+statusTag(v.status)+(v.last_score!=null?(" · "+Math.round(v.last_score*100)+"%"):"")+'</span></div>';
+    }).join("");
+
+    document.getElementById("adjBox").innerHTML = s.adjustments.length? s.adjustments.map(function(a){
+      return '<div class="list-item"><b>已安排巩固</b><div class="note">'+esc(a.reason)+'</div></div>';
+    }).join("") : '<div class="note">暂无纠偏。孩子端答错理解题后会出现巩固任务。</div>';
+    document.getElementById("tmrNote").textContent = "次日巩固任务 "+s.tomorrowTasks.filter(function(t){return t.type==="reinforce";}).length+" 项 · 明日全部任务 "+s.tomorrowTasks.length+" 项";
+
+    document.getElementById("misBox").innerHTML = s.mistakes.length? s.mistakes.map(function(m){
+      var kn=(CGW.COMPETENCIES[m.knowledge]||{}).name||m.knowledge;
+      return '<div class="row"><span>'+esc(m.subject)+" / "+esc(kn)+'</span><span class="tag warn">'+esc(m.review_status)+'</span></div><div class="note">'+esc(m.content)+'</div>';
+    }).join("") : '<div class="note">暂无错题</div>';
+
+    var w = s.weekTrend;
+    document.getElementById("weekBox").innerHTML =
+      '<div class="row"><span>近期练习次数</span><b>'+w.results+'</b></div>'+
+      '<div class="row"><span>能力已达标</span><b>'+w.competencies_passed+" / "+w.competencies_total+'</b></div>'+
+      '<div class="row"><span>已排队巩固</span><b>'+w.reinforce_queued+'</b></div>';
+
+    document.getElementById("geBox").innerHTML = s.growthEvents.length? s.growthEvents.map(function(e){
+      if(e.visibility==="archived") return '<div class="list-item"><span class="tag ok">已入档</span> '+esc(e.title)+'</div>';
+      if(e.visibility==="dismissed") return '<div class="list-item"><span class="tag muted">已忽略</span> '+esc(e.title)+'</div>';
+      return '<div class="list-item"><span class="tag warn">待确认</span> <b>'+esc(e.title)+'</b><div class="toolbar" style="margin-top:6px"><button class="btn btn-main" data-ge="'+esc(e.event_id)+'" data-ok="1">确认入档</button><button class="btn btn-ghost" data-ge="'+esc(e.event_id)+'" data-ok="0">忽略</button></div></div>';
+    }).join("") : '<div class="note">完成验证后会出现待确认手记</div>';
+  }
+
+  document.getElementById("childChips").addEventListener("click",function(e){
+    var b = e.target.closest("[data-id]"); if(!b) return;
+    CGW.switchChild(b.getAttribute("data-id")); render();
+  });
+  document.getElementById("btnAddChild").onclick=function(){ CGW.addSecondChildDemo(); render(); };
+  document.getElementById("btnSwitch").onclick=function(){
+    var list = CGW.db().child_profiles; if(list.length<2){ CGW.addSecondChildDemo(); list=CGW.db().child_profiles; }
+    var cur = CGW.activeChild();
+    var next = list.filter(function(c){return c.child_id!==cur.child_id;})[0];
+    if(next) CGW.switchChild(next.child_id); render();
+  };
+  document.getElementById("btnReset").onclick=function(){ if(confirm("确定重置当前数据？")){ CGW.reset(); render(); } };
+  document.getElementById("btnChild").onclick=function(){ location.href="../child/index.html"; };
+  document.getElementById("btnBase").onclick=function(){
+    var dim=document.getElementById("baseDim").value;
+    var score=document.getElementById("baseScore").value.trim();
+    var ev=document.getElementById("baseEv").value;
+    CGW.setBaseline(dim, score||"待测", score&&score!=="待测"?ev:"unknown");
+    document.getElementById("baseMsg").className="msg ok";
+    document.getElementById("baseMsg").textContent="已保存。未知项保持「待测」，不会写入假分数。";
+    render();
+  };
+  document.getElementById("btnMis").onclick=function(){
+    CGW.addMistakeManual(document.getElementById("misSub").value, document.getElementById("misKnow").value, document.getElementById("misContent").value);
+    render();
+  };
+  document.getElementById("geBox").addEventListener("click",function(e){
+    var b=e.target.closest("[data-ge]"); if(!b) return;
+    CGW.confirmGrowthEvent(b.getAttribute("data-ge"), b.getAttribute("data-ok")==="1");
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

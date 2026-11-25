@@ -1,0 +1,285 @@
+/**
+ * 卡通风视觉层（参考 LearningLaunch / practice-time / hi-kid）
+ * - Fredoka 标题 + Nunito 正文
+ * - 厚按钮、大圆角、亮色块、轻弹跳
+ */
+
+:root {
+  --primary: #2f7cf6;
+  --primaryDeep: #1f63d8;
+  --sky: #e8f4ff;
+  --navy: #17325c;
+  --muted: #5f7396;
+  --bg: #eef6ff;
+  --card: #ffffff;
+  --border: #d4e4fb;
+  --green: #3ecf8e;
+  --orange: #ffb020;
+  --coral: #ff7a59;
+  --mint: #5ad1c0;
+  --lemon: #ffe566;
+  --radius: 26px;
+  --shadow: 0 14px 0 rgba(47, 99, 180, 0.12), 0 18px 36px rgba(47, 99, 180, 0.1);
+  --shadow-press: 0 4px 0 rgba(47, 99, 180, 0.14), 0 8px 18px rgba(47, 99, 180, 0.12);
+  --font-display: 'Fredoka', 'Nunito', 'PingFang SC', 'Noto Sans SC', sans-serif;
+  --font-body: 'Nunito', 'PingFang SC', 'Noto Sans SC', sans-serif;
+}
+
+html,
+body,
+#app {
+  font-family: var(--font-body);
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 229, 102, 0.35), transparent 28%),
+    radial-gradient(circle at 88% 0%, rgba(90, 209, 192, 0.22), transparent 30%),
+    radial-gradient(circle at 70% 100%, rgba(255, 122, 89, 0.12), transparent 34%),
+    linear-gradient(160deg, #f7fbff 0%, #eaf4ff 48%, #f3f8ff 100%);
+  color: var(--navy);
+}
+
+.pad-app {
+  background: transparent !important;
+}
+
+.pad-top {
+  background: rgba(255, 255, 255, 0.86) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 3px solid #dcebff !important;
+}
+
+.brand-star {
+  width: 42px !important;
+  height: 42px !important;
+  border-radius: 14px !important;
+  background: linear-gradient(145deg, #ffe566, #ffb020) !important;
+  color: #7a4b00 !important;
+  box-shadow: 0 4px 0 #e09a12 !important;
+  display: grid !important;
+  place-items: center !important;
+  font-size: 22px !important;
+}
+
+.brand-title,
+.page-title,
+.card-title,
+.product-card strong,
+.speak-head h2 {
+  font-family: var(--font-display) !important;
+  letter-spacing: -0.02em;
+}
+
+.page-title {
+  font-size: clamp(28px, 3vw, 36px) !important;
+  font-weight: 700 !important;
+}
+
+.page-sub {
+  font-size: 15px !important;
+  line-height: 1.5 !important;
+}
+
+.head-chip {
+  border: 0 !important;
+  background: linear-gradient(135deg, #ffe566, #ffd24d) !important;
+  color: #7a4b00 !important;
+  border-radius: 999px !important;
+  font-family: var(--font-display) !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 0 #e6b800;
+}
+
+.top-nav span.active,
+.top-nav button.top-nav-item.active {
+  background: linear-gradient(145deg, #4d8ff8, #2f7cf6) !important;
+  color: #fff !important;
+  box-shadow: 0 5px 0 #1f63d8 !important;
+  border-radius: 16px !important;
+}
+
+.top-nav span,
+.top-nav button.top-nav-item {
+  border-radius: 16px !important;
+  font-family: var(--font-display) !important;
+  font-weight: 650 !important;
+}
+
+.sidebar {
+  background: linear-gradient(180deg, #f3f9ff, #e7f2ff) !important;
+  border-right: 3px solid #dcebff !important;
+}
+
+.side-entry {
+  border-radius: 18px !important;
+  margin: 4px 8px !important;
+  font-family: var(--font-display) !important;
+}
+
+.side-entry.active {
+  background: linear-gradient(145deg, #4d8ff8, #2f7cf6) !important;
+  box-shadow: 0 6px 0 #1f63d8 !important;
+}
+
+.side-hint {
+  border-radius: 22px !important;
+  background: #fff8df !important;
+  border: 3px solid #ffe566 !important;
+  color: #7a5a10 !important;
+}
+
+.side-hint strong {
+  color: #9a6a00 !important;
+  font-family: var(--font-display) !important;
+}
+
+.card {
+  border: 3px solid #dcebff !important;
+  border-radius: 28px !important;
+  box-shadow: var(--shadow) !important;
+  background: #fff !important;
+}
+
+.button,
+.audio-btn.primary,
+.go {
+  font-family: var(--font-display) !important;
+}
+
+.button {
+  min-height: 48px !important;
+  border-radius: 18px !important;
+  padding: 0 20px !important;
+  font-weight: 700 !important;
+  background: linear-gradient(145deg, #4d8ff8, #2f7cf6) !important;
+  color: #fff !important;
+  box-shadow: 0 6px 0 #1f63d8 !important;
+  transition: transform 0.12s ease, box-shadow 0.12s ease !important;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: translateY(3px);
+  box-shadow: var(--shadow-press) !important;
+}
+
+.button.secondary,
+.button.light {
+  background: #fff !important;
+  color: #2f7cf6 !important;
+  border: 3px solid #b9d4ff !important;
+  box-shadow: 0 5px 0 #9ec0f5 !important;
+}
+
+.button.success {
+  background: linear-gradient(145deg, #55db9d, #3ecf8e) !important;
+  box-shadow: 0 6px 0 #2aa86f !important;
+}
+
+.tag,
+.tag.green,
+.tag.purple {
+  border-radius: 999px !important;
+  font-family: var(--font-display) !important;
+  font-weight: 700 !important;
+  border: 0 !important;
+}
+
+.tag.green {
+  background: #d9f8ea !important;
+  color: #1f8a5a !important;
+}
+
+.tag.purple {
+  background: #ffe8df !important;
+  color: #c24b2e !important;
+}
+
+.animal-choice {
+  border: 3px solid #dcebff !important;
+  border-radius: 24px !important;
+  box-shadow: 0 8px 0 rgba(47, 99, 180, 0.08) !important;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease !important;
+  background: linear-gradient(180deg, #fff, #f7fbff) !important;
+}
+
+.animal-choice:hover {
+  transform: translateY(-3px);
+}
+
+.animal-choice.chosen {
+  border-color: #2f7cf6 !important;
+  background: #eaf3ff !important;
+  box-shadow: 0 8px 0 #9ec0f5 !important;
+}
+
+.quiz-step {
+  border-radius: 14px !important;
+  font-family: var(--font-display) !important;
+}
+
+.quiz-step.active {
+  background: #2f7cf6 !important;
+  color: #fff !important;
+  box-shadow: 0 4px 0 #1f63d8;
+}
+
+.feedback-box {
+  border-radius: 18px !important;
+  background: #fff8df !important;
+  border: 2px solid #ffe566 !important;
+  color: #7a5a10 !important;
+}
+
+.pill {
+  background: #fff4cc !important;
+  border: 2px solid #ffe566 !important;
+  border-radius: 999px !important;
+  font-family: var(--font-display) !important;
+}
+
+.avatar {
+  width: 42px !important;
+  height: 42px !important;
+  border-radius: 16px !important;
+  background: linear-gradient(145deg, #ffd4c8, #ff7a59) !important;
+  display: grid !important;
+  place-items: center !important;
+  box-shadow: 0 4px 0 #e85d3f !important;
+}
+
+@keyframes cartoon-pop {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.7;
+  }
+  60% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes cartoon-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.cartoon-pop {
+  animation: cartoon-pop 0.45s ease both;
+}
+
+.cartoon-float {
+  animation: cartoon-float 2.8s ease-in-out infinite;
+}

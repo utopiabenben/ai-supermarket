@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Family Makes Me Happy · 快乐的一家（增强版）</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="badge">SONG 01 · 增强版</div>
+      <h1>Family Makes <span>Me Happy</span></h1>
+      <p class="sub">快乐的一家</p>
+      <p class="tagline">听一听 · 点词读 · 跟曲唱 · 配音分享</p>
+    </header>
+
+    <figure class="hero">
+      <img src="assets/family_illustration.png" alt="快乐的一家插画" />
+      <div class="hero-dock">
+        <div class="dock-main">
+          <div class="caption" id="caption">
+            <div class="meta-row">
+              <span id="modeLabel">待机</span>
+              <span id="nowIdx">0 / 30</span>
+            </div>
+            <div class="en" id="nowEn">待播放</div>
+            <div class="zh" id="nowZh">点右下角播放开始跟唱</div>
+          </div>
+          <div class="hero-controls">
+            <div class="audio-meta">
+              <span>听歌曲</span>
+              <span id="timeLabel">0:00 / 2:30</span>
+            </div>
+            <button class="audio-btn" id="playBtn" type="button" aria-label="播放/暂停">▶</button>
+          </div>
+        </div>
+        <div class="progress"><i id="progressBar"></i></div>
+      </div>
+      <audio id="song" preload="metadata" src="assets/FamilyMakesaHappyLittle.m4a"></audio>
+      <!-- 配音用伴奏（消原唱） -->
+      <audio id="backing" preload="metadata" src="assets/FamilyMakesaHappyLittle-instrumental.m4a"></audio>
+    </figure>
+
+    <section class="panel">
+      <div class="toolbar" style="margin-bottom:8px">
+        <div class="speed">
+          <label for="speedSelect">速度</label>
+          <select id="speedSelect">
+            <option value="0.75">0.75x</option>
+            <option value="1" selected>1.0x</option>
+            <option value="1.25">1.25x</option>
+          </select>
+        </div>
+        <button class="btn ghost" id="calEarlier" type="button">校准 −</button>
+        <b id="calVal">正好对齐</b>
+        <button class="btn ghost" id="calLater" type="button">校准 ＋</button>
+        <button class="btn ghost" id="clearPinsBtn" type="button">重置校准</button>
+        <button class="btn secondary" id="readAllBtn" type="button">逐句自动朗读</button>
+        <button class="btn" id="dubBtn" type="button">开始配音</button>
+        <button class="btn secondary" id="downloadDubBtn" type="button" disabled>下载配音视频</button>
+      </div>
+      <p class="dub-status" id="dubStatus">配音只放伴奏（消原唱），录你的声音；下载为带插画+字幕的 MP4（你的歌声）。</p>
+      <audio id="dubAudio" controls style="width:100%;display:none"></audio>
+      <div id="sharePanel" hidden>
+        <button class="btn ok" id="makeShareBtn" type="button" disabled>生成分享卡+二维码</button>
+        <button class="btn ghost" id="downloadCardBtn" type="button" disabled>下载分享卡</button>
+        <button class="btn ghost" id="copyShareBtn" type="button">复制分享文案</button>
+        <label for="shareUrl" style="font-size:13px;color:#7a848d">分享链接</label>
+        <input id="shareUrl" type="url" placeholder="https://你的域名/family-happy-standalone/" />
+        <div class="qr-wrap">
+          <canvas id="shareCard" width="720" height="1080"></canvas>
+          <div id="qrcode">二维码区域</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>歌词跟读（点词朗读；配音/跟唱时会跟词高亮滚动）</h2>
+      <div class="lyrics" id="lyrics"></div>
+    </section>
+  </div>
+
+  <script src="assets/qrcode.min.js"></script>
+  <script src="assets/mp4-muxer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

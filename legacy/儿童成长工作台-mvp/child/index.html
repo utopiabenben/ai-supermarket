@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+<meta name="theme-color" content="#FF5C93" />
+<title>今日学习 · 孩子端</title>
+<style>
+:root{
+  --bg:#FFF5FB; --card:#fff; --ink:#2C2440; --ink2:#6E6684; --ink3:#9C95AC;
+  --line:#F6E4EE; --yellow:#FFC83D; --coral:#FF7455; --pink:#FF5C93; --mint:#1FCF9B; --sky:#34B6F5; --grape:#8E63FF;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(520px 360px at 10% 0%,#FFE2EC,transparent 60%),radial-gradient(520px 360px at 100% 20%,#FFF4CE,transparent 55%),var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.5}
+.phone{max-width:430px;margin:0 auto;padding:12px 12px 48px}
+.hero{border-radius:22px;padding:18px 16px;color:#fff;background:linear-gradient(135deg,#FF5C93,#8E63FF);box-shadow:0 12px 28px rgba(180,60,120,.25)}
+.hero h1{margin:0 0 6px;font-size:22px;font-weight:850}
+.hero p{margin:0;font-size:12.5px;font-weight:650;opacity:.95}
+.progress{margin-top:12px;background:rgba(255,255,255,.2);border-radius:999px;height:10px;overflow:hidden}
+.progress>i{display:block;height:100%;background:#FFD23F;width:0%;transition:width .25s}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:12px;box-shadow:0 8px 20px rgba(74,32,52,.06)}
+.sec h2{margin:0 0 8px;font-size:15px;font-weight:850}
+.task{border:1.5px solid var(--line);border-radius:14px;padding:12px;margin-top:8px}
+.task.on{border-color:#FF5C93;box-shadow:0 0 0 3px rgba(255,92,147,.12)}
+.task .t{font-weight:820;font-size:14px}
+.task .m{font-size:11.5px;color:var(--ink2);margin-top:3px;font-weight:600}
+.badge{display:inline-block;font-size:10px;font-weight:800;padding:2px 7px;border-radius:999px;background:#FFF4CE;color:#A27600}
+.badge.done{background:#D9F8EC;color:#0E9B72}
+.badge.watch{background:#EDE4FF;color:#7044D8}
+.video{margin-top:10px;border-radius:14px;background:linear-gradient(135deg,#2C2440,#5B40A8);color:#fff;padding:28px 16px;text-align:center;position:relative;overflow:hidden}
+.video .ttl{font-size:16px;font-weight:850}
+.video .sub{font-size:11.5px;opacity:.8;margin-top:6px}
+.btn{border:0;border-radius:12px;padding:12px 14px;font-size:13.5px;font-weight:850;font-family:inherit;cursor:pointer;width:100%;margin-top:10px}
+.btn-main{background:linear-gradient(135deg,#FF5C93,#8E63FF);color:#fff}
+.btn-soft{background:#FFF4CE;color:#8A6500}
+.btn-ghost{background:#fff;border:1.5px solid var(--line);color:var(--ink2)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.q{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.q .p{font-weight:780;margin-bottom:8px}
+.opt{display:block;width:100%;text-align:left;margin-top:6px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--line);background:#fff;font:inherit;font-weight:700;cursor:pointer}
+.opt.on{border-color:#FF5C93;background:#FFE2EC}
+.check{display:flex;align-items:center;gap:8px;margin-top:8px;font-weight:700}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#2C2440;color:#fff;padding:10px 14px;border-radius:12px;font-size:12.5px;font-weight:750;opacity:0;transition:.2s;z-index:9;max-width:90%}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.note{font-size:11.5px;color:var(--ink2);font-weight:600;margin-top:8px;line-height:1.6}
+.nav{display:flex;gap:8px;margin-top:12px}
+.nav .btn{margin-top:0}
+.reward{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.pill{background:#FFE2EC;color:#C2185B;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:800}
+</style>
+</head>
+<body>
+<div class="phone">
+  <header class="hero">
+    <h1 id="hi">今天做什么</h1>
+    <p id="sub">完成任务会留下结果；看完不等于学会哦</p>
+    <div class="progress"><i id="bar"></i></div>
+  </header>
+
+  <div class="nav">
+    <button class="btn btn-ghost" type="button" id="btnParent">家长端</button>
+    <button class="btn btn-ghost" type="button" id="btnReset">重置</button>
+  </div>
+
+  <section class="sec">
+    <h2>今日任务</h2>
+    <div id="list"></div>
+    <div class="note" id="empty" hidden>今天没有待做任务啦。</div>
+  </section>
+
+  <section class="sec" id="panel" hidden>
+    <h2 id="panelTitle">任务</h2>
+    <div id="panelBody"></div>
+  </section>
+
+  <section class="sec">
+    <h2>奖励小记</h2>
+    <div class="reward" id="reward">
+      <span class="pill">今日坚持练习</span>
+    </div>
+    <div class="note">完成练习会留下记录；看完不等于学会。</div>
+  </section>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="../shared/core.js"></script>
+<script>
+(function(){
+  var activeId = null;
+  var quizAnswers = {};
+
+  function toast(t){
+    var e=document.getElementById("toast");
+    e.textContent=t; e.classList.add("on");
+    clearTimeout(toast._t); toast._t=setTimeout(function(){e.classList.remove("on");},2200);
+  }
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];}); }
+
+  function badge(st){
+    if(st==="done") return '<span class="badge done">完成</span>';
+    if(st==="watched") return '<span class="badge watch">已看</span>';
+    return '<span class="badge">待做</span>';
+  }
+
+  function renderList(){
+    var child = CGW.activeChild();
+    document.getElementById("hi").textContent = child.nick + "，今天做什么";
+    var tasks = CGW.tasksForDay();
+    var prog = CGW.countDone(tasks);
+    document.getElementById("bar").style.width = Math.round(prog.ratio*100)+"%";
+    document.getElementById("sub").textContent = "已完成 "+prog.done+" / "+prog.total+" · 看完不等于学会";
+
+    var list = document.getElementById("list");
+    document.getElementById("empty").hidden = tasks.length>0;
+    var typeLabel={watch:"观看",quiz:"练习",speak:"复述",reinforce:"巩固"};
+    list.innerHTML = tasks.map(function(t){
+      var cname=(CGW.COMPETENCIES[t.competency_id]||{}).name||t.competency_id;
+      return '<div class="task'+(t.task_id===activeId?" on":"")+'" data-id="'+esc(t.task_id)+'">'+
+        '<div class="t">'+esc(t.title)+' '+badge(t.status)+'</div>'+
+        '<div class="m">'+esc(cname)+' · '+esc(typeLabel[t.type]||t.type)+'</div></div>';
+    }).join("");
+  }
+
+  function openTask(id){
+    activeId = id;
+    var task = CGW.db().tasks.filter(function(t){return t.task_id===id;})[0];
+    if(!task) return;
+    renderList();
+    var panel = document.getElementById("panel");
+    panel.hidden = false;
+    document.getElementById("panelTitle").textContent = task.title;
+    var body = document.getElementById("panelBody");
+    quizAnswers = {};
+
+    if(task.type==="watch"){
+      var v = task.payload.video||{};
+      body.innerHTML =
+        '<div class="video"><div class="ttl">'+esc(v.title||"今日动画")+'</div><div class="sub">约 '+(v.duration_sec||90)+' 秒</div><div class="sub" style="margin-top:14px">▶ 点击下方完成后继续</div></div>'+
+        '<div class="note">点「我看完了」只会记「已观看」，不会把能力改成已达标。</div>'+
+        '<button class="btn btn-main" id="btnWatch" '+(task.status==="watched"||task.status==="done"?"disabled":"")+'>我看完了</button>';
+      var bw=document.getElementById("btnWatch");
+      if(bw) bw.onclick=function(){
+        CGW.completeWatch(task.task_id);
+        toast("已记录观看。能力状态未改成达标。");
+        openTask(task.task_id);
+      };
+    } else if(task.type==="quiz"){
+      var qs = (task.payload.questions||[]);
+      body.innerHTML = '<div class="note">答对 70% 以上，听力才算「已验证达标」。答错会安排明天巩固。</div>'+
+        qs.map(function(q,i){
+          return '<div class="q" data-qi="'+i+'"><div class="p">'+(i+1)+'. '+esc(q.prompt)+'</div>'+
+            q.options.map(function(op,j){
+              return '<button type="button" class="opt" data-qi="'+i+'" data-ans="'+j+'">'+esc(op)+'</button>';
+            }).join("")+'</div>';
+        }).join("")+
+        '<button class="btn btn-main" id="btnQuiz" '+(task.status==="done"?"disabled":"")+'>提交练习</button>'+
+        '<div class="note" id="quizMsg"></div>';
+      body.querySelectorAll(".opt").forEach(function(btn){
+        btn.onclick=function(){
+          if(task.status==="done") return;
+          var qi=+btn.getAttribute("data-qi");
+          quizAnswers[qi]=+btn.getAttribute("data-ans");
+          body.querySelectorAll('.opt[data-qi="'+qi+'"]').forEach(function(x){x.classList.remove("on");});
+          btn.classList.add("on");
+        };
+      });
+      var bq=document.getElementById("btnQuiz");
+      if(bq) bq.onclick=function(){
+        var answers=[];
+        for(var i=0;i<qs.length;i++){
+          if(quizAnswers[i]==null){ toast("还有题没选完"); return; }
+          answers.push(quizAnswers[i]);
+        }
+        var r=CGW.submitQuiz(task.task_id, answers);
+        var msg=(r.pass?"通过验证！":"未达标，已安排次日巩固。")+" 得分 "+Math.round(r.score*100)+"%"+(r.reinforce?(" · 明天："+r.reinforce.title):"");
+        toast(r.pass?"能力已验证达标":"需要复核，明天再练");
+        openTask(task.task_id);
+        var m=document.getElementById("quizMsg"); if(m) m.textContent=msg;
+      };
+    } else if(task.type==="speak"){
+      var list=(task.payload.checklist||[]);
+      body.innerHTML = '<div class="note">'+esc(task.payload.prompt||"")+ '</div>'+
+        list.map(function(c,i){
+          return '<label class="check"><input type="checkbox" data-ci="'+i+'" '+(task.status==="done"?"disabled":"")+'> '+esc(c)+'</label>';
+        }).join("")+
+        '<textarea id="speakNote" rows="2" placeholder="可以说一说你的句子（可选）" style="width:100%;margin-top:10px;border:1.5px solid var(--line);border-radius:12px;padding:10px;font:inherit" '+(task.status==="done"?"disabled":"")+'></textarea>'+
+        '<button class="btn btn-main" id="btnSpeak" '+(task.status==="done"?"disabled":"")+'>提交复述自检</button>'+
+        '<div class="note" id="speakMsg"></div>';
+      var bs=document.getElementById("btnSpeak");
+      if(bs) bs.onclick=function(){
+        var checks=list.map(function(_,i){ var el=body.querySelector('input[data-ci="'+i+'"]'); return el&&el.checked; });
+        var noteEl=document.getElementById("speakNote");
+        var r=CGW.submitSpeak(task.task_id, checks, noteEl?noteEl.value:"");
+        var msg=(r.pass?"口语验证通过":"还差一点点，已安排巩固")+" · "+Math.round(r.score*100)+"%";
+        toast(r.pass?"讲得真棒！":"明天再练一遍");
+        openTask(task.task_id);
+        var m=document.getElementById("speakMsg"); if(m) m.textContent=msg;
+      };
+    } else if(task.type==="reinforce"){
+      body.innerHTML = '<div class="note">'+esc((task.payload&&task.payload.prompt)||"巩固练习")+'</div>'+
+        '<div class="note">针对：'+esc((task.payload&&task.payload.skill)||task.competency_id)+'</div>'+
+        '<button class="btn btn-main" id="btnOk" '+(task.status==="done"?"disabled":"")+'>这次练会了</button>'+
+        '<button class="btn btn-soft" id="btnNo" '+(task.status==="done"?"disabled":"")+'>还是不太会</button>';
+      var ok=document.getElementById("btnOk");
+      var no=document.getElementById("btnNo");
+      if(ok) ok.onclick=function(){ CGW.completeReinforce(task.task_id,true); toast("巩固通过，能力已更新"); openTask(task.task_id); };
+      if(no) no.onclick=function(){ CGW.completeReinforce(task.task_id,false); toast("仍然需要复核"); openTask(task.task_id); };
+    } else {
+      body.innerHTML='<div class="note">未知任务类型</div>';
+    }
+  }
+
+  document.getElementById("list").addEventListener("click",function(e){
+    var t=e.target.closest("[data-id]"); if(!t) return; openTask(t.getAttribute("data-id"));
+  });
+  document.getElementById("btnParent").onclick=function(){ location.href="../parent/index.html"; };
+  document.getElementById("btnReset").onclick=function(){ if(confirm("确定重置当前数据？")){ CGW.reset(); activeId=null; document.getElementById("panel").hidden=true; renderList(); } };
+
+  renderList();
+  var first = CGW.tasksForDay().filter(function(t){return t.status==="pending";})[0] || CGW.tasksForDay()[0];
+  if(first) openTask(first.task_id);
+})();
+</script>
+</body>
+</html>

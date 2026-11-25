@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="theme-color" content="#3A86FF" />
+<meta name="description" content="AI 入口：家庭会员「儿童成长工作台」发现与开通入口。按年龄进入家长端 / 孩子端；目标→任务→证据→纠偏闭环。" />
+<title>AI 入口 · 旧货架</title>
+<style>
+:root{
+  --bg:#FFF8F1; --card:#fff; --ink:#2C2440; --ink2:#6E6684; --ink3:#9C95AC;
+  --line:#F1E9DF; --line2:#F6EFE6; --gray:#F7F4EF;
+  --yellow:#FFC83D; --yellow-s:#FFF4CE;
+  --coral:#FF7455;  --coral-s:#FFE5DC;
+  --pink:#FF5C93;   --pink-s:#FFE2EC;
+  --mint:#1FCF9B;   --mint-s:#D9F8EC;
+  --sky:#34B6F5;    --sky-s:#DDF1FF;
+  --grape:#8E63FF;  --grape-s:#EDE4FF;
+  --red:#E4443B;
+  --shadow:0 8px 26px rgba(74,52,32,.07);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(620px 420px at 0% 0%, #FFE9C7 0%, transparent 62%),
+    radial-gradient(620px 420px at 100% 6%, #FFDCE8 0%, transparent 62%),
+    radial-gradient(620px 520px at 50% 100%, #DDF3FF 0%, transparent 62%),
+    var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  font-size:13px; line-height:1.6;
+  min-height:100vh;
+}
+.phone{max-width:430px;margin:0 auto;padding:14px 13px 34px}
+
+/* ---------- 品牌条 ---------- */
+.brand{display:flex;align-items:center;gap:9px;padding:2px 3px 13px}
+.brand-logo{
+  width:31px;height:31px;flex:0 0 31px;border-radius:10px;
+  background:linear-gradient(135deg,#3A86FF,#8E63FF);
+  display:grid;place-items:center;box-shadow:0 5px 14px rgba(80,80,190,.25)
+}
+.brand-name{font-size:15.5px;font-weight:850;letter-spacing:-.3px;line-height:1.15}
+.brand-sub{font-size:9px;font-weight:750;letter-spacing:1.4px;color:var(--ink3);line-height:1.3;margin-top:1px}
+.brand-count{
+  margin-left:auto;font-size:10.5px;font-weight:750;color:var(--ink2);
+  background:rgba(255,255,255,.8);border:1px solid var(--line);
+  padding:5px 10px;border-radius:20px;white-space:nowrap
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;border-radius:22px;padding:22px 19px 19px;color:#fff;
+  background:
+    radial-gradient(260px 150px at 100% 0%, rgba(255,92,147,.5), transparent 72%),
+    radial-gradient(200px 150px at 0% 100%, rgba(31,207,155,.32), transparent 72%),
+    linear-gradient(135deg,#3A86FF 0%,#6E6BFF 52%,#8E63FF 100%);
+  box-shadow:0 14px 34px rgba(80,80,190,.25);
+}
+.hero-eyebrow{font-size:9.5px;font-weight:800;letter-spacing:2px;color:rgba(255,255,255,.78)}
+.hero h1{font-size:25px;font-weight:850;margin:11px 0 8px;letter-spacing:-.7px;line-height:1.28}
+.hero h1 em{font-style:normal;color:#FFD23F}
+.hero .desc{font-size:11.5px;line-height:1.75;color:rgba(255,255,255,.9);font-weight:600;max-width:250px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}
+.pill{
+  font-size:10px;font-weight:750;padding:4px 9px;border-radius:20px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff;
+  display:inline-flex;align-items:center;gap:5px
+}
+.pill.hl{background:#FFD23F;border-color:#FFD23F;color:#5B3E00}
+.pill .dot{width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.85}
+.hero-art{position:absolute;right:-6px;bottom:-10px;width:132px;height:132px;opacity:.95;pointer-events:none}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+/* ---------- 分区标题 ---------- */
+.shelf-h{display:flex;align-items:baseline;gap:8px;margin:22px 3px 11px}
+.shelf-h .bar{width:4px;height:15px;border-radius:4px;background:linear-gradient(180deg,var(--sky),var(--grape));align-self:center}
+.shelf-h h2{font-size:15px;font-weight:850;letter-spacing:-.3px;margin:0}
+.shelf-h .cnt{margin-left:auto;font-size:10.5px;font-weight:750;color:var(--ink3)}
+
+/* ---------- 已上架主商品卡 ---------- */
+.product{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow)
+}
+.thumb{
+  position:relative;height:158px;overflow:hidden;
+  background:
+    radial-gradient(180px 120px at 15% 10%, rgba(255,200,61,.5), transparent 70%),
+    linear-gradient(120deg,#DDF1FF 0%,#EDE4FF 55%,#FFE2EC 100%);
+  display:grid;place-items:center
+}
+.thumb svg{width:100%;height:100%;display:block}
+.thumb .idx{
+  position:absolute;left:13px;top:12px;font-size:10px;font-weight:850;letter-spacing:1px;
+  color:#6E6684;background:rgba(255,255,255,.84);border-radius:20px;padding:3px 9px
+}
+.badge{
+  position:absolute;right:12px;top:11px;display:inline-flex;align-items:center;gap:5px;
+  background:#fff;border-radius:20px;padding:5px 10px;font-size:10px;font-weight:800;
+  color:#0E9B72;box-shadow:0 3px 10px rgba(74,52,32,.1)
+}
+.badge .live{width:6px;height:6px;border-radius:50%;background:#1FCF9B;box-shadow:0 0 0 3px rgba(31,207,155,.18);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+.badge.soon{color:#8A8398;box-shadow:none;background:rgba(255,255,255,.86)}
+.badge.soon .live{background:#B9B2C4;box-shadow:none;animation:none}
+
+.p-body{padding:15px 15px 16px}
+.p-title{font-size:18px;font-weight:850;letter-spacing:-.4px;margin:0 0 6px}
+.p-desc{font-size:11.5px;color:var(--ink2);font-weight:600;line-height:1.75;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tag{font-size:10px;font-weight:750;padding:4px 9px;border-radius:8px;background:var(--gray);color:var(--ink2)}
+.tag.a{background:var(--sky-s);color:#1B7FB8}
+.tag.b{background:var(--mint-s);color:#0E9B72}
+.tag.c{background:var(--grape-s);color:#7044D8}
+.tag.d{background:var(--yellow-s);color:#A27600}
+
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:13px}
+.fact{background:var(--gray);border-radius:10px;padding:8px 6px;text-align:center}
+.fact .k{font-size:9.5px;color:var(--ink3);font-weight:700}
+.fact .v{font-size:11px;font-weight:800;margin-top:1px}
+
+.acts{display:flex;gap:8px;margin-top:14px}
+.btn{
+  flex:1;min-width:0;border:none;border-radius:12px;padding:11px 8px;font-size:12.5px;font-weight:800;
+  font-family:inherit;cursor:pointer;text-align:center;text-decoration:none;display:inline-block;
+  transition:transform .15s ease,box-shadow .15s ease
+}
+.btn:active{transform:translateY(1px)}
+.btn-main{color:#fff;background:linear-gradient(135deg,#3A86FF,#8E63FF);box-shadow:0 7px 18px rgba(80,80,190,.26)}
+.btn-ghost{flex:0 0 96px;color:var(--ink2);background:#fff;border:1.5px solid var(--line)}
+
+details.more{margin-top:12px;border-top:1px solid var(--line2);padding-top:10px}
+details.more summary{
+  list-style:none;cursor:pointer;font-size:11px;font-weight:750;color:var(--ink2);
+  display:flex;align-items:center;gap:6px;padding:3px 0
+}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary .arw{margin-left:auto;transition:transform .2s ease;color:var(--ink3)}
+details.more[open] summary .arw{transform:rotate(180deg)}
+.more-in{font-size:11px;color:var(--ink2);font-weight:600;line-height:1.8;padding:8px 0 2px}
+.more-in b{color:var(--ink);font-weight:800}
+.more-in ul{margin:5px 0 0;padding-left:17px}
+.more-in li{margin:3px 0}
+.tip{
+  margin-top:10px;background:var(--yellow-s);border-radius:10px;padding:9px 11px;
+  font-size:10.5px;color:#8A6500;font-weight:650;line-height:1.7
+}
+.link-text{margin-top:8px;word-break:break-all;font-size:10px;color:var(--ink3);font-weight:600;display:none}
+.link-text.on{display:block}
+
+/* ---------- 筹备中的小卡 ---------- */
+.soon-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.soon-card{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:17px;
+  overflow:hidden;box-shadow:var(--shadow);padding:12px 12px 13px
+}
+.soon-card .top{height:5px;position:absolute;left:0;right:0;top:0}
+.soon-card.c2 .top{background:linear-gradient(90deg,var(--coral),var(--pink))}
+.soon-card.c3 .top{background:linear-gradient(90deg,var(--yellow),var(--grape))}
+.soon-ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin:5px 0 10px
+}
+.soon-card.c2 .soon-ico{background:var(--coral-s)}
+.soon-card.c3 .soon-ico{background:var(--yellow-s)}
+.soon-card h3{font-size:13.5px;font-weight:850;letter-spacing:-.2px;margin:0 0 5px}
+.soon-card p{font-size:10.5px;color:var(--ink2);font-weight:600;line-height:1.7;margin:0;min-height:53px}
+.soon-state{
+  display:inline-flex;align-items:center;gap:5px;margin-top:9px;font-size:10px;font-weight:800;
+  color:var(--ink3);background:var(--gray);padding:4px 9px;border-radius:20px
+}
+.soon-state i{width:5px;height:5px;border-radius:50%;background:#B9B2C4}
+.soon-note{
+  margin-top:10px;font-size:10.5px;color:var(--ink3);font-weight:650;line-height:1.7;
+  background:rgba(255,255,255,.6);border:1px dashed var(--line);border-radius:11px;padding:9px 11px
+}
+
+/* ---------- 底部说明 ---------- */
+.about{
+  margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:17px;
+  padding:14px 14px 13px;box-shadow:var(--shadow)
+}
+.about h2{font-size:13px;font-weight:850;margin:0 0 9px;display:flex;align-items:center;gap:7px}
+.about h2:before{content:"";width:4px;height:13px;border-radius:4px;background:var(--mint)}
+.about ul{margin:0;padding-left:16px}
+.about li{font-size:10.8px;color:var(--ink2);font-weight:600;line-height:1.8;margin:4px 0}
+.about li b{color:var(--ink);font-weight:800}
+.foot{text-align:center;font-size:10px;color:var(--ink3);font-weight:650;margin-top:16px;line-height:1.8}
+
+/* ---------- toast ---------- */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,14px);
+  background:rgba(44,36,64,.94);color:#fff;font-size:11.5px;font-weight:700;
+  padding:10px 16px;border-radius:22px;opacity:0;pointer-events:none;
+  transition:opacity .2s ease,transform .2s ease;z-index:99;max-width:86vw;text-align:center
+}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 入场动画 ---------- */
+.rise{animation:rise .5s ease both}
+.d1{animation-delay:.04s}.d2{animation-delay:.12s}.d3{animation-delay:.2s}.d4{animation-delay:.28s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .rise,.float,.badge .live{animation:none!important}
+  .btn{transition:none}
+}
+/* 窄视口紧凑化：不改成图标条、不竖排 hero，保持单列信息节奏 */
+@media (max-width:360px){
+  .hero h1{font-size:22px}
+  .hero-art{width:108px;height:108px;right:-14px}
+  .acts{flex-wrap:wrap}
+  .btn-ghost{flex:1 1 100%}
+  .soon-grid{grid-template-columns:1fr}
+  .soon-card p{min-height:0}
+}
+
+/* ---------- v2 视图与底部导航 ---------- */
+.view{display:none}
+.view.on{display:block}
+.phone{padding-bottom:82px}
+.tabbar{
+  position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:430px;
+  background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);box-shadow:0 -6px 22px rgba(74,52,32,.06);
+  display:flex;z-index:30;padding:6px 8px calc(7px + env(safe-area-inset-bottom))
+}
+.tab{
+  flex:1;border:0;background:none;font-family:inherit;font-size:10.5px;font-weight:750;
+  color:var(--ink3);display:flex;flex-direction:column;align-items:center;gap:2px;
+  padding:4px 0;cursor:pointer
+}
+.tab svg{width:20px;height:20px;display:block}
+.tab.on{color:#3A86FF}
+.quiz-entry{
+  width:100%;margin-top:12px;display:flex;align-items:center;gap:10px;text-align:left;
+  background:linear-gradient(120deg,#DDF1FF,#EDE4FF 60%,#FFE2EC);
+  border:1px solid var(--line);border-radius:15px;padding:11px 12px;cursor:pointer;
+  font-family:inherit;color:var(--ink);box-shadow:var(--shadow)
+}
+.quiz-entry .qe-ico{
+  width:32px;height:32px;flex:0 0 32px;border-radius:10px;background:#fff;
+  display:grid;place-items:center;color:#3A86FF;font-size:17px;font-weight:800
+}
+.qe-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.qe-txt b{font-size:11.5px;font-weight:800}
+.qe-txt small{font-size:10px;color:var(--ink2);font-weight:650}
+.qe-arw{font-size:16px;color:#3A86FF;font-weight:800}
+
+/* ---------- 通用卡片与表单 ---------- */
+.page-head{padding:8px 3px 14px}
+.eyebrow{font-size:9.5px;font-weight:800;letter-spacing:1.8px;color:#3A86FF;margin-bottom:7px}
+.page-head h2{font-size:19px;font-weight:850;letter-spacing:-.4px;margin:0 0 6px;line-height:1.35}
+.page-head p{font-size:11px;color:var(--ink2);font-weight:600;line-height:1.75;margin:0}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:17px;
+  padding:15px 14px 16px;box-shadow:var(--shadow);margin-bottom:12px
+}
+.card.center{text-align:center}
+.card-h{font-size:15px;font-weight:850;margin:4px 0 12px}
+.step{font-size:9.5px;font-weight:800;letter-spacing:1.2px;color:var(--ink3);margin-bottom:11px}
+.lb{display:block;font-size:10.5px;font-weight:750;color:var(--ink2);margin:11px 0 5px}
+.lb i{font-style:normal;color:var(--coral)}
+.inp{
+  width:100%;border:1.5px solid var(--line);background:#fff;border-radius:11px;
+  padding:10px 11px;font-size:13px;font-family:inherit;color:var(--ink);outline:none;
+  transition:border-color .15s ease
+}
+.inp:focus{border-color:#3A86FF}
+.inp::placeholder{color:#B9B2C4}
+.inp:disabled{background:var(--gray);color:var(--ink3)}
+textarea.inp{resize:vertical;line-height:1.6;min-height:70px}
+.row2{display:flex;gap:8px;margin-top:9px;align-items:center}
+.row2 .btn{flex:0 0 112px}
+.inp-code{flex:1;min-width:0}
+.btn.full{width:100%;margin-top:13px;display:block}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.btn-ghost2{background:#fff;border:1.5px solid var(--line);color:var(--ink2);font-size:12px}
+.msg{font-size:10.8px;font-weight:700;line-height:1.65;margin-top:9px;min-height:0}
+.msg:empty{display:none}
+.msg.bad{color:#D33B2E}
+.msg.ok{color:#0E9B72}
+.hint{
+  margin-top:11px;background:var(--gray);border-radius:10px;padding:9px 10px;
+  font-size:10px;color:var(--ink2);font-weight:600;line-height:1.7
+}
+.acts2{display:flex;gap:8px;margin-bottom:12px}
+.acts2 .btn{flex:1}
+
+/* ---------- 测评 ---------- */
+.quiz-progress{display:flex;align-items:center;gap:9px;margin:0 3px 12px}
+.quiz-progress .bar{flex:1;height:7px;border-radius:8px;background:#EDE7F6;overflow:hidden}
+.quiz-progress .bar span{display:block;height:100%;width:16.6%;border-radius:8px;background:linear-gradient(90deg,#3A86FF,#8E63FF);transition:width .25s ease}
+.quiz-progress .pt{font-size:10.5px;font-weight:800;color:var(--ink3);white-space:nowrap}
+.q-idx{font-size:10px;font-weight:800;color:#3A86FF;letter-spacing:1px}
+.q-title{font-size:15.5px;font-weight:850;line-height:1.55;margin:8px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{
+  display:flex;align-items:flex-start;gap:9px;text-align:left;width:100%;
+  border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:11px 12px;
+  font-family:inherit;font-size:12px;font-weight:650;color:var(--ink);line-height:1.55;cursor:pointer
+}
+.opt .rd{
+  width:17px;height:17px;flex:0 0 17px;border-radius:50%;border:1.5px solid #D8D0E2;
+  margin-top:1px;display:grid;place-items:center
+}
+.opt.on{border-color:#3A86FF;background:#F3F8FF}
+.opt.on .rd{border-color:#3A86FF;background:#3A86FF}
+.opt.on .rd:after{content:"";width:6px;height:6px;border-radius:50%;background:#fff}
+.quiz-nav{display:flex;gap:8px;margin-bottom:12px}
+.quiz-nav .btn{flex:1}
+
+/* ---------- 结果 ---------- */
+.result-card{background:linear-gradient(160deg,#fff 0%,#FBF8FF 100%)}
+.res-badge{
+  display:inline-block;font-size:11px;font-weight:850;color:#fff;padding:6px 12px;
+  border-radius:20px;background:linear-gradient(135deg,#3A86FF,#8E63FF);margin-bottom:11px
+}
+.res-summary{font-size:12.5px;font-weight:750;line-height:1.8;margin:0 0 14px;color:var(--ink)}
+.dims{display:flex;flex-direction:column;gap:9px;margin-bottom:14px}
+.dim{display:flex;align-items:center;gap:9px}
+.dim .dn{font-size:10.5px;font-weight:750;color:var(--ink2);flex:0 0 78px}
+.dim .db{flex:1;height:8px;border-radius:8px;background:#F0EBF7;overflow:hidden}
+.dim .db i{display:block;height:100%;border-radius:8px}
+.dim .dv{font-size:10px;font-weight:800;color:var(--ink3);flex:0 0 34px;text-align:right}
+.res-advice{background:var(--sky-s);border-radius:11px;padding:11px 12px;font-size:11px;line-height:1.8;color:#1B5A87;font-weight:650}
+.res-advice b{display:block;color:#123F63;font-weight:850;margin-bottom:3px}
+.res-advice + .res-advice{margin-top:8px;background:var(--mint-s);color:#0B6E52}
+.res-advice + .res-advice b{color:#075540}
+
+/* ---------- 我的 ---------- */
+.guest-ico{
+  width:58px;height:58px;border-radius:19px;margin:6px auto 12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#DDF1FF,#EDE4FF);font-size:26px
+}
+.card.center h3{font-size:14px;font-weight:850;margin:0 0 6px}
+.card.center p{font-size:11px;color:var(--ink2);font-weight:600;line-height:1.7;margin:0 0 4px}
+.sec-h2{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:850;margin:0 0 11px}
+.sec-h2:before{content:"";width:4px;height:13px;border-radius:4px;background:linear-gradient(180deg,var(--sky),var(--grape))}
+.mini{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:8px;
+  font-family:inherit;font-size:10px;font-weight:750;color:var(--ink2);padding:3px 9px;cursor:pointer
+}
+.cnt2{margin-left:auto;font-size:10px;font-weight:750;color:var(--ink3)}
+.kv{display:flex;flex-direction:column;gap:0}
+.kv-row{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--line2);font-size:11.5px}
+.kv-row:last-child{border-bottom:none}
+.kv-row .k{color:var(--ink3);font-weight:700;flex:0 0 74px}
+.kv-row .v{color:var(--ink);font-weight:700;flex:1;word-break:break-all}
+.kv-row .v.muted{color:var(--ink3);font-weight:600}
+.hist{
+  display:flex;align-items:center;gap:10px;width:100%;text-align:left;
+  border:1px solid var(--line);background:#fff;border-radius:11px;padding:10px 11px;
+  margin-bottom:8px;font-family:inherit;cursor:pointer
+}
+.hist .hn{
+  width:29px;height:29px;flex:0 0 29px;border-radius:9px;background:var(--grape-s);
+  display:grid;place-items:center;font-size:11px;font-weight:850;color:#7044D8
+}
+.hist .ht{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.hist .ht b{font-size:11.5px;font-weight:800}
+.hist .ht small{font-size:10px;color:var(--ink3);font-weight:650}
+.hist .hp{font-size:12px;font-weight:850;color:#3A86FF}
+.empty{font-size:11px;color:var(--ink3);font-weight:650;background:var(--gray);border-radius:10px;padding:12px;text-align:center;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div id="view-home" class="view on">
+
+  <!-- 品牌条 -->
+  <div class="brand rise d1">
+    <div class="brand-logo" aria-hidden="true">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+        <path d="M4 8h16l-1.3 11.2a2 2 0 0 1-2 1.8H7.3a2 2 0 0 1-2-1.8L4 8Z" fill="#fff" opacity=".95"/>
+        <path d="M8.5 9V6.5a3.5 3.5 0 0 1 7 0V9" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M9.5 13h5" stroke="#8E63FF" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <div class="brand-name"><a href="./portal-index.html" style="color:inherit;text-decoration:none">AI 入口</a> <span style="font-size:11px;font-weight:700;color:#9C95AC">· 旧货架</span></div>
+      <div class="brand-sub">AI ENTRANCE</div>
+    </div>
+    <div class="brand-count">会员 MVP · 可体验</div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero rise d1">
+    <div class="hero-eyebrow">MEMBERSHIP / 家庭会员</div>
+    <h1>儿童成长<br><em>工作台</em></h1>
+    <div class="desc">选方向、看标准、定计划、留证据、即时纠偏。家长手机看进度，孩子完成今日任务。</div>
+    <div class="pills">
+      <span class="pill hl"><span class="dot"></span>MVP 闭环可点</span>
+      <span class="pill">中段英语样例</span>
+      <span class="pill">观看 ≠ 达标</span>
+    </div>
+    <svg class="hero-art float" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+      <circle cx="92" cy="52" r="46" fill="#fff" opacity=".10"/>
+      <circle cx="92" cy="52" r="31" fill="#fff" opacity=".10"/>
+      <rect x="30" y="70" width="42" height="42" rx="12" fill="#FFD23F" opacity=".8" transform="rotate(-14 51 91)"/>
+      <rect x="74" y="76" width="38" height="38" rx="12" fill="#1FCF9B" opacity=".72" transform="rotate(12 93 95)"/>
+      <rect x="56" y="38" width="34" height="34" rx="11" fill="#FF5C93" opacity=".78" transform="rotate(9 73 55)"/>
+      <path d="M66 55l6 6 11-12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="112" cy="30" r="6" fill="#fff" opacity=".7"/>
+      <circle cx="24" cy="42" r="4" fill="#fff" opacity=".55"/>
+    </svg>
+  </section>
+
+  <button class="quiz-entry" id="btnHeroQuiz" type="button">
+    <span class="qe-ico">&#9678;</span>
+    <span class="qe-txt"><b>先测一测，你该从哪类 AI 工具开始</b><small>6 道题 · 结果可保存 · 可反复测</small></span>
+    <span class="qe-arw">&#8594;</span>
+  </button>
+
+  <!-- 会员主产品 -->
+  <div class="shelf-h rise d2"><span class="bar"></span><h2>家庭会员 · 可体验</h2><span class="cnt">MVP 闭环</span></div>
+
+  <article class="product rise d2">
+    <div class="thumb">
+      <svg viewBox="0 0 400 158" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <circle cx="46" cy="26" r="34" fill="#FFC83D" opacity=".28"/>
+        <circle cx="356" cy="140" r="46" fill="#FF5C93" opacity=".20"/>
+        <rect x="40" y="40" width="140" height="90" rx="16" fill="#fff" stroke="#E3DAF0" stroke-width="2"/>
+        <rect x="56" y="56" width="70" height="8" rx="4" fill="#3A86FF" opacity=".85"/>
+        <rect x="56" y="74" width="108" height="36" rx="10" fill="#DDF1FF"/>
+        <rect x="56" y="118" width="50" height="6" rx="3" fill="#1FCF9B" opacity=".7"/>
+        <rect x="220" y="36" width="130" height="100" rx="18" fill="#fff" stroke="#FFD0E0" stroke-width="2"/>
+        <circle cx="285" cy="78" r="28" fill="#FFE2EC"/>
+        <path d="M273 78h24M285 66v24" stroke="#FF5C93" stroke-width="3" stroke-linecap="round"/>
+        <rect x="245" y="116" width="80" height="8" rx="4" fill="#FFC83D" opacity=".8"/>
+      </svg>
+      <span class="idx">中段 · 3–4 年级样例</span>
+      <span class="badge"><span class="live"></span>家长 + 孩子</span>
+    </div>
+
+    <div class="p-body">
+      <h3 class="p-title">儿童成长工作台 MVP</h3>
+      <p class="p-desc">目标标准 → 今日任务 → 结果证据 → 能力验证 → 即时纠偏。样例：海外探索 / 英语能力；占位动画 + 理解复述练习。</p>
+
+      <div class="tags">
+        <span class="tag a">目标闭环</span>
+        <span class="tag b">观看≠达标</span>
+        <span class="tag c">次日巩固</span>
+        <span class="tag d">手记需确认</span>
+      </div>
+
+      <div class="facts">
+        <div class="fact"><div class="k">适用</div><div class="v">小学中段</div></div>
+        <div class="fact"><div class="k">数据</div><div class="v">本机演示库</div></div>
+        <div class="fact"><div class="k">双端</div><div class="v">家长 / 孩子</div></div>
+      </div>
+
+      <div class="acts">
+        <a class="btn btn-main" id="btnOpen" href="./儿童成长工作台-mvp/parent/index.html">打开家长端 →</a>
+        <a class="btn btn-ghost" id="btnCopy" href="./儿童成长工作台-mvp/child/index.html">孩子端</a>
+      </div>
+      <div class="link-text" id="linkText">本地：cursor-projects/儿童成长工作台-mvp/（建议 python3 -m http.server）</div>
+
+      <details class="more">
+        <summary>闭环里有什么 <span class="arw">⌄</span></summary>
+        <div class="more-in">
+          <ul>
+            <li>官方参考标准 + 家庭自选 PET 里程碑（不冒充大学必考）</li>
+            <li>起点评估支持「待测」，禁止伪造分数</li>
+            <li>观看只记已观看；练习达标才更新能力验证</li>
+            <li>错点自动生成次日巩固任务；家长三分栏看差距</li>
+          </ul>
+        </div>
+      </details>
+
+      <div class="tip">云端 WorkBuddy 表名已在 MVP <b>docs/schema.md</b> 对齐；当前演示用 localStorage，接入云表时只换存取层。</div>
+    </div>
+  </article>
+
+  <div class="shelf-h rise d2" style="margin-top:8px"><span class="bar"></span><h2>原有工作台</h2><span class="cnt">仍可用</span></div>
+
+  <article class="product rise d2">
+    <div class="thumb" style="height:120px">
+      <svg viewBox="0 0 400 120" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <rect x="120" y="16" width="160" height="96" rx="14" fill="#fff" stroke="#E3DAF0" stroke-width="2"/>
+        <rect x="140" y="36" width="80" height="10" rx="5" fill="#3A86FF" opacity=".7"/>
+        <rect x="140" y="56" width="120" height="36" rx="8" fill="#DDF1FF"/>
+      </svg>
+      <span class="idx">台账版</span>
+      <span class="badge"><span class="live"></span>已上线</span>
+    </div>
+    <div class="p-body">
+      <h3 class="p-title">孩子成长工作台（云端台账）</h3>
+      <p class="p-desc">原家长侧周/月计划与每日归档；与 MVP 目标引擎并行，后续再合并档案。</p>
+      <div class="acts">
+        <a class="btn btn-main" href="https://kid-growth-diary.app.workbuddy.host/?sharecode=2AZWTFR3DW" target="_blank" rel="noopener noreferrer">打开云端台账 →</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="product rise d2" style="margin-top:12px">
+    <div class="thumb" style="background:radial-gradient(180px 120px at 15% 10%, rgba(255,200,61,.45), transparent 70%),linear-gradient(120deg,#FFF4CE 0%,#FFE2EC 55%,#EDE4FF 100%)">
+      <svg viewBox="0 0 400 158" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <circle cx="70" cy="40" r="40" fill="#FFC83D" opacity=".35"/>
+        <circle cx="320" cy="120" r="50" fill="#FF5C93" opacity=".18"/>
+        <ellipse cx="200" cy="88" rx="58" ry="48" fill="#fff" opacity=".92"/>
+        <circle cx="178" cy="78" r="7" fill="#2C2440"/>
+        <circle cx="222" cy="78" r="7" fill="#2C2440"/>
+        <path d="M186 98c8 8 20 8 28 0" stroke="#FF5C93" stroke-width="3" stroke-linecap="round"/>
+        <path d="M150 55c-10-18 6-28 18-18M250 55c10-18-6-28-18-18" stroke="#2C2440" stroke-width="3" stroke-linecap="round"/>
+        <rect x="40" y="30" width="48" height="20" rx="8" fill="#34B6F5" opacity=".55"/>
+        <rect x="310" y="36" width="48" height="20" rx="8" fill="#1FCF9B" opacity=".55"/>
+      </svg>
+      <span class="idx">五上 · 人教版</span>
+      <span class="badge"><span class="live"></span>孩子侧</span>
+    </div>
+
+    <div class="p-body">
+      <h3 class="p-title">AI小喵学习台</h3>
+      <p class="p-desc">孩子用：语文 / 数学 / 英语课时、错题、科普、艺体、积分养鸡；已内置跟课视频播放能力，后续按课本继续上内容。</p>
+
+      <div class="tags">
+        <span class="tag a">课本学习</span>
+        <span class="tag b">跟课视频</span>
+        <span class="tag c">积分小鸡</span>
+        <span class="tag d">五上</span>
+      </div>
+
+      <div class="facts">
+        <div class="fact"><div class="k">适用</div><div class="v">小学五上</div></div>
+        <div class="fact"><div class="k">形态</div><div class="v">学习 SPA</div></div>
+        <div class="fact"><div class="k">发布链接</div><div class="v">待挂</div></div>
+      </div>
+
+      <div class="acts">
+        <button class="btn btn-main" id="btnOpenMiao" type="button" disabled style="opacity:.55;cursor:not-allowed">发布链接待挂</button>
+        <button class="btn btn-ghost" id="btnCopyMiao" type="button" disabled style="opacity:.55;cursor:not-allowed">复制链接</button>
+      </div>
+      <div class="link-text" id="linkTextMiao">本地项目：cursor-projects/AI小喵学习台（发布后在此替换正式 URL）</div>
+
+      <details class="more">
+        <summary>模块一览 <span class="arw">⌄</span></summary>
+        <div class="more-in">
+          <ul>
+            <li>课程表、今日仪表盘、语数英课时、错题汇总</li>
+            <li>每日科普、艺体中心、体重管理、积分勋章、小鸡庄园</li>
+            <li>B 站跟课视频组件已就绪，后续按单元补素材</li>
+          </ul>
+        </div>
+      </details>
+
+      <div class="tip">原名「危辣公主学习台」，已统一改为 <b>AI小喵</b>。有正式发布地址后，把本卡按钮改成可点外链即可。</div>
+    </div>
+  </article>
+
+  <!-- 按年龄扩展 -->
+  <div class="shelf-h rise d3"><span class="bar"></span><h2>按年龄扩展</h2><span class="cnt">幼 · 五上 · 模板</span></div>
+
+  <div class="soon-grid rise d3">
+    <article class="soon-card c2">
+      <div class="top"></div>
+      <div class="soon-ico" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+          <rect x="4" y="5" width="20" height="18" rx="3.5" fill="#34B6F5"/>
+          <path d="M8 11h12M8 15h8M8 19h10" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>幼儿园亲子台</h3>
+      <p>模板复制版：大班亲子陪同节奏。完整目标引擎仍以中段 MVP 为准。</p>
+      <a class="soon-state" href="./儿童成长工作台-mvp/ages/kindergarten/index.html" style="text-decoration:none;color:inherit"><i></i>可打开演示页</a>
+    </article>
+
+    <article class="soon-card c3">
+      <div class="top"></div>
+      <div class="soon-ico" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+          <rect x="5" y="7" width="18" height="13" rx="2.5" fill="#8E63FF"/>
+          <path d="M11 12l5 3-5 3V12Z" fill="#fff"/>
+          <path d="M8 22h12" stroke="#FFC83D" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>AI小喵 · 五上</h3>
+      <p>课本学习能力库；已与 MVP 统一 child_id 桥接字段，积分宠物 P1 继续并。</p>
+      <a class="soon-state" href="./legacy-marketplace.html#index.html" style="text-decoration:none;color:inherit"><i></i>打开学习台</a>
+    </article>
+  </div>
+
+  <div class="soon-note rise d3">跑测任务单：<b>儿童成长工作台-mvp/WORKBUDDY-TEST-HANDOFF.md</b>。Playwright 用例在 <b>tests/e2e/</b>。</div>
+
+  <div class="foot rise d4">AI 入口 - ShareDAO<br>更新于 2026-11-16</div>
+
+  </div><!-- /view-home -->
+
+  <!-- 登录 / 注册 -->
+  <div id="view-login" class="view">
+    <div class="page-head">
+      <div class="eyebrow">ACCOUNT / 账号</div>
+      <h2>登录或注册</h2>
+      <p>手机号验证一次，之后自动保持登录。新号码会自动建账号，不用设密码。</p>
+    </div>
+
+    <section class="card" id="loginStep1">
+      <div class="step">STEP 1 · 手机号验证</div>
+      <label class="lb" for="inPhone">手机号</label>
+      <input class="inp" id="inPhone" type="tel" inputmode="numeric" maxlength="11" placeholder="11 位手机号" autocomplete="tel" />
+      <div class="row2">
+        <button class="btn btn-ghost2" id="btnSendCode" type="button">获取验证码</button>
+        <input class="inp inp-code" id="inCode" type="text" inputmode="numeric" maxlength="6" placeholder="6 位验证码" />
+      </div>
+      <button class="btn btn-main full" id="btnVerify" type="button">验证并继续</button>
+      <div class="msg" id="loginMsg"></div>
+      <div class="hint">验证码由 WorkBuddy 平台发送。若提示「未打开手机号登录」，请到应用卡片「云服务 → 身份认证」打开「手机号登录」开关，开关不在这页里。</div>
+    </section>
+
+    <section class="card" id="loginStep2" hidden>
+      <div class="step" id="step2Title">STEP 2 · 完善资料</div>
+      <h3 class="card-h" id="step2Head">介绍一下你</h3>
+      <label class="lb" for="inName">姓名 <i>*</i></label>
+      <input class="inp" id="inName" type="text" maxlength="20" placeholder="怎么称呼你" />
+      <label class="lb" for="inJob">职业 <i>*</i></label>
+      <input class="inp" id="inJob" type="text" maxlength="30" placeholder="比如：产品经理 / 自由职业 / 教师" />
+      <label class="lb" for="inPhoneRo">手机号</label>
+      <input class="inp" id="inPhoneRo" type="tel" disabled />
+      <label class="lb" for="inWechat">微信号 <i>*</i></label>
+      <input class="inp" id="inWechat" type="text" maxlength="40" placeholder="方便后续联系" />
+      <label class="lb" for="inNeed">对 AI 的需求（可选）</label>
+      <textarea class="inp" id="inNeed" rows="3" maxlength="300" placeholder="比如：想把每周复盘自动化 / 想给孩子做英语陪练…"></textarea>
+      <button class="btn btn-main full" id="btnSaveProfile" type="button">保存并进入测评</button>
+      <div class="msg" id="profileMsg"></div>
+      <div class="hint">资料存 WorkBuddy 云端数据库，按账号隔离；每小时自动同步到腾讯文档 Excel 台账，不是点完立刻出现在表格里。带 * 的必填。</div>
+    </section>
+  </div>
+
+  <!-- 测试：登录入口 / 记录列表 -->
+  <div id="view-tests" class="view">
+    <div id="testsGuest">
+      <div class="page-head">
+        <div class="eyebrow">AI NEEDS QUIZ / 需求测评</div>
+        <h2>你先该用哪类 AI 工具</h2>
+        <p>6 道题，约 1 分钟。结果由固定计分规则算出，不是 AI 实时生成，也不构成能力评估。</p>
+      </div>
+      <section class="card center">
+        <div class="guest-ico">&#9678;</div>
+        <h3>登录后参加测试</h3>
+        <p>答题和保存结果都需要账号。登录后可以反复测，每次结果按账号留在云端。</p>
+        <button class="btn btn-main full" id="btnTestsLogin" type="button">登录 / 注册 后参加测试 →</button>
+        <div class="hint">点上面按钮进入登录页。新号码验证后自动建账号，填完资料会回到这一页开始答题。</div>
+      </section>
+    </div>
+
+    <div id="testsUser" hidden>
+      <div class="page-head">
+        <div class="eyebrow">AI NEEDS QUIZ / 需求测评</div>
+        <h2>我的测试</h2>
+        <p>每次测试单独存一条，点任意一条查看那次的结果。</p>
+      </div>
+      <section class="card">
+        <div class="sec-h2">参加测试 <span class="cnt2" id="testsCount"></span></div>
+        <p style="font-size:11px;color:var(--ink2);font-weight:600;line-height:1.75;margin:0 0 12px">6 道题，约 1 分钟。结果按固定计分规则算出，可以反复测，历史记录不会被覆盖。</p>
+        <button class="btn btn-main full" id="btnTestsStart" type="button" style="margin-top:0">开始第一次测评</button>
+      </section>
+      <section class="card">
+        <div class="sec-h2">测评记录 <span class="cnt2" id="testsResultsCount"></span></div>
+        <div id="testsResults"></div>
+        <div class="hint">记录存在 WorkBuddy 云端数据库，按账号隔离；换账号登录看不到别人的结果。</div>
+      </section>
+    </div>
+  </div>
+
+  <!-- 测评答题 -->
+  <div id="view-quiz" class="view">
+    <div class="page-head">
+      <div class="eyebrow">AI NEEDS QUIZ / 需求测评</div>
+      <h2>你先该用哪类 AI 工具</h2>
+      <p>6 道题，约 1 分钟。结果由固定计分规则算出，不是 AI 实时生成，也不构成能力评估。</p>
+    </div>
+    <div class="quiz-progress"><div class="bar"><span id="quizBar"></span></div><div class="pt" id="quizPt">1 / 6</div></div>
+    <section class="card">
+      <div class="q-idx" id="qIdx">第 1 题</div>
+      <h3 class="q-title" id="qTitle"></h3>
+      <div class="opts" id="qOpts"></div>
+      <div class="msg" id="quizMsg"></div>
+    </section>
+    <div class="quiz-nav">
+      <button class="btn btn-ghost2" id="btnPrev" type="button">上一题</button>
+      <button class="btn btn-main" id="btnNext" type="button">下一题</button>
+    </div>
+  </div>
+
+  <!-- 结果 -->
+  <div id="view-result" class="view">
+    <div class="page-head">
+      <div class="eyebrow">RESULT / 结果</div>
+      <h2 id="resTitle">你先该用哪类 AI 工具</h2>
+      <p id="resTime"></p>
+    </div>
+    <section class="card result-card">
+      <div class="res-badge" id="resBadge"></div>
+      <p class="res-summary" id="resSummary"></p>
+      <div class="dims" id="resDims"></div>
+      <div class="res-advice" id="resAdvice"></div>
+      <div class="res-advice" id="resPick"></div>
+      <div class="msg" id="resMsg"></div>
+    </section>
+    <div class="acts2">
+      <button class="btn btn-main" id="btnRetest" type="button">再测一次</button>
+      <button class="btn btn-ghost2" id="btnResMe" type="button">返回测试列表</button>
+    </div>
+  </div>
+
+  <!-- 我的 -->
+  <div id="view-me" class="view">
+    <div id="meGuest">
+      <div class="page-head">
+        <div class="eyebrow">MY PAGE / 我的</div>
+        <h2>我的</h2>
+        <p>登录后可查看注册资料、测评结果，也能反复再测。</p>
+      </div>
+      <section class="card center">
+        <div class="guest-ico">◡</div>
+        <h3>登录后查看你的资料与测评记录</h3>
+        <p>用手机号验证码登录，资料与结果只属于你这个账号。</p>
+        <button class="btn btn-main full" id="btnGoLogin" type="button">注册 / 登录</button>
+      </section>
+    </div>
+
+    <div id="meUser" hidden>
+      <div class="page-head">
+        <div class="eyebrow">MY PAGE / 我的</div>
+        <h2 id="meHello">你好</h2>
+        <p>资料与测评记录只属于当前账号，换账号登录看不到。</p>
+      </div>
+      <section class="card">
+        <div class="sec-h2">注册资料 <button class="mini" id="btnEditProfile" type="button">编辑</button></div>
+        <div class="kv" id="meProfile"></div>
+        <div class="hint">资料每小时自动同步到腾讯文档 Excel 台账「AI 入口 · 用户注册」，不是实时写入；本页显示的是云端数据库里的即时内容。</div>
+      </section>
+      <section class="card">
+        <div class="sec-h2">测评记录 <span class="cnt2" id="meCount"></span></div>
+        <div id="meResults"></div>
+        <button class="btn btn-main full" id="btnStartQuiz" type="button">开始 / 再次测试</button>
+      </section>
+      <section class="card">
+        <button class="btn btn-ghost2 full" id="btnSignOut" type="button" style="margin-top:0">退出登录</button>
+        <div class="hint">多次测试的结果都会保留，按时间倒序排在上面；点任意一条可以回看当次详情。</div>
+      </section>
+    </div>
+  </div>
+
+  <nav class="tabbar" aria-label="主导航">
+    <button class="tab on" data-tab="home" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-8.5Z"/><path d="M9.5 20.5v-6h5v6"/></svg>首页
+    </button>
+    <button class="tab" data-tab="quiz" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>测试
+    </button>
+    <button class="tab" data-tab="me" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>我的
+    </button>
+  </nav>
+</div><!-- /phone -->
+
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
+<script>
+(function(){
+  var CFG={
+    endpoint:"https://ai-supermarket-29985.app.workbuddy.host",
+    oauthRelayBaseUrl:"https://www.workbuddy.cn/v2/as/genie-baas/oauth",
+    publishableKey:"wbpk_Vaxrx1LoAB0QzrbMOXCIba_peyM3C5wWYPdH2jYAtG1QOQF1s6RlkEK"
+  };
+  var LINK="./儿童成长工作台-mvp/";
+  var cloud=null, SESSION=null, PROFILE=null, RESULTS=[], pendingOtp=null, pendingView="tests";
+  var quizAnswers=[], quizIdx=0, editMode=false, busy=false;
+  function $(id){ return document.getElementById(id); }
+  function esc(x){ return String(x==null?"":x).replace(/[&<>"']/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]; }); }
+  function msg(id,text,kind){ var e=$(id); if(!e) return; e.textContent=text||""; e.className="msg"+(kind?" "+kind:""); }
+  function toast(t){ var e=$("toast"); e.textContent=t; e.classList.add("on"); clearTimeout(toast._t); toast._t=setTimeout(function(){ e.classList.remove("on"); },2200); }
+  function errText(e){ if(!e) return "未知错误"; if(typeof e==="string") return e; return e.message||e.error_description||String(e); }
+
+  var QUIZ=[
+    {q:"现在最想让 AI 帮你省下哪件事？",o:[["每天要写、要改的文案和材料","A"],["一遍遍重复点击、复制、填表","B"],["陪孩子或自己练一项技能","C"],["把散落的信息整理成能翻回来的东西","D"]]},
+    {q:"你手头最常出现的重复动作是？",o:[["写总结、改稿、做排版","A"],["把同一份数据从一个软件搬到另一个","B"],["每天固定时间的练习与纠正","C"],["给照片、日记、笔记归档","D"]]},
+    {q:"如果只能先做成一个小工具，你选哪个？",o:[["输入要点就出初稿","A"],["点一下自动跑完一套流程","B"],["每天陪练十分钟并给反馈","C"],["自动把今天记下来、以后能翻","D"]]},
+    {q:"你更希望 AI 帮你把时间花在？",o:[["把想法变成成品","A"],["把流程变得不用人盯","B"],["把坚持变得容易一点","C"],["把经历留下来","D"]]},
+    {q:"你希望结果最后以什么形式留下？",o:[["一篇能直接发出去的内容","A"],["一条固定可复用的流程","B"],["一份能看到进步的记录","C"],["一本能回头翻的册子","D"]]},
+    {q:"眼下最卡住你的是？",o:[["不知道怎么把想法写清楚","A"],["事情太碎、步骤太多","B"],["没人陪练、容易断","C"],["记了但找不回来","D"]]}
+  ];
+  var TYPES={
+    A:{n:"内容生产型",c:"#34B6F5",lead:"先把「写、改、整理」这类活交给 AI",
+       advice:"从一篇固定格式的稿子开始：把要点丢进去让 AI 出初稿，你只改最后 20%。这是最容易当天见效的一类。",
+       pick:"入口里还没有专门做内容生产的工具。可以先看看「孩子成长工作台」是怎么把每天的记录结构化落地的。"},
+    B:{n:"流程自动化型",c:"#8E63FF",lead:"先挑一个每天重复的动作做成固定流程",
+       advice:"别一上来就想全自动。挑一个「每天都要做、步骤固定、结果能检查」的动作，写清输入和输出，再让 AI 接管中间步骤。",
+       pick:"「孩子成长工作台」里的「计划 → 勾选 → 每晚自动归档」就是一条现成的固定流程，可以参考。"},
+    C:{n:"陪伴学习型",c:"#FF7455",lead:"先把「练」变成每天能打开的小工具",
+       advice:"你缺的不是资料，是有人每天陪你走一遍。先定一个 10 分钟的固定动作，做完打个勾，连续一周比一次做两小时有用。",
+       pick:"孩子侧走「AI小喵学习台」（五上课本 + 跟课视频）；家长侧走「孩子成长工作台」做计划与打卡。"},
+    D:{n:"记录沉淀型",c:"#1FCF9B",lead:"先把散落的信息变成能翻回来的资产",
+       advice:"记录的关键不是写得多，是格式固定、每天一条、能按时间找回来。先定几个字段，别追求写长。",
+       pick:"「孩子成长工作台」已经上线：一天一条云端记录，每晚自动归档。新年龄段可用「手机工作台模板」复制改造。"}
+  };
+  var ORDER=["A","B","C","D"];
+
+  /* ---------- 视图 ---------- */
+  var VIEWS=["home","login","tests","quiz","result","me"];
+  function showView(v){
+    VIEWS.forEach(function(k){ var e=$("view-"+k); if(e) e.classList.toggle("on",k===v); });
+    var active=(v==="tests"||v==="quiz"||v==="result")?"quiz":v;
+    document.querySelectorAll(".tab").forEach(function(b){ b.classList.toggle("on",b.dataset.tab===active); });
+    try{ window.scrollTo(0,0); }catch(e){}
+  }
+  function openTests(){ renderTests(); showView("tests"); }
+  function goLogin(next){
+    pendingView=next||"tests"; editMode=false; showLoginStep(1); showView("login");
+  }
+
+  /* ---------- 云端 ---------- */
+  function bootCloud(){
+    try{
+      if(!window.WorkBuddyCloud || !WorkBuddyCloud.createWorkBuddyCloud) throw new Error("云端组件没加载");
+      cloud=WorkBuddyCloud.createWorkBuddyCloud(CFG);
+    }catch(e){ cloud=null; toast("云端组件没加载，登录与保存暂不可用"); }
+  }
+  async function loadMine(){
+    if(!cloud || !SESSION) return;
+    try{
+      var p=await cloud.database.from("profiles").select("*").limit(1);
+      PROFILE=(p && !p.error && Array.isArray(p.data) && p.data[0])?p.data[0]:null;
+      var r=await cloud.database.from("quiz_results").select("*").order("created_at",{ascending:false}).limit(100);
+      RESULTS=(r && !r.error && Array.isArray(r.data))?r.data:[];
+    }catch(e){ toast("读取云端资料失败："+errText(e)); }
+    renderMe();
+  }
+  async function saveProfile(){
+    var name=$("inName").value.trim(), job=$("inJob").value.trim(), wx=$("inWechat").value.trim();
+    var need=$("inNeed").value.trim();
+    if(!name||!job||!wx){ msg("profileMsg","姓名、职业、微信号都要填","bad"); return; }
+    if(!cloud||!SESSION){ msg("profileMsg","还没登录，请先完成手机号验证","bad"); return; }
+    if(busy) return; busy=true;
+    var row={name:name,job:job,phone:$("inPhone").value.trim(),wechat:wx,ai_need:need,updated_at:new Date().toISOString()};
+    msg("profileMsg","正在保存…","");
+    try{
+      var r=await cloud.database.from("profiles").upsert(row,{onConflict:"owner_id"}).select();
+      if(r && r.error) throw new Error(errText(r.error));
+      PROFILE=Object.assign({},PROFILE||{},row);
+      msg("profileMsg","已保存到云端","ok");
+      renderMe();
+      if(editMode){ editMode=false; showView("me"); toast("资料已更新"); }
+      else { toast("注册完成，点「开始测评」做第一次"); showView("tests"); }
+    }catch(e){ msg("profileMsg","保存失败："+errText(e),"bad"); }
+    finally{ busy=false; }
+  }
+
+  /* ---------- 登录 ---------- */
+  function showLoginStep(n){
+    $("loginStep1").hidden = n!==1;
+    $("loginStep2").hidden = n!==2;
+    var h=document.querySelector("#view-login .page-head h2"),
+        p=document.querySelector("#view-login .page-head p");
+    if(h) h.textContent = n===2 ? (editMode?"编辑资料":"完善资料") : "登录或注册";
+    if(p) p.textContent = n===2
+      ? (editMode?"改完保存，云端资料会同步更新。":"再填几项资料，注册完成后直接进入测评。")
+      : "手机号验证一次，之后自动保持登录。新号码会自动建账号，不用设密码。";
+    if(n===2){
+      $("inPhoneRo").value=$("inPhone").value.trim();
+      $("step2Title").textContent=editMode?"编辑资料":"STEP 2 · 完善资料";
+      $("step2Head").textContent=editMode?"改一下你的资料":"介绍一下你";
+      $("btnSaveProfile").textContent=editMode?"保存修改":"保存并进入测评";
+      if(PROFILE){
+        $("inName").value=PROFILE.name||""; $("inJob").value=PROFILE.job||"";
+        $("inWechat").value=PROFILE.wechat||""; $("inNeed").value=PROFILE.ai_need||"";
+      }
+    }
+  }
+  async function sendCode(){
+    var phone=$("inPhone").value.trim();
+    if(!/^1\d{10}$/.test(phone)){ msg("loginMsg","请输入正确的 11 位手机号","bad"); return; }
+    if(!cloud){ msg("loginMsg","云端组件没加载，请刷新页面重试","bad"); return; }
+    if(busy) return; busy=true;
+    msg("loginMsg","正在发送…","");
+    try{
+      var sent=await cloud.auth.sendOtp({phone:phone});
+      if(sent && sent.error){ var em=errText(sent.error);
+        if(/未打开|未开启|未启用|not enabled|disabled|手机号登录|短信/i.test(em))
+          msg("loginMsg","手机号登录还没打开：请到应用卡片「云服务 → 身份认证」打开「手机号登录」开关","bad");
+        else msg("loginMsg","验证码没发出去："+em,"bad");
+        return;
+      }
+      if(!sent || !sent.data || !sent.data.verificationId) throw new Error("没有拿到验证码标识");
+      pendingOtp={phone:phone,verificationId:sent.data.verificationId,isExistingUser:!!sent.data.isExistingUser};
+      msg("loginMsg","验证码已发送，请查收短信","ok");
+    }catch(e){ var t=errText(e);
+      msg("loginMsg",/未打开|未开启|未启用|not enabled|disabled|手机号登录|短信/i.test(t)
+        ?"手机号登录还没打开：请到应用卡片「云服务 → 身份认证」打开「手机号登录」开关"
+        :"验证码没发出去："+t,"bad");
+    }finally{ busy=false; }
+  }
+  async function verifyCode(){
+    var phone=$("inPhone").value.trim(), token=$("inCode").value.trim();
+    if(!/^1\d{10}$/.test(phone)){ msg("loginMsg","请输入正确的 11 位手机号","bad"); return; }
+    if(!pendingOtp || pendingOtp.phone!==phone){ msg("loginMsg","请先给这个手机号获取验证码","bad"); return; }
+    if(!/^\d{6}$/.test(token)){ msg("loginMsg","请输入 6 位短信验证码","bad"); return; }
+    if(!cloud) return;
+    if(busy) return; busy=true;
+    msg("loginMsg","正在验证…","");
+    try{
+      var done=await cloud.auth.verifyOtp({phone:pendingOtp.phone,verificationId:pendingOtp.verificationId,
+        isExistingUser:pendingOtp.isExistingUser,token:token});
+      if(done && done.error) throw new Error(errText(done.error));
+      var s=await cloud.auth.getSession();
+      if(!s || s.error || !s.data) throw new Error("登录态没建立，请重新验证");
+      SESSION=s.data; pendingOtp=null;
+      await loadMine();
+      msg("loginMsg","","");
+      if(!PROFILE){ editMode=false; showLoginStep(2); toast("验证成功，再填一下资料"); }
+      else { showView(pendingView==="me"?"me":"tests"); toast("已登录，可查看测试记录"); }
+    }catch(e){ msg("loginMsg","验证没通过："+errText(e)+"（验证码不对可以重试，不用重新获取）","bad"); }
+    finally{ busy=false; }
+  }
+
+  /* ---------- 测评 ---------- */
+  function startQuiz(){ quizAnswers=[]; quizIdx=0; renderQuestion(); showView("quiz"); }
+  function renderQuestion(){
+    var item=QUIZ[quizIdx];
+    $("qIdx").textContent="第 "+(quizIdx+1)+" 题 / 共 "+QUIZ.length+" 题";
+    $("qTitle").textContent=item.q;
+    $("quizPt").textContent=(quizIdx+1)+" / "+QUIZ.length;
+    $("quizBar").style.width=((quizIdx+1)/QUIZ.length*100)+"%";
+    var box=$("qOpts"); box.innerHTML="";
+    item.o.forEach(function(pair,i){
+      var b=document.createElement("button");
+      b.type="button"; b.className="opt"+(quizAnswers[quizIdx]===pair[1]?" on":"");
+      b.innerHTML='<span class="rd"></span><span>'+esc(pair[0])+'</span>';
+      b.addEventListener("click",function(){
+        quizAnswers[quizIdx]=pair[1]; msg("quizMsg","","");
+        box.querySelectorAll(".opt").forEach(function(x,j){ x.classList.toggle("on",j===i); });
+      });
+      box.appendChild(b);
+    });
+    $("btnPrev").disabled=quizIdx===0;
+    $("btnNext").textContent=quizIdx===QUIZ.length-1?"提交并查看结果":"下一题";
+    msg("quizMsg","","");
+  }
+  function calcResult(){
+    var d={A:0,B:0,C:0,D:0};
+    quizAnswers.forEach(function(k){ if(d[k]!==undefined) d[k]++; });
+    var best="A"; ORDER.forEach(function(k){ if(d[k]>d[best]) best=k; });
+    return {key:best,dims:d,score:Math.round(d[best]/QUIZ.length*100),
+      title:TYPES[best].n,
+      summary:"6 题里有 "+d[best]+" 题落在「"+TYPES[best].n+"」。"+TYPES[best].lead+"。"};
+  }
+  function drawResult(r,timeText,saved){
+    $("resBadge").textContent=r.title+" · "+r.score+"%";
+    $("resBadge").style.background="linear-gradient(135deg,"+TYPES[r.key].c+",#8E63FF)";
+    $("resSummary").textContent=r.summary;
+    $("resTime").textContent=timeText||"";
+    var box=$("resDims"); box.innerHTML="";
+    ORDER.forEach(function(k){
+      var pct=Math.round((r.dims[k]||0)/QUIZ.length*100);
+      var row=document.createElement("div"); row.className="dim";
+      row.innerHTML='<span class="dn">'+TYPES[k].n+'</span><span class="db"><i style="width:'+pct+'%;background:'+TYPES[k].c+'"></i></span><span class="dv">'+pct+'%</span>';
+      box.appendChild(row);
+    });
+    $("resAdvice").innerHTML="<b>怎么开始</b>"+esc(TYPES[r.key].advice);
+    $("resPick").innerHTML="<b>货架上现在有什么</b>"+esc(TYPES[r.key].pick);
+    msg("resMsg",saved||"","");
+  }
+  function fmtTime(t){ if(!t) return ""; var s=String(t).replace("T"," "); return s.length>=16?s.slice(0,16):s; }
+  async function submitQuiz(){
+    if(quizAnswers.length<QUIZ.length){ msg("quizMsg","还有题没选完","bad"); return; }
+    if(!cloud||!SESSION){ msg("quizMsg","登录状态失效，请重新登录","bad"); showView("login"); return; }
+    if(busy) return; busy=true;
+    msg("quizMsg","正在保存本次结果…","");
+    var r=calcResult();
+    try{
+      var ins=await cloud.database.from("quiz_results").insert({
+        answers:JSON.stringify({a:quizAnswers,d:r.dims}),
+        score:r.score, result_key:r.key, result_title:r.title, summary:r.summary
+      }).select();
+      if(ins && ins.error) throw new Error(errText(ins.error));
+      var row=(ins && Array.isArray(ins.data) && ins.data[0])?ins.data[0]:null;
+      if(row) RESULTS.unshift(row);
+      drawResult(r,fmtTime(row?row.created_at:new Date().toISOString())+" · 本次结果","已保存到云端，可在「我的」里回看");
+      renderMe(); showView("result");
+    }catch(e){ msg("quizMsg","结果没保存成功："+errText(e)+"。可以重试提交，不会生成假记录","bad"); }
+    finally{ busy=false; }
+  }
+  function openHistory(row){
+    var raw=row.answers||"{}", pack={};
+    try{ pack=JSON.parse(raw); }catch(e){}
+    var key=row.result_key||"A"; if(!TYPES[key]) key="A";
+    drawResult({key:key,dims:pack.d||{A:0,B:0,C:0,D:0},score:row.score||0,
+      title:row.result_title||TYPES[key].n,summary:row.summary||""},
+      fmtTime(row.created_at)+" · 历史结果","这是已保存的一次结果，不会重复写入");
+    showView("result");
+    $("btnRetest").textContent="再测一次";
+  }
+
+  /* ---------- 测试页 / 我的 ---------- */
+  function fillResults(box,emptyText){
+    box.innerHTML="";
+    if(!RESULTS.length){
+      var e=document.createElement("div"); e.className="empty";
+      e.textContent=emptyText; box.appendChild(e); return;
+    }
+    RESULTS.forEach(function(row,i){
+      var b=document.createElement("button"); b.type="button"; b.className="hist";
+      b.innerHTML='<span class="hn">'+(RESULTS.length-i)+'</span><span class="ht"><b>'+esc(row.result_title||"测评结果")+'</b><small>'+esc(fmtTime(row.created_at))+' · 点击查看结果</small></span><span class="hp">'+(row.score||0)+'%</span>';
+      b.addEventListener("click",function(){ openHistory(row); });
+      box.appendChild(b);
+    });
+  }
+  function renderTests(){
+    var logged=!!SESSION;
+    $("testsGuest").hidden=logged; $("testsUser").hidden=!logged;
+    if(!logged) return;
+    $("testsCount").textContent=RESULTS.length?RESULTS.length+" 次记录":"还没有记录";
+    $("testsResultsCount").textContent=RESULTS.length?RESULTS.length+" 次":"还没有记录";
+    $("btnTestsStart").textContent=RESULTS.length?"再测一次":"开始第一次测评";
+    fillResults($("testsResults"),"还没有测评记录，点上面按钮做第一次");
+  }
+  function renderMe(){
+    var logged=!!SESSION;
+    $("meGuest").hidden=logged; $("meUser").hidden=!logged;
+    renderTests();
+    if(!logged) return;
+    $("meHello").textContent="你好，"+(PROFILE&&PROFILE.name?PROFILE.name:"朋友");
+    var kv=$("meProfile"); kv.innerHTML="";
+    var rows=[["姓名",PROFILE&&PROFILE.name],["职业",PROFILE&&PROFILE.job],
+      ["手机号",PROFILE&&PROFILE.phone],["微信号",PROFILE&&PROFILE.wechat],
+      ["对 AI 的需求",PROFILE&&PROFILE.ai_need]];
+    rows.forEach(function(p){
+      var d=document.createElement("div"); d.className="kv-row";
+      d.innerHTML='<span class="k">'+p[0]+'</span><span class="v'+(p[1]?'':' muted')+'">'+esc(p[1]||"未填写")+'</span>';
+      kv.appendChild(d);
+    });
+    $("meCount").textContent=RESULTS.length?RESULTS.length+" 次":"还没有记录";
+    fillResults($("meResults"),"还没有测评记录，点下面按钮做第一次");
+  }
+
+  /* ---------- 绑定 ---------- */
+  if($("btnCopy")) $("btnCopy").addEventListener("click",function(){ toast("正在打开孩子端…"); });
+  if($("btnOpen")) $("btnOpen").addEventListener("click",function(){ toast("正在打开家长端 MVP…"); });
+  $("btnHeroQuiz").addEventListener("click",function(){ if(SESSION) startQuiz(); else openTests(); });
+  $("btnSendCode").addEventListener("click",sendCode);
+  $("btnVerify").addEventListener("click",verifyCode);
+  $("inPhone").addEventListener("input",function(){ msg("loginMsg","",""); });
+  $("btnSaveProfile").addEventListener("click",saveProfile);
+  $("btnTestsLogin").addEventListener("click",function(){ goLogin("tests"); });
+  $("btnTestsStart").addEventListener("click",startQuiz);
+  $("btnGoLogin").addEventListener("click",function(){ goLogin("me"); });
+  $("btnEditProfile").addEventListener("click",function(){ editMode=true; showLoginStep(2); showView("login"); });
+  $("btnStartQuiz").addEventListener("click",startQuiz);
+  $("btnRetest").addEventListener("click",startQuiz);
+  $("btnResMe").addEventListener("click",function(){ showView("tests"); });
+  $("btnPrev").addEventListener("click",function(){ if(quizIdx>0){ quizIdx--; renderQuestion(); } });
+  $("btnNext").addEventListener("click",function(){
+    if(quizAnswers[quizIdx]===undefined){ msg("quizMsg","先选一个答案","bad"); return; }
+    if(quizIdx<QUIZ.length-1){ quizIdx++; renderQuestion(); } else submitQuiz();
+  });
+  $("btnSignOut").addEventListener("click",async function(){
+    if(!cloud) return;
+    try{ await cloud.auth.signOut(); }catch(e){}
+    SESSION=null; PROFILE=null; RESULTS=[]; pendingOtp=null;
+    renderMe(); showView("home"); toast("已退出登录");
+  });
+  document.querySelectorAll(".tab").forEach(function(b){
+    b.addEventListener("click",function(){
+      var v=b.dataset.tab;
+      if(v==="home") showView("home");
+      else if(v==="quiz") openTests();
+      else showView("me");
+    });
+  });
+
+  /* ---------- 启动 ---------- */
+  bootCloud();
+  renderMe();
+  showView("home");
+  (async function(){
+    if(!cloud) return;
+    try{
+      var s=await cloud.auth.getSession();
+      SESSION=(s && !s.error && s.data)?s.data:null;
+      if(SESSION) await loadMine();
+    }catch(e){ SESSION=null; }
+    renderMe();
+  })();
+})();
+</script>
+</body>
+</html>
