@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "id": "07-shopping-day-at-the-market",
+    "titleEn": "Shopping Day at the Market",
+    "titleZh": "热闹的市场购物日",
+    "badge": "SONG 07",
+    "titlePage": "Shopping Day at the Market · 热闹的市场购物日",
+    "cover": "assets/cover.jpg",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.182390+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Let's go shopping at the market today,",
+      "zh": "今天我们一起去市场购物吧，",
+      "keys": []
+    },
+    {
+      "en": "We shop at the stores along the way.",
+      "zh": "一路上，我们逛过一家家商店。",
+      "keys": []
+    },
+    {
+      "en": "Every store has something to show,",
+      "zh": "每家商店都有值得一看的东西，",
+      "keys": []
+    },
+    {
+      "en": "Which one shall we visit? Come on, let's go!",
+      "zh": "我们要去哪一家？来吧，出发！",
+      "keys": []
+    },
+    {
+      "en": "What's the price? Let's have a look,",
+      "zh": "价格是多少？我们来看看，",
+      "keys": []
+    },
+    {
+      "en": "This little toy is in our book.",
+      "zh": "这件小玩具也在我们的购物清单上。",
+      "keys": []
+    },
+    {
+      "en": "That shiny bike is expensive,",
+      "zh": "那辆闪亮的自行车价格很贵，",
+      "keys": []
+    },
+    {
+      "en": "But this small ball is cheap and nice.",
+      "zh": "不过这个小球便宜又不错。",
+      "keys": []
+    },
+    {
+      "en": "People sell their things with care,",
+      "zh": "人们认真地出售自己的商品，",
+      "keys": []
+    },
+    {
+      "en": "A customer waits to buy a bear.",
+      "zh": "一位顾客正等着买一只小熊。",
+      "keys": []
+    },
+    {
+      "en": "Some things are on sale today,",
+      "zh": "今天有些商品正在特价销售，",
+      "keys": []
+    },
+    {
+      "en": "Let's choose wisely before we pay.",
+      "zh": "付款之前，让我们明智地挑选。",
+      "keys": []
+    },
+    {
+      "en": "How much does this little game cost?",
+      "zh": "这个小游戏要花多少钱？",
+      "keys": []
+    },
+    {
+      "en": "Let's check our money, none is lost.",
+      "zh": "我们检查一下自己的钱，别漏算了。",
+      "keys": []
+    },
+    {
+      "en": "I have my wallet here with me,",
+      "zh": "我的钱包就在这里，",
+      "keys": []
+    },
+    {
+      "en": "I'll spend my coins responsibly.",
+      "zh": "我要负责任地花掉自己的硬币。",
+      "keys": []
+    },
+    {
+      "en": "Can we afford this extra treat?",
+      "zh": "我们买得起这份额外的小点心吗？",
+      "keys": []
+    },
+    {
+      "en": "Let's make a choice that's fair and neat.",
+      "zh": "让我们做一个公平又妥当的选择。",
+      "keys": []
+    },
+    {
+      "en": "We pay the price and take our bag,",
+      "zh": "付好价钱，拿起购物袋，",
+      "keys": []
+    },
+    {
+      "en": "Shopping together makes us glad!",
+      "zh": "一起购物真让人开心！",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 8.28,
+      "end": 12.22
+    },
+    {
+      "start": 12.22,
+      "end": 18.34
+    },
+    {
+      "start": 18.34,
+      "end": 22.06
+    },
+    {
+      "start": 22.06,
+      "end": 27.56
+    },
+    {
+      "start": 27.56,
+      "end": 30.5
+    },
+    {
+      "start": 30.5,
+      "end": 32.74
+    },
+    {
+      "start": 32.74,
+      "end": 35.32
+    },
+    {
+      "start": 35.32,
+      "end": 39.82
+    },
+    {
+      "start": 39.82,
+      "end": 44.48
+    },
+    {
+      "start": 44.48,
+      "end": 48.8
+    },
+    {
+      "start": 48.8,
+      "end": 53.16
+    },
+    {
+      "start": 53.16,
+      "end": 57.2
+    },
+    {
+      "start": 57.2,
+      "end": 63.54
+    },
+    {
+      "start": 63.54,
+      "end": 66.74
+    },
+    {
+      "start": 66.74,
+      "end": 72.18
+    },
+    {
+      "start": 72.18,
+      "end": 76.2
+    },
+    {
+      "start": 76.2,
+      "end": 81.74
+    },
+    {
+      "start": 81.74,
+      "end": 85.46
+    },
+    {
+      "start": 85.46,
+      "end": 90.54
+    },
+    {
+      "start": 90.54,
+      "end": 94.54
+    }
+  ]
+}

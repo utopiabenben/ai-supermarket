@@ -1,0 +1,84 @@
+﻿SONG 25  The Magic of Numbers · 数字的魔法 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  numbers         /ˈnʌmbəz/              数字               ← 第 01 行：Numbers are magic, come and see,
+02  magic           /ˈmædʒɪk/              魔法               ← 第 01 行：Numbers are magic, come and see,
+03  count           /kaʊnt/                数数；计算            ← 第 02 行：They help us count so carefully.
+04  help            /help/                 帮助               ← 第 02 行：They help us count so carefully.
+05  carefully       /ˈkeəfəli/             仔细地              ← 第 02 行：They help us count so carefully.
+06  add             /æd/                   加；增加             ← 第 03 行：Add two and three, what do we get?
+07  five            /faɪv/                 五                ← 第 04 行：Five bright stars we won't forget.
+08  stars           /stɑːz/                星星               ← 第 04 行：Five bright stars we won't forget.
+09  won't           /wəʊnt/                不会               ← 第 04 行：Five bright stars we won't forget.
+10  forget          /fəˈɡet/               忘记               ← 第 04 行：Five bright stars we won't forget.
+11  plus            /plʌs/                 加；加上             ← 第 05 行：Plus and minus, big or small,
+12  minus           /ˈmaɪnəs/              减；减去             ← 第 05 行：Plus and minus, big or small,
+13  calculate       /ˈkælkjuleɪt/          计算               ← 第 06 行：We can calculate them all.
+14  circle          /ˈsɜːkl/               圆；圆圈；圆形          ← 第 07 行：A circle, a square, a triangle, too,
+15  square          /skweə(r)/             广场               ← 第 07 行：A circle, a square, a triangle, too,
+16  triangle        /ˈtraɪæŋɡl/            三角形              ← 第 07 行：A circle, a square, a triangle, too,
+17  shape           /ʃeɪp/                 形状               ← 第 08 行：Each has a shape for me and you.
+18  mile            /maɪl/                 英里               ← 第 09 行：Measure the length, count the mile,
+19  measure         /ˈmeʒə(r)/             测量               ← 第 09 行：Measure the length, count the mile,
+20  length          /leŋθ/                 长度               ← 第 09 行：Measure the length, count the mile,
+21  maths           /mæθs/                 数学               ← 第 10 行：Maths makes every problem worthwhile.
+22  problem         /ˈprɒbləm/             难题               ← 第 10 行：Maths makes every problem worthwhile.
+23  worthwhile      /ˌwɜːθˈwaɪl/           值得的              ← 第 10 行：Maths makes every problem worthwhile.
+24  zero            /ˈzɪərəʊ/              um. 零；零          ← 第 11 行：Zero to a million, let's explore,
+25  million         /ˈmɪljən/              百万               ← 第 11 行：Zero to a million, let's explore,
+26  explore         /ɪkˈsplɔː(r)/          探险；探索            ← 第 11 行：Zero to a million, let's explore,
+27  open            /ˈəʊpən/               打开               ← 第 12 行：Numbers open up a thousand doors.
+28  thousand        /ˈθaʊzənd/             千百               ← 第 12 行：Numbers open up a thousand doors.
+29  number          /ˈnʌmbə(r)/            数字；号码；数量         ← 第 13 行：A number tells us what we see,
+30  addition        /əˈdɪʃn/               加法；增加            ← 第 14 行：Addition joins them carefully.
+31  twice           /twaɪs/                两次；两倍            ← 第 15 行：Twice the number, then divide,
+32  quarter         /ˈkwɔːtə(r)/           四分之一；一刻钟         ← 第 16 行：A quarter makes one part inside.
+33  area            /ˈeəriə/               面积；地区            ← 第 17 行：Find the area, measure an inch,
+34  inch            /ɪntʃ/                 英寸               ← 第 17 行：Find the area, measure an inch,
+35  double          /ˈdʌbl/                双倍的；加倍；双倍        ← 第 18 行：A double length is twice as much.
+36  average         /ˈævərɪdʒ/             平均数；平均的；平均       ← 第 19 行：The average helps us compare,
+37  degree          /dɪˈɡriː/              度数；学位            ← 第 20 行：A degree can measure heat in air.
+38  metre           /ˈmiːtə(r)/            米；公尺             ← 第 21 行：A metre, a figure, equal and clear,
+39  equal           /ˈiːkwəl/              相等的；平等的          ← 第 21 行：A metre, a figure, equal and clear,
+40  figure          /ˈfɪɡə(r)/             数字；图形            ← 第 21 行：A metre, a figure, equal and clear,
+
+【重点词组 · 28 条，全部为歌词连续原文】
+  Add two and three          二加三                ← 第 03 行：Add two and three, what do we get?
+  Numbers are magic          数字有魔法              ← 第 01 行：Numbers are magic, come and see,
+  come and see               快来看看               ← 第 01 行：Numbers are magic, come and see,
+  They help us count         它们帮我们数数            ← 第 02 行：They help us count so carefully.
+  so carefully               认认真真地              ← 第 02 行：They help us count so carefully.
+  what do we get             我们得到什么             ← 第 03 行：Add two and three, what do we get?
+  Five bright stars          五颗亮星星              ← 第 04 行：Five bright stars we won't forget.
+  we won't forget            我们不会忘记             ← 第 04 行：Five bright stars we won't forget.
+  Plus and minus             加与减                ← 第 05 行：Plus and minus, big or small,
+  big or small               或大或小               ← 第 05 行：Plus and minus, big or small,
+  We can calculate them all  我们都能算出来            ← 第 06 行：We can calculate them all.
+  a triangle, too            还有三角形              ← 第 07 行：A circle, a square, a triangle, too,
+  Each has a shape           各有各的形状             ← 第 08 行：Each has a shape for me and you.
+  Measure the length         测量长度               ← 第 09 行：Measure the length, count the mile,
+  count the mile             数一数里程              ← 第 09 行：Measure the length, count the mile,
+  Maths makes every problem worthwhile 数学让每道题都值得          ← 第 10 行：Maths makes every problem worthwhile.
+  Zero to a million          从零到一百万             ← 第 11 行：Zero to a million, let's explore,
+  let's explore              一起去探索              ← 第 11 行：Zero to a million, let's explore,
+  Numbers open up a thousand doors 数字打开千百扇门           ← 第 12 行：Numbers open up a thousand doors.
+  Addition joins them carefully 加法把它们仔细合起来         ← 第 14 行：Addition joins them carefully.
+  then divide                然后再相除              ← 第 15 行：Twice the number, then divide,
+  A quarter makes one part inside 四分之一是其中一份          ← 第 16 行：A quarter makes one part inside.
+  Find the area              求出面积               ← 第 17 行：Find the area, measure an inch,
+  measure an inch            量一寸                ← 第 17 行：Find the area, measure an inch,
+  A double length            两倍的长度              ← 第 18 行：A double length is twice as much.
+  The average helps us compare 平均数帮我们比较           ← 第 19 行：The average helps us compare,
+  A degree can measure heat in air 一度可以量出气温           ← 第 20 行：A degree can measure heat in air.
+  Maths makes the answer appear 数学让答案显现            ← 第 22 行：Maths makes the answer appear.
+
+【实唱说明】
+  音频从 0 秒直接开唱，首句时间钳到 0.1 秒；base.en 在中段出现幻觉，采用 small.en 时间轴。
+
+【最终复核】单词 40/40、重点词组 28/28 逐字出自歌词；非歌词内容 0 条。
+

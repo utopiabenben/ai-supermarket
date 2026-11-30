@@ -57,10 +57,22 @@ const server = http.createServer(async (req, res) => {
   }
 
   if (req.method === 'POST' && req.url === '/auth/wechat') {
-    json(res, 501, {
-      message:
-        'WeChat code exchange not implemented yet. Use email login or set up platform /auth/wechat.',
-    })
+    try {
+      const raw = await readBody(req)
+      const upstream = await fetch(`${platformBase}/auth/wechat`, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: raw || '{}',
+      })
+      const text = await upstream.text()
+      res.writeHead(upstream.status, {
+        'content-type': 'application/json',
+        'access-control-allow-origin': '*',
+      })
+      res.end(text || '{}')
+    } catch (e) {
+      json(res, 500, { message: e instanceof Error ? e.message : 'wechat proxy error' })
+    }
     return
   }
 

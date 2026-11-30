@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "id": "04-the-rainbow-food-parade",
+    "titleEn": "The Rainbow Food Parade",
+    "titleZh": "彩虹食物大游行",
+    "badge": "SONG 04",
+    "titlePage": "The Rainbow Food Parade · 彩虹食物大游行",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.134785+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Come to the garden, look and see,",
+      "zh": "来到菜园看一看，",
+      "keys": []
+    },
+    {
+      "en": "Every vegetable grows for you and me.",
+      "zh": "各种蔬菜为我们生长。",
+      "keys": []
+    },
+    {
+      "en": "A potato, a tomato, a carrot so bright,",
+      "zh": "土豆、西红柿、胡萝卜，颜色真鲜亮，",
+      "keys": []
+    },
+    {
+      "en": "With corn and a bean, what a colorful sight!",
+      "zh": "还有玉米和豆子，景色多么丰富！",
+      "keys": []
+    },
+    {
+      "en": "We have chicken and beef today,",
+      "zh": "今天有鸡肉和牛肉，",
+      "keys": []
+    },
+    {
+      "en": "And pork and mutton on the tray.",
+      "zh": "托盘里还有猪肉和羊肉。",
+      "keys": []
+    },
+    {
+      "en": "A cucumber cool, cabbage green,",
+      "zh": "清爽的黄瓜，绿色的卷心菜，",
+      "keys": []
+    },
+    {
+      "en": "Good meat and greens make a lovely scene.",
+      "zh": "荤素搭配，构成美好的画面。",
+      "keys": []
+    },
+    {
+      "en": "Good food gives us energy,",
+      "zh": "美味的食物给我们能量，",
+      "keys": []
+    },
+    {
+      "en": "We eat rice and an egg for tea.",
+      "zh": "我们吃米饭和鸡蛋。",
+      "keys": []
+    },
+    {
+      "en": "Keep every bite fresh and bright,",
+      "zh": "让每一口都保持新鲜美味，",
+      "keys": []
+    },
+    {
+      "en": "Let's make a meal that feels just right.",
+      "zh": "一起做一顿恰到好处的饭。",
+      "keys": []
+    },
+    {
+      "en": "A cake, a noodle, and bread to share,",
+      "zh": "蛋糕、面条和面包可以一起分享，",
+      "keys": []
+    },
+    {
+      "en": "A pizza with cream—what a pair!",
+      "zh": "奶油比萨，真是绝妙搭配！",
+      "keys": []
+    },
+    {
+      "en": "A dumpling here, a hamburger too,",
+      "zh": "这里有饺子，也有汉堡，",
+      "keys": []
+    },
+    {
+      "en": "Chocolate treats for me and you.",
+      "zh": "还有你我都喜欢的巧克力甜点。",
+      "keys": []
+    },
+    {
+      "en": "A candy sweet, a sandwich neat,",
+      "zh": "甜甜的糖果，整齐的三明治，",
+      "keys": []
+    },
+    {
+      "en": "A chip to crunch, what a treat!",
+      "zh": "香脆的薯片，真是美味！",
+      "keys": []
+    },
+    {
+      "en": "Some cheese and tofu on our plate,",
+      "zh": "盘子里还有奶酪和豆腐，",
+      "keys": []
+    },
+    {
+      "en": "Good things to share with every mate.",
+      "zh": "好东西要和每一位朋友分享。",
+      "keys": []
+    },
+    {
+      "en": "Pour yogurt in a bowl with care,",
+      "zh": "小心地把酸奶倒进碗里，",
+      "keys": []
+    },
+    {
+      "en": "Cook a steak and cookie to share.",
+      "zh": "煎一块牛排，分享小甜饼。",
+      "keys": []
+    },
+    {
+      "en": "Flip a pancake in the morning sun,",
+      "zh": "在早晨的阳光下翻一翻薄煎饼，",
+      "keys": []
+    },
+    {
+      "en": "A biscuit makes the picnic fun.",
+      "zh": "再带上饼干，野餐更有趣。",
+      "keys": []
+    },
+    {
+      "en": "A salad fresh, porridge warm,",
+      "zh": "新鲜的沙拉，热乎乎的粥，",
+      "keys": []
+    },
+    {
+      "en": "Spread butter on bread before we go,",
+      "zh": "出发前在面包上抹一点黄油。",
+      "keys": []
+    },
+    {
+      "en": "Try ice-cream and a hotdog too,",
+      "zh": "再尝尝冰淇淋和热狗，",
+      "keys": []
+    },
+    {
+      "en": "Good food is fun to share with you!",
+      "zh": "美食和朋友分享，快乐更多！",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0.1,
+      "end": 4.0
+    },
+    {
+      "start": 4.0,
+      "end": 7.24
+    },
+    {
+      "start": 7.24,
+      "end": 10.56
+    },
+    {
+      "start": 10.56,
+      "end": 13.68
+    },
+    {
+      "start": 13.68,
+      "end": 16.88
+    },
+    {
+      "start": 16.88,
+      "end": 20.1
+    },
+    {
+      "start": 20.1,
+      "end": 23.36
+    },
+    {
+      "start": 23.36,
+      "end": 26.62
+    },
+    {
+      "start": 26.62,
+      "end": 29.56
+    },
+    {
+      "start": 29.56,
+      "end": 33.04
+    },
+    {
+      "start": 33.04,
+      "end": 36.14
+    },
+    {
+      "start": 36.14,
+      "end": 42.0
+    },
+    {
+      "start": 42.0,
+      "end": 45.06
+    },
+    {
+      "start": 45.06,
+      "end": 48.32
+    },
+    {
+      "start": 48.32,
+      "end": 51.98
+    },
+    {
+      "start": 51.98,
+      "end": 54.64
+    },
+    {
+      "start": 54.64,
+      "end": 57.8
+    },
+    {
+      "start": 57.8,
+      "end": 61.52
+    },
+    {
+      "start": 61.52,
+      "end": 64.22
+    },
+    {
+      "start": 64.22,
+      "end": 67.4
+    },
+    {
+      "start": 67.4,
+      "end": 70.72
+    },
+    {
+      "start": 70.72,
+      "end": 73.92
+    },
+    {
+      "start": 73.92,
+      "end": 77.0
+    },
+    {
+      "start": 77.0,
+      "end": 83.1
+    },
+    {
+      "start": 83.1,
+      "end": 87.04
+    },
+    {
+      "start": 87.04,
+      "end": 89.84
+    },
+    {
+      "start": 89.84,
+      "end": 94.62
+    },
+    {
+      "start": 94.62,
+      "end": 98.62
+    }
+  ]
+}

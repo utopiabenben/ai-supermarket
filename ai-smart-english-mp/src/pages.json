@@ -24,6 +24,18 @@
       "style": {
         "navigationBarTitleText": "家长中心"
       }
+    },
+    {
+      "path": "pages/songs/list",
+      "style": {
+        "navigationBarTitleText": "歌曲跟唱"
+      }
+    },
+    {
+      "path": "pages/songs/player",
+      "style": {
+        "navigationBarTitleText": "歌曲播放"
+      }
     }
   ],
   "globalStyle": {

@@ -1,0 +1,72 @@
+﻿SONG 04  The Rainbow Food Parade · 彩虹食物大游行 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  vegetable       /vˈɛdʒtəbəl/           蔬菜               ← 第 02 行：Every vegetable grows for you and me.
+02  potato          /pətˈeɪtˌoʊ/           土豆               ← 第 03 行：A potato, a tomato, a carrot so bright,
+03  tomato          /təmˈeɪtˌoʊ/           西红柿              ← 第 03 行：A potato, a tomato, a carrot so bright,
+04  carrot          /kˈærət/               胡萝卜              ← 第 03 行：A potato, a tomato, a carrot so bright,
+05  corn            /kˈɔrn/                玉米               ← 第 04 行：With corn and a bean, what a colorful sight!
+06  bean            /bˈin/                 豆；豆科植物           ← 第 04 行：With corn and a bean, what a colorful sight!
+07  sight           /sˈaɪt/                视力；风景；看见         ← 第 04 行：With corn and a bean, what a colorful sight!
+08  chicken         /tʃˈɪkən/              小鸡；鸡肉            ← 第 05 行：We have chicken and beef today,
+09  beef            /bˈif/                 牛肉               ← 第 05 行：We have chicken and beef today,
+10  mutton          /mˈʌtən/               羊肉               ← 第 06 行：And pork and mutton on the tray.
+11  pork            /pˈɔrk/                猪肉               ← 第 06 行：And pork and mutton on the tray.
+12  cabbage         /kˈæbədʒ/              卷心菜；洋白菜          ← 第 07 行：A cucumber cool, cabbage green,
+13  cucumber        /kjˈukəmbɚ/            黄瓜；胡瓜            ← 第 07 行：A cucumber cool, cabbage green,
+14  meat            /mˈit/                 肉；肉类             ← 第 08 行：Good meat and greens make a lovely scene.
+15  food            /fˈud/                 食物               ← 第 09 行：Good food gives us energy,
+16  rice            /rˈaɪs/                稻米；米饭            ← 第 10 行：We eat rice and an egg for tea.
+17  egg             /ˈɛɡ/                  蛋；卵              ← 第 10 行：We eat rice and an egg for tea.
+18  fresh           /frˈɛʃ/                新鲜的              ← 第 11 行：Keep every bite fresh and bright,
+19  cake            /kˈeɪk/                蛋糕               ← 第 13 行：A cake, a noodle, and bread to share,
+20  noodle          /nˈudəl/               面条               ← 第 13 行：A cake, a noodle, and bread to share,
+21  bread           /brˈɛd/                面包               ← 第 13 行：A cake, a noodle, and bread to share,
+22  pizza           /pˈitsə/               比萨饼              ← 第 14 行：A pizza with cream—what a pair!
+23  cream           /krˈim/                奶油               ← 第 14 行：A pizza with cream—what a pair!
+24  dumpling        /dˈʌmplɪŋ/             饺子               ← 第 15 行：A dumpling here, a hamburger too,
+25  hamburger       /hˈæmbɚɡɚ/             汉堡包              ← 第 15 行：A dumpling here, a hamburger too,
+26  chocolate       /tʃˈɔklət/             巧克力              ← 第 16 行：Chocolate treats for me and you.
+27  candy           /kˈændi/               糖果               ← 第 17 行：A candy sweet, a sandwich neat,
+28  sandwich        /sˈændwɪtʃ/            三明治              ← 第 17 行：A candy sweet, a sandwich neat,
+29  chip            /tʃˈɪp/                炸薯条；碎片           ← 第 18 行：A chip to crunch, what a treat!
+30  cheese          /tʃˈiz/                奶酪               ← 第 19 行：Some cheese and tofu on our plate,
+31  tofu            /tˈoʊfu/               豆腐               ← 第 19 行：Some cheese and tofu on our plate,
+32  yogurt          /jˈoʊɡɚt/              酸奶               ← 第 21 行：Pour yogurt in a bowl with care,
+33  steak           /stˈeɪk/               牛排；肉排；鱼排         ← 第 22 行：Cook a steak and cookie to share.
+34  cookie          /kˈʊki/                小甜饼              ← 第 22 行：Cook a steak and cookie to share.
+35  pancake         /pˈænkˌeɪk/            薄饼               ← 第 23 行：Flip a pancake in the morning sun,
+36  biscuit         /bˈɪskət/              饼干               ← 第 24 行：A biscuit makes the picnic fun.
+37  salad           /sˈæləd/               沙拉               ← 第 25 行：A salad fresh, porridge warm,
+38  porridge        /pˈɔrədʒ/              稀饭；粥             ← 第 25 行：A salad fresh, porridge warm,
+39  butter          /bˈʌtɚ/                黄油；奶油            ← 第 26 行：Spread butter on bread before we go,
+40  hotdog          /hˈɑtdˌɔɡ/             热狗               ← 第 27 行：Try ice-cream and a hotdog too,
+
+【重点词组 · 16 条，全部为歌词连续原文】
+  Come to the garden         来到菜园               ← 第 01 行：Come to the garden, look and see,
+  look and see               看一看                ← 第 01 行：Come to the garden, look and see,
+  for you and me             为你也为我              ← 第 02 行：Every vegetable grows for you and me.
+  what a colorful sight      多么多彩的景象            ← 第 04 行：With corn and a bean, what a colorful sight!
+  on the tray                在托盘上               ← 第 06 行：And pork and mutton on the tray.
+  make a lovely scene        构成一幅美丽的画面          ← 第 08 行：Good meat and greens make a lovely scene.
+  to share                   一起分享               ← 第 13 行：A cake, a noodle, and bread to share,
+  for me and you             给你也给我              ← 第 16 行：Chocolate treats for me and you.
+  A candy sweet              甜甜的糖果              ← 第 17 行：A candy sweet, a sandwich neat,
+  A chip to crunch           香脆的薯片              ← 第 18 行：A chip to crunch, what a treat!
+  on our plate               在我们的盘子里            ← 第 19 行：Some cheese and tofu on our plate,
+  with care                  小心地                ← 第 21 行：Pour yogurt in a bowl with care,
+  in the morning sun         在早晨的阳光下            ← 第 23 行：Flip a pancake in the morning sun,
+  Spread butter on bread     在面包上抹黄油            ← 第 26 行：Spread butter on bread before we go,
+  share with you             和你分享               ← 第 28 行：Good food is fun to share with you!
+  Good food                  美味的食物              ← 第 09 行：Good food gives us energy,
+
+【实唱说明】
+  docx 歌词与实唱一致。
+
+【最终复核】单词 40/40、重点词组 16/16 逐字出自歌词；非歌词内容 0 条。
+

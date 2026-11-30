@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "id": "30-brave-hearts-in-a-storm",
+    "titleEn": "Brave Hearts in a Storm",
+    "titleZh": "风雨中的勇敢之心",
+    "badge": "SONG 30",
+    "titlePage": "Brave Hearts in a Storm · 风雨中的勇敢之心",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.599057+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "A storm is coming, the wind blows strong,",
+      "zh": "暴风雨来了，狂风呼啸，",
+      "keys": []
+    },
+    {
+      "en": "The rain falls hard all day long.",
+      "zh": "大雨整日不停地下。",
+      "keys": []
+    },
+    {
+      "en": "We stay together, safe and calm,",
+      "zh": "我们团结在一起，保持安全与冷静，",
+      "keys": []
+    },
+    {
+      "en": "A helping hand can bring a balm.",
+      "zh": "伸出援手，带来安慰与希望。",
+      "keys": []
+    },
+    {
+      "en": "If danger comes, we find a way,",
+      "zh": "如果危险来临，我们寻找方法，",
+      "keys": []
+    },
+    {
+      "en": "Prevent more harm and save the day.",
+      "zh": "防止更多伤害，守护平安。",
+      "keys": []
+    },
+    {
+      "en": "A flood may rise, a fire may start,",
+      "zh": "洪水可能上涨，火灾可能发生，",
+      "keys": []
+    },
+    {
+      "en": "But courage lives inside the heart.",
+      "zh": "但勇气一直住在心中。",
+      "keys": []
+    },
+    {
+      "en": "We help each other, brave and kind,",
+      "zh": "我们勇敢善良，彼此帮助，",
+      "keys": []
+    },
+    {
+      "en": "No one is ever left behind.",
+      "zh": "不让任何一个人孤单无助。",
+      "keys": []
+    },
+    {
+      "en": "Through every storm, we stand as one,",
+      "zh": "穿过每一场风雨，我们并肩向前，",
+      "keys": []
+    },
+    {
+      "en": "With hope and care, the work gets done.",
+      "zh": "带着希望与关怀，我们终能渡过难关。",
+      "keys": []
+    },
+    {
+      "en": "When danger comes, we help survive,",
+      "zh": "危险来临时，我们帮助大家活下来，",
+      "keys": []
+    },
+    {
+      "en": "We stop the damage and keep hope alive.",
+      "zh": "阻止损害，让希望继续存在。",
+      "keys": []
+    },
+    {
+      "en": "A disaster may destroy a home,",
+      "zh": "灾难可能毁坏家园，",
+      "keys": []
+    },
+    {
+      "en": "But helpful hands rebuild what's gone.",
+      "zh": "但热心的双手能重建失去的一切。",
+      "keys": []
+    },
+    {
+      "en": "Safety matters, near and far,",
+      "zh": "安全很重要，无论远近，",
+      "keys": []
+    },
+    {
+      "en": "No one should disappear from where we are.",
+      "zh": "我们不应让任何人被遗忘。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 8.98,
+      "end": 14.4
+    },
+    {
+      "start": 14.4,
+      "end": 20.26
+    },
+    {
+      "start": 20.26,
+      "end": 24.48
+    },
+    {
+      "start": 24.48,
+      "end": 29.34
+    },
+    {
+      "start": 29.34,
+      "end": 31.88
+    },
+    {
+      "start": 31.88,
+      "end": 34.28
+    },
+    {
+      "start": 34.28,
+      "end": 36.96
+    },
+    {
+      "start": 36.96,
+      "end": 39.2
+    },
+    {
+      "start": 39.2,
+      "end": 44.3
+    },
+    {
+      "start": 44.3,
+      "end": 48.94
+    },
+    {
+      "start": 48.94,
+      "end": 53.36
+    },
+    {
+      "start": 53.36,
+      "end": 69.88
+    },
+    {
+      "start": 69.88,
+      "end": 71.74
+    },
+    {
+      "start": 71.74,
+      "end": 74.24
+    },
+    {
+      "start": 74.24,
+      "end": 76.8
+    },
+    {
+      "start": 76.8,
+      "end": 79.4
+    },
+    {
+      "start": 79.4,
+      "end": 83.64
+    },
+    {
+      "start": 83.64,
+      "end": 87.64
+    }
+  ]
+}

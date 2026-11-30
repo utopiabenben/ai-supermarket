@@ -1,0 +1,79 @@
+﻿SONG 17  Let's Go Somewhere! · 一起去探索吧！ —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  somewhere       /ˈsʌmweə(r)/           某个地方             ← 第 01 行：Let's go somewhere, near or far,
+02  far             /fɑː(r)/               远方               ← 第 01 行：Let's go somewhere, near or far,
+03  bus             /bʌs/                  公交车              ← 第 02 行：We can travel by bus or car.
+04  travel          /ˈtrævəl/              旅行               ← 第 02 行：We can travel by bus or car.
+05  car             /kɑː(r)/               汽车               ← 第 02 行：We can travel by bus or car.
+06  train           /treɪn/                火车；训练            ← 第 03 行：Take a train and watch it go,
+07  watch           /wɒtʃ/                 观看               ← 第 03 行：Take a train and watch it go,
+08  plane           /pleɪn/                飞机               ← 第 04 行：Or fly by plane above the snow.
+09  fly             /flaɪ/                 飞翔               ← 第 04 行：Or fly by plane above the snow.
+10  above           /əˈbʌv/                在…上方             ← 第 04 行：Or fly by plane above the snow.
+11  snow            /snəʊ/                 雪原               ← 第 04 行：Or fly by plane above the snow.
+12  today           /təˈdeɪ/               今天               ← 第 05 行：Go, go, let's travel today,
+13  bike            /baɪk/                 自行车              ← 第 06 行：By bike, by ship, or far away.
+14  ship            /ʃɪp/                  轮船               ← 第 06 行：By bike, by ship, or far away.
+15  away            /əˈweɪ/                远方               ← 第 06 行：By bike, by ship, or far away.
+16  road            /rəʊd/                 马路，道路            ← 第 07 行：Follow the road, follow the track,
+17  follow          /ˈfɒləʊ/               沿着               ← 第 07 行：Follow the road, follow the track,
+18  track           /træk/                 轨道               ← 第 07 行：Follow the road, follow the track,
+19  world           /wɜːld/                世界               ← 第 08 行：The world is waiting, let's explore the map.
+20  waiting         /ˈweɪtɪŋ/              等待               ← 第 08 行：The world is waiting, let's explore the map.
+21  explore         /ɪkˈsplɔː(r)/          探险；探索            ← 第 08 行：The world is waiting, let's explore the map.
+22  map             /mæp/                  地图               ← 第 08 行：The world is waiting, let's explore the map.
+23  station         /ˈsteɪʃn/              站，所，车站；          ← 第 09 行：At the station, people wait,
+24  people          /ˈpiːpəl/              人们               ← 第 09 行：At the station, people wait,
+25  wait            /weɪt/                 等候               ← 第 09 行：At the station, people wait,
+26  arrives         /əˈraɪvz/              到达               ← 第 10 行：A train arrives, we are not late.
+27  late            /leɪt/                 迟到               ← 第 10 行：A train arrives, we are not late.
+28  airport         /ˈeəpɔːt/              飞机场              ← 第 11 行：At the airport, planes take flight,
+29  flight          /flaɪt/                )                ← 第 11 行：At the airport, planes take flight,
+30  planes          /pleɪnz/               飞机               ← 第 11 行：At the airport, planes take flight,
+31  traffic         /ˈtræfɪk/              交通，来往车           ← 第 12 行：The traffic moves from day to night.
+32  moves           /muːvz/                移动               ← 第 12 行：The traffic moves from day to night.
+33  night           /naɪt/                 夜晚               ← 第 12 行：The traffic moves from day to night.
+34  street          /striːt/               街道               ← 第 13 行：A driver takes us down the street,
+35  driver          /ˈdraɪvə(r)/           司机               ← 第 13 行：A driver takes us down the street,
+36  bicycle         /ˈbaɪsɪkl/             自行车 （n.圆圈）       ← 第 14 行：A bicycle makes travel sweet.
+37  subway          /ˈsʌbweɪ/              地铁               ← 第 15 行：A taxi, subway, ferry, too,
+38  taxi            /ˈtæksi/               出租车              ← 第 15 行：A taxi, subway, ferry, too,
+39  ferry           /ˈferi/                渡船               ← 第 15 行：A taxi, subway, ferry, too,
+40  railway         /ˈreɪlweɪ/             铁路               ← 第 19 行：Take a road or railway line,
+
+【重点词组 · 23 条，全部为歌词连续原文】
+  go somewhere               去某个地方              ← 第 01 行：Let's go somewhere, near or far,
+  travel by bus              乘公交车出行             ← 第 02 行：We can travel by bus or car.
+  Take a train               乘火车                ← 第 03 行：Take a train and watch it go,
+  fly by plane               乘飞机                ← 第 04 行：Or fly by plane above the snow.
+  near or far                无论远近               ← 第 01 行：Let's go somewhere, near or far,
+  above the snow             在雪原之上              ← 第 04 行：Or fly by plane above the snow.
+  At the station             在车站                ← 第 09 行：At the station, people wait,
+  At the airport             在机场                ← 第 11 行：At the airport, planes take flight,
+  people wait                人们在等候              ← 第 09 行：At the station, people wait,
+  we are not late            我们没有迟到             ← 第 10 行：A train arrives, we are not late.
+  planes take flight         飞机起飞               ← 第 11 行：At the airport, planes take flight,
+  from day to night          从早到晚               ← 第 12 行：The traffic moves from day to night.
+  Follow the road            沿着道路               ← 第 07 行：Follow the road, follow the track,
+  let's travel today         今天出发吧              ← 第 05 行：Go, go, let's travel today,
+  By bike, by ship           骑车、乘船              ← 第 06 行：By bike, by ship, or far away.
+  or far away                或去远方               ← 第 06 行：By bike, by ship, or far away.
+  follow the track           沿着轨道               ← 第 07 行：Follow the road, follow the track,
+  The world is waiting       世界在等着              ← 第 08 行：The world is waiting, let's explore the map.
+  explore the map            探索地图               ← 第 08 行：The world is waiting, let's explore the map.
+  down the street            沿街而行               ← 第 13 行：A driver takes us down the street,
+  makes travel sweet         让旅途甜美              ← 第 14 行：A bicycle makes travel sweet.
+  So many ways               这么多方式              ← 第 16 行：So many ways to travel through.
+  railway line               铁路线                ← 第 19 行：Take a road or railway line,
+
+【实唱说明】
+  Whisper 把 'By bike, by ship, or far away' 听成 'Bye-bye, my ship, we're far away'；按 docx 原词收录。
+
+【最终复核】单词 40/40、重点词组 23/23 逐字出自歌词；非歌词内容 0 条。
+

@@ -1,0 +1,75 @@
+﻿SONG 29  How Things Work · 万物是怎样运转的 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  wheel           /wiːl/                 轮; 机轮; 齿轮; 方向盘   ← 第 01 行：Look at a wheel, watch it turn,
+02  turn            /tɜːn/                 转动               ← 第 01 行：Look at a wheel, watch it turn,
+03  learn           /lɜːn/                 学习；得知            ← 第 02 行：There are so many things to learn.
+04  engine          /ˈendʒɪn/              发动机              ← 第 03 行：A little engine starts to glow,
+05  glow            /ɡləʊ/                 发光               ← 第 03 行：A little engine starts to glow,
+06  electricity     /ɪˌlekˈtrɪsəti/        电；电能             ← 第 04 行：Electricity helps it go.
+07  battery         /ˈbætəri/              电池               ← 第 05 行：A battery gives energy,
+08  gives           /ɡɪvz/                 给予               ← 第 05 行：A battery gives energy,
+09  energy          /ˈenədʒi/              能量               ← 第 05 行：A battery gives energy,
+10  motor           /ˈməʊtə(r)/            发动机；马达           ← 第 06 行：A motor moves so steadily.
+11  steadily        /ˈstedɪli/             稳稳地              ← 第 06 行：A motor moves so steadily.
+12  metal           /ˈmetl/                金属               ← 第 07 行：Some things are metal, some are wood,
+13  wood            /wʊd/                  木头；树林            ← 第 07 行：Some things are metal, some are wood,
+14  soft            /sɒft/                 柔软的              ← 第 08 行：Some things are soft, and some are strong.
+15  strong          /strɒŋ/                强壮的；坚固的          ← 第 08 行：Some things are soft, and some are strong.
+16  repair          /rɪˈpeə(r)/            修理；修补            ← 第 09 行：We fix, repair, and build once more,
+17  fix             /fɪks/                 修理               ← 第 09 行：We fix, repair, and build once more,
+18  build           /bɪld/                 建造，搭建            ← 第 09 行：We fix, repair, and build once more,
+19  once            /wɒns/                 再一次              ← 第 09 行：We fix, repair, and build once more,
+20  part            /pɑːt/                 部分；零件            ← 第 10 行：And learn what every part is for.
+21  shine           /ʃaɪn/                 照耀；发光            ← 第 11 行：From simple tools to machines that shine,
+22  simple          /ˈsɪmpl/               简单的              ← 第 11 行：From simple tools to machines that shine,
+23  tools           /tuːlz/                工具               ← 第 11 行：From simple tools to machines that shine,
+24  machines        /məˈʃiːnz/             机器               ← 第 11 行：From simple tools to machines that shine,
+25  work            /wɜːk/                 工作；运转            ← 第 12 行：How things work is a world divine.
+26  world           /wɜːld/                世界               ← 第 12 行：How things work is a world divine.
+27  divine          /dɪˈvaɪn/              奇妙的              ← 第 12 行：How things work is a world divine.
+28  plastic         /ˈplæstɪk/             塑料；塑料的           ← 第 13 行：Plastic, stone, and liquid flow,
+29  stone           /stəʊn/                石头；石料            ← 第 13 行：Plastic, stone, and liquid flow,
+30  liquid          /ˈlɪkwɪd/              液体；液态的           ← 第 13 行：Plastic, stone, and liquid flow,
+31  flow            /fləʊ/                 流动               ← 第 13 行：Plastic, stone, and liquid flow,
+32  stick           /stɪk/                 棍子；v. 粘贴；粘贴      ← 第 14 行：A stick can help a wheel roll slow.
+33  help            /help/                 帮助               ← 第 14 行：A stick can help a wheel roll slow.
+34  roll            /rəʊl/                 滚动               ← 第 14 行：A stick can help a wheel roll slow.
+35  slow            /sləʊ/                 慢下来              ← 第 14 行：A stick can help a wheel roll slow.
+36  weight          /weɪt/                 重量               ← 第 15 行：Check the weight of every part,
+37  check           /tʃek/                 检查               ← 第 15 行：Check the weight of every part,
+38  object          /ˈɒbdʒɪkt/             物体；物品            ← 第 16 行：An object may be strong or soft.
+39  automatic       /ˌɔːtəˈmætɪk/          自动的              ← 第 17 行：An automatic machine can start,
+40  machine         /məˈʃiːn/              机器               ← 第 17 行：An automatic machine can start,
+
+【重点词组 · 19 条，全部为歌词连续原文】
+  watch it turn              看着它转动              ← 第 01 行：Look at a wheel, watch it turn,
+  Look at a wheel            看看轮子               ← 第 01 行：Look at a wheel, watch it turn,
+  so many things to learn    有好多值得学             ← 第 02 行：There are so many things to learn.
+  A little engine starts to glow 小发动机开始发亮           ← 第 03 行：A little engine starts to glow,
+  Electricity helps it go    电让它转起来             ← 第 04 行：Electricity helps it go.
+  How things work            事物如何运作             ← 第 12 行：How things work is a world divine.
+  We fix, repair, and build once more 我们修理、修补、再造         ← 第 09 行：We fix, repair, and build once more,
+  And learn what every part is for 弄清每个零件的用处          ← 第 10 行：And learn what every part is for.
+  From simple tools to machines that shine 从简单工具到闪亮机器         ← 第 11 行：From simple tools to machines that shine,
+  a world divine             奇妙的世界              ← 第 12 行：How things work is a world divine.
+  A battery gives energy     电池提供能量             ← 第 05 行：A battery gives energy,
+  Some things are metal, some are wood 有的是金属，有的是木头        ← 第 07 行：Some things are metal, some are wood,
+  Some things are soft, and some are strong 有的柔软，有的坚固          ← 第 08 行：Some things are soft, and some are strong.
+  Plastic, stone, and liquid flow 塑料、石头与流动的液体        ← 第 13 行：Plastic, stone, and liquid flow,
+  A stick can help a wheel roll slow 小棍能让轮子慢慢滚          ← 第 14 行：A stick can help a wheel roll slow.
+  Check the weight of every part 称一称每个零件            ← 第 15 行：Check the weight of every part,
+  An object may be strong or soft 物体或硬或软             ← 第 16 行：An object may be strong or soft.
+  An automatic machine can start 自动机器能自己启动          ← 第 17 行：An automatic machine can start,
+  And make its work a clever art 把工作变成巧妙艺术          ← 第 18 行：And make its work a clever art.
+
+【实唱说明】
+  Whisper 把 'A stick can help a wheel roll slow' 听成 'My stick can't help…'；按 docx 原词收录并钳正该句起点。
+
+【最终复核】单词 40/40、重点词组 19/19 逐字出自歌词；非歌词内容 0 条。
+

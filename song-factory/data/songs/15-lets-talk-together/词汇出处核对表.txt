@@ -1,0 +1,78 @@
+﻿SONG 15  Let's Talk Together · 快乐交际 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  hello           /həˈləʊ/               )                ← 第 01 行：Say hello with a friendly smile,
+02  friendly        /ˈfrendli/             友好的              ← 第 01 行：Say hello with a friendly smile,
+03  smile           /smaɪl/                微笑               ← 第 01 行：Say hello with a friendly smile,
+04  talk            /tɔːk/                 交谈               ← 第 02 行：Let's talk together for a little while.
+05  together        /təˈɡeðə(r)/           一起；共同            ← 第 02 行：Let's talk together for a little while.
+06  while           /waɪl/                 一会儿              ← 第 02 行：Let's talk together for a little while.
+07  tell            /tel/                  告诉；分辨            ← 第 03 行：Tell me your story, I'll listen too,
+08  story           /ˈstɔːri/              故事               ← 第 03 行：Tell me your story, I'll listen too,
+09  listen          /ˈlɪsən/               倾听               ← 第 03 行：Tell me your story, I'll listen too,
+10  conversation    /ˌkɒnvəˈseɪʃn/         谈                ← 第 04 行：A good conversation starts with you.
+11  starts          /stɑːts/               开始               ← 第 04 行：A good conversation starts with you.
+12  share           /ʃeə(r)/               分享；共用            ← 第 05 行：Talk and share, listen and care,
+13  care            /keə(r)/               关心               ← 第 05 行：Talk and share, listen and care,
+14  kind            /kaɪnd/                友善的              ← 第 06 行：Kind words can travel everywhere.
+15  words           /wɜːdz/                词语               ← 第 06 行：Kind words can travel everywhere.
+16  travel          /ˈtrævəl/              旅行               ← 第 06 行：Kind words can travel everywhere.
+17  everywhere      /ˈevriweə(r)/          每个角落             ← 第 06 行：Kind words can travel everywhere.
+18  ask             /ɑːsk/                 提问               ← 第 07 行：Ask a question, give a reply,
+19  question        /ˈkwestʃən/            问题               ← 第 07 行：Ask a question, give a reply,
+20  give            /ɡɪv/                  给予               ← 第 07 行：Ask a question, give a reply,
+21  reply           /rɪˈplaɪ/              回答               ← 第 07 行：Ask a question, give a reply,
+22  friendship      /ˈfrendʃɪp/            友谊；友情            ← 第 08 行：Friendship grows when we try.
+23  grows           /ɡrəʊz/                种植               ← 第 08 行：Friendship grows when we try.
+24  try             /traɪ/                 尝试               ← 第 08 行：Friendship grows when we try.
+25  meet            /miːt/                 遇见；会面            ← 第 09 行：We meet and chat beneath the tree,
+26  chat            /tʃæt/                 \ue008n. .&      ← 第 09 行：We meet and chat beneath the tree,
+27  beneath         /bɪˈniːθ/              在…下方             ← 第 09 行：We meet and chat beneath the tree,
+28  tree            /triː/                 树                ← 第 09 行：We meet and chat beneath the tree,
+29  ideas           /aɪˈdiəz/              想法               ← 第 10 行：You can tell your ideas to me.
+30  discuss         /dɪˈskʌs/              讨论               ← 第 11 行：We may discuss and disagree,
+31  disagree        /ˌdɪsəˈɡriː/           意见不同             ← 第 11 行：We may discuss and disagree,
+32  respect         /rɪˈspekt/             尊重               ← 第 12 行：But respect is the key.
+33  key             /kiː/                  钥匙               ← 第 12 行：But respect is the key.
+34  advice          /ədˈvaɪs/              建议（不可数） from now on. ← 第 13 行：Give advice when friends feel blue,
+35  friends         /frendz/               朋友               ← 第 13 行：Give advice when friends feel blue,
+36  feel            /fiːl/                 感到               ← 第 13 行：Give advice when friends feel blue,
+37  blue            /bluː/                 忧郁的              ← 第 13 行：Give advice when friends feel blue,
+38  accept          /əˈksept/              接受；同意            ← 第 14 行：Accept a different point of view.
+39  repeat          /rɪˈpiːt/              重复               ← 第 15 行：Repeat the words if they are new,
+40  dialogue        /ˈdaɪəlɒɡ/             对话               ← 第 16 行：A warm dialogue brings us through.
+
+【重点词组 · 22 条，全部为歌词连续原文】
+  Say hello                  打招呼                ← 第 01 行：Say hello with a friendly smile,
+  with a friendly smile      带着友善的微笑            ← 第 01 行：Say hello with a friendly smile,
+  talk together              一起交谈               ← 第 02 行：Let's talk together for a little while.
+  for a little while         聊一会儿               ← 第 02 行：Let's talk together for a little while.
+  Tell me your story         说说你的故事             ← 第 03 行：Tell me your story, I'll listen too,
+  A good conversation        愉快的交谈              ← 第 04 行：A good conversation starts with you.
+  Ask a question             提出问题               ← 第 07 行：Ask a question, give a reply,
+  give a reply               给予回答               ← 第 07 行：Ask a question, give a reply,
+  Talk and share             交谈与分享              ← 第 05 行：Talk and share, listen and care,
+  listen and care            倾听与关心              ← 第 05 行：Talk and share, listen and care,
+  Kind words                 友善的话语              ← 第 06 行：Kind words can travel everywhere.
+  travel everywhere          传到各处               ← 第 06 行：Kind words can travel everywhere.
+  Friendship grows           友谊生长               ← 第 08 行：Friendship grows when we try.
+  Give advice                提出建议               ← 第 13 行：Give advice when friends feel blue,
+  different point of view    不同的观点              ← 第 14 行：Accept a different point of view.
+  friends feel blue          朋友心情低落             ← 第 13 行：Give advice when friends feel blue,
+  A warm dialogue            温暖的对话              ← 第 16 行：A warm dialogue brings us through.
+  Speak with kindness        友善地表达              ← 第 19 行：Speak with kindness, be sincere,
+  Good friends are always near 好朋友总在身边            ← 第 20 行：Good friends are always near.
+  chat beneath the tree      在树下聊天              ← 第 09 行：We meet and chat beneath the tree,
+  tell your ideas            说出你的想法             ← 第 10 行：You can tell your ideas to me.
+  respect is the key         尊重是关键              ← 第 12 行：But respect is the key.
+
+【实唱说明】
+  Whisper 把 Verse 3 的 'Repeat the words if they are new' 识别为 'If they are new'；base.en 双模型复核后按 docx 完整 20 行收录（演唱连贯、未删句）。
+
+【最终复核】单词 40/40、重点词组 22/22 逐字出自歌词；非歌词内容 0 条。
+

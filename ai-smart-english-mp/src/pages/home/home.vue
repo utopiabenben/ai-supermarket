@@ -6,11 +6,17 @@
     </view>
 
     <view class="grid">
-      <view class="tile" @click="goLearn">
-        <text class="tile-title">开始学习</text>
-        <text class="tile-sub">听 / 读 / 词游（骨架）</text>
+      <view class="tile" @click="goSongs">
+        <text class="tile-title">歌曲跟唱</text>
+        <text class="tile-sub">30 首已上架</text>
       </view>
-      <view class="tile soft" @click="goParent">
+      <view class="tile soft" @click="goLearn">
+        <text class="tile-title">学习大厅</text>
+        <text class="tile-sub">听 / 读 / 词游</text>
+      </view>
+    </view>
+    <view class="grid" style="margin-top: 20rpx">
+      <view class="tile soft" style="background: #334155" @click="goParent">
         <text class="tile-title">家长中心</text>
         <text class="tile-sub">订阅与周报</text>
       </view>
@@ -54,6 +60,10 @@ onShow(async () => {
   if (!ok) return
   await platform.refreshEntitlements()
 })
+
+function goSongs() {
+  uni.navigateTo({ url: '/pages/songs/list' })
+}
 
 function goLearn() {
   uni.navigateTo({ url: '/pages/learn/learn' })

@@ -1,0 +1,75 @@
+﻿SONG 16  My Wonderful City · 美丽的城市 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  city            /ˈsɪti/                城市               ← 第 01 行：This is my city, big and bright,
+02  bright          /braɪt/                明亮的              ← 第 01 行：This is my city, big and bright,
+03  streets         /striːts/              街道               ← 第 02 行：With busy streets and buildings in sight.
+04  buildings       /ˈbɪldɪŋz/             建筑物              ← 第 02 行：With busy streets and buildings in sight.
+05  sight           /saɪt/                 视力；风景；看见         ← 第 02 行：With busy streets and buildings in sight.
+06  museum          /mjuˈziːəm/            博物馆              ← 第 03 行：There is a museum, a park, and a square,
+07  square          /skweə(r)/             广场               ← 第 03 行：There is a museum, a park, and a square,
+08  park            /pɑːk/                 公园               ← 第 03 行：There is a museum, a park, and a square,
+09  bridge          /brɪdʒ/                桥                ← 第 04 行：A bridge that takes us everywhere.
+10  takes           /teɪks/                带去               ← 第 04 行：A bridge that takes us everywhere.
+11  everywhere      /ˈevriweə(r)/          每个角落             ← 第 04 行：A bridge that takes us everywhere.
+12  home            /həʊm/                 家                ← 第 05 行：My city, my home, my place to be,
+13  people          /ˈpiːpəl/              人们               ← 第 07 行：People, places, old and new,
+14  places          /ˈpleɪsɪz/             地方               ← 第 07 行：People, places, old and new,
+15  through         /θruː/                 穿过               ← 第 08 行：I love my city through and through.
+16  town            /taʊn/                 )                ← 第 09 行：We visit the library and the town,
+17  visit           /ˈvɪzɪt/               参观；拜访            ← 第 09 行：We visit the library and the town,
+18  library         /ˈlaɪbrəri/            图书馆              ← 第 09 行：We visit the library and the town,
+19  tower           /ˈtaʊə(r)/             塔                ← 第 10 行：The tower is tall, looking down.
+20  tall            /tɔːl/                 高高的              ← 第 10 行：The tower is tall, looking down.
+21  looking         /ˈlʊkɪŋ/               望向               ← 第 10 行：The tower is tall, looking down.
+22  restaurant      /ˈrestərɒnt/           餐馆，饭店            ← 第 11 行：A restaurant welcomes us inside,
+23  welcomes        /ˈwelkʌmz/             欢迎               ← 第 11 行：A restaurant welcomes us inside,
+24  inside          /ˌɪnˈsaɪd/             在…里面             ← 第 11 行：A restaurant welcomes us inside,
+25  fountain        /ˈfaʊntɪn/             喷泉               ← 第 12 行：A fountain sparkles with water bright.
+26  sparkles        /ˈspɑːkəlz/            闪闪发光             ← 第 12 行：A fountain sparkles with water bright.
+27  water           /ˈwɔːtə(r)/            水                ← 第 12 行：A fountain sparkles with water bright.
+28  factory         /ˈfæktri/              工厂               ← 第 13 行：A factory works from day to night,
+29  works           /wɜːks/                运转               ← 第 13 行：A factory works from day to night,
+30  night           /naɪt/                 夜晚               ← 第 13 行：A factory works from day to night,
+31  church          /tʃɜːtʃ/               教堂               ← 第 14 行：A church stands calm in morning light.
+32  stands          /stændz/               矗立               ← 第 14 行：A church stands calm in morning light.
+33  calm            /kɑːm/                 宁静的              ← 第 14 行：A church stands calm in morning light.
+34  morning         /ˈmɔːnɪŋ/              早晨               ← 第 14 行：A church stands calm in morning light.
+35  build           /bɪld/                 建造，搭建            ← 第 15 行：We build our future, you and me,
+36  future          /ˈfjuːtʃə(r)/          未来               ← 第 15 行：We build our future, you and me,
+37  better          /ˈbetə(r)/             更好的              ← 第 16 行：A better city for all to see.
+38  care            /keə(r)/               关心               ← 第 19 行：Take care of every street and tree,
+39  street          /striːt/               街道               ← 第 19 行：Take care of every street and tree,
+40  tree            /triː/                 树                ← 第 19 行：Take care of every street and tree,
+
+【重点词组 · 19 条，全部为歌词连续原文】
+  my city                    我的城市               ← 第 01 行：This is my city, big and bright,
+  busy streets               繁忙的街道              ← 第 02 行：With busy streets and buildings in sight.
+  big and bright             又大又明亮              ← 第 01 行：This is my city, big and bright,
+  buildings in sight         建筑映入眼帘             ← 第 02 行：With busy streets and buildings in sight.
+  a park, and a square       公园和广场              ← 第 03 行：There is a museum, a park, and a square,
+  takes us everywhere        带我们去各处             ← 第 04 行：A bridge that takes us everywhere.
+  my place to be             我的归属               ← 第 05 行：My city, my home, my place to be,
+  wonderful things to see    许多美景可看             ← 第 06 行：So many wonderful things to see.
+  old and new                新与旧                ← 第 07 行：People, places, old and new,
+  through and through        彻彻底底               ← 第 08 行：I love my city through and through.
+  visit the library          参观图书馆              ← 第 09 行：We visit the library and the town,
+  The tower is tall          高高的塔               ← 第 10 行：The tower is tall, looking down.
+  welcomes us inside         欢迎我们进去             ← 第 11 行：A restaurant welcomes us inside,
+  sparkles with water        水花闪闪               ← 第 12 行：A fountain sparkles with water bright.
+  from day to night          从早到晚               ← 第 13 行：A factory works from day to night,
+  in morning light           在晨光里               ← 第 14 行：A church stands calm in morning light.
+  build our future           建设我们的未来            ← 第 15 行：We build our future, you and me,
+  Take care of every street  爱护每条街              ← 第 19 行：Take care of every street and tree,
+  A lovely place             可爱的地方              ← 第 20 行：A lovely place for you and me.
+
+【实唱说明】
+  docx 歌词与实唱逐句一致（Whisper 双模型复核）。
+
+【最终复核】单词 40/40、重点词组 19/19 逐字出自歌词；非歌词内容 0 条。
+

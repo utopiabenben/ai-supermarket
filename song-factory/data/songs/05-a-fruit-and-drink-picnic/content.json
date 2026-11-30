@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "id": "05-a-fruit-and-drink-picnic",
+    "titleEn": "A Fruit and Drink Picnic",
+    "titleZh": "水果与饮料野餐",
+    "badge": "SONG 05",
+    "titlePage": "A Fruit and Drink Picnic · 水果与饮料野餐",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.151396+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "An apple, a pear, a grape so sweet,",
+      "zh": "一个苹果，一个梨，一串甜甜的葡萄，",
+      "keys": []
+    },
+    {
+      "en": "A strawberry makes a lovely treat.",
+      "zh": "草莓也能带来美好的味道。",
+      "keys": []
+    },
+    {
+      "en": "Banana, lemon, melon too,",
+      "zh": "还有香蕉、柠檬和甜瓜，",
+      "keys": []
+    },
+    {
+      "en": "Watermelon and pineapple—for me and you!",
+      "zh": "西瓜和菠萝，与你我一起分享！",
+      "keys": []
+    },
+    {
+      "en": "Pick some fruit and wash it well,",
+      "zh": "挑选一些水果，把它们洗干净，",
+      "keys": []
+    },
+    {
+      "en": "At the bakery, there's a happy smell.",
+      "zh": "面包店里飘来快乐的香气。",
+      "keys": []
+    },
+    {
+      "en": "Spread some jam, pour out the juice,",
+      "zh": "抹上一点果酱，倒出一些果汁，",
+      "keys": []
+    },
+    {
+      "en": "Let's make a picnic, what's the use?",
+      "zh": "让我们准备一场野餐吧！",
+      "keys": []
+    },
+    {
+      "en": "Would you like tea, warm in a cup?",
+      "zh": "你想喝一杯温热的茶吗？",
+      "keys": []
+    },
+    {
+      "en": "Fresh milk is here, so drink it up.",
+      "zh": "新鲜牛奶就在这里，喝一点吧。",
+      "keys": []
+    },
+    {
+      "en": "Coffee is listed upon the menu,",
+      "zh": "菜单上也列着咖啡，",
+      "keys": []
+    },
+    {
+      "en": "But milk and juice are good for you!",
+      "zh": "不过牛奶和果汁也很适合你！",
+      "keys": []
+    },
+    {
+      "en": "When we're hungry, it's time to eat,",
+      "zh": "肚子饿了，我们就该吃东西，",
+      "keys": []
+    },
+    {
+      "en": "We share a meal and take our seat.",
+      "zh": "大家分享一餐，一起坐下来。",
+      "keys": []
+    },
+    {
+      "en": "At lunch we smile and pass the plate,",
+      "zh": "午餐时间，我们微笑着传递餐盘，",
+      "keys": []
+    },
+    {
+      "en": "A little snack can help us wait.",
+      "zh": "一点小零食能帮我们耐心等待。",
+      "keys": []
+    },
+    {
+      "en": "Add a little oil, a pinch of salt,",
+      "zh": "加一点油，再放一小撮盐，",
+      "keys": []
+    },
+    {
+      "en": "Mix the soup—that's not so hard.",
+      "zh": "搅拌汤汁，其实并不难。",
+      "keys": []
+    },
+    {
+      "en": "Pepper gives a special taste,",
+      "zh": "胡椒能带来特别的味道，",
+      "keys": []
+    },
+    {
+      "en": "Heat the pan; make a fried egg with care.",
+      "zh": "把锅加热，小心地煎一个鸡蛋。",
+      "keys": []
+    },
+    {
+      "en": "An onion sizzles in the pan,",
+      "zh": "洋葱在锅里滋滋作响，",
+      "keys": []
+    },
+    {
+      "en": "Roast the seafood, if we can.",
+      "zh": "如果可以，就烤一些海鲜。",
+      "keys": []
+    },
+    {
+      "en": "Choose a sauce and make it right,",
+      "zh": "选一种酱汁，把味道调好，",
+      "keys": []
+    },
+    {
+      "en": "Our dinner smells so good tonight!",
+      "zh": "今晚的晚餐闻起来真香！",
+      "keys": []
+    },
+    {
+      "en": "If you're thirsty, drink some water,",
+      "zh": "如果你口渴了，就喝点水，",
+      "keys": []
+    },
+    {
+      "en": "Boil it first, then share with others.",
+      "zh": "先把水煮沸，再和大家分享。",
+      "keys": []
+    },
+    {
+      "en": "A yummy supper, warm and bright,",
+      "zh": "一顿美味又温暖的晚餐，",
+      "keys": []
+    },
+    {
+      "en": "Good food can satisfy us tonight!",
+      "zh": "今晚的食物让我们心满意足！",
+      "keys": []
+    },
+    {
+      "en": "Choose a balanced diet every day.",
+      "zh": "每天都选择均衡的饮食。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 7.8,
+      "end": 11.7
+    },
+    {
+      "start": 11.7,
+      "end": 15.34
+    },
+    {
+      "start": 15.34,
+      "end": 18.76
+    },
+    {
+      "start": 18.76,
+      "end": 22.78
+    },
+    {
+      "start": 22.78,
+      "end": 26.08
+    },
+    {
+      "start": 26.08,
+      "end": 30.12
+    },
+    {
+      "start": 30.12,
+      "end": 33.5
+    },
+    {
+      "start": 33.5,
+      "end": 37.4
+    },
+    {
+      "start": 37.4,
+      "end": 40.84
+    },
+    {
+      "start": 40.84,
+      "end": 44.54
+    },
+    {
+      "start": 44.54,
+      "end": 47.82
+    },
+    {
+      "start": 47.82,
+      "end": 54.9
+    },
+    {
+      "start": 54.9,
+      "end": 58.48
+    },
+    {
+      "start": 58.48,
+      "end": 62.08
+    },
+    {
+      "start": 62.08,
+      "end": 65.68
+    },
+    {
+      "start": 65.68,
+      "end": 72.6
+    },
+    {
+      "start": 72.6,
+      "end": 75.76
+    },
+    {
+      "start": 75.76,
+      "end": 80.36
+    },
+    {
+      "start": 80.36,
+      "end": 84.34
+    },
+    {
+      "start": 84.34,
+      "end": 88.1
+    },
+    {
+      "start": 88.1,
+      "end": 91.8
+    },
+    {
+      "start": 91.8,
+      "end": 95.22
+    },
+    {
+      "start": 95.22,
+      "end": 98.56
+    },
+    {
+      "start": 98.56,
+      "end": 101.76
+    },
+    {
+      "start": 101.76,
+      "end": 105.82
+    },
+    {
+      "start": 105.82,
+      "end": 109.28
+    },
+    {
+      "start": 109.28,
+      "end": 112.6
+    },
+    {
+      "start": 112.6,
+      "end": 116.84
+    },
+    {
+      "start": 116.84,
+      "end": 120.84
+    }
+  ]
+}

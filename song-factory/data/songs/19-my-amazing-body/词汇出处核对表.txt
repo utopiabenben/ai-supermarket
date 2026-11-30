@@ -1,0 +1,77 @@
+﻿SONG 19  My Amazing Body · 神奇的人体 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  body            /ˈbɒdi/                身体               ← 第 01 行：This is my body, strong and true,
+02  strong          /strɒŋ/                强壮的              ← 第 01 行：This is my body, strong and true,
+03  true            /truː/                 可靠的              ← 第 01 行：This is my body, strong and true,
+04  head            /hed/                  头；头部；首领          ← 第 02 行：My head helps me think things through.
+05  helps           /helps/                帮助               ← 第 02 行：My head helps me think things through.
+06  think           /θɪŋk/                 思考               ← 第 02 行：My head helps me think things through.
+07  through         /θruː/                 穿过               ← 第 02 行：My head helps me think things through.
+08  eyes            /aɪz/                  眼睛               ← 第 03 行：My eyes can see, my ears can hear,
+09  ears            /iəz/                  耳朵               ← 第 03 行：My eyes can see, my ears can hear,
+10  hear            /hiə(r)/               听见               ← 第 03 行：My eyes can see, my ears can hear,
+11  nose            /nəʊz/                 鼻子               ← 第 04 行：My nose can smell what's coming near.
+12  smell           /smel/                 闻                ← 第 04 行：My nose can smell what's coming near.
+13  coming          /ˈkʌmɪŋ/               即将到来             ← 第 04 行：My nose can smell what's coming near.
+14  works           /wɜːks/                运转               ← 第 05 行：My body, my body, works every day,
+15  heart           /hɑːt/                 心脏；内心            ← 第 06 行：My heart beats strong along the way.
+16  beats           /biːts/                跳动               ← 第 06 行：My heart beats strong along the way.
+17  along           /əˈlɒŋ/                沿着；向前            ← 第 06 行：My heart beats strong along the way.
+18  hands           /hændz/                双手               ← 第 07 行：My hands can help, my feet can run,
+19  help            /help/                 帮助               ← 第 07 行：My hands can help, my feet can run,
+20  feet            /fiːt/                 双脚               ← 第 07 行：My hands can help, my feet can run,
+21  run             /rʌn/                  奔跑               ← 第 07 行：My hands can help, my feet can run,
+22  makes           /meɪks/                使；制作             ← 第 08 行：My body makes life full of fun.
+23  life            /laɪf/                 生命；生活            ← 第 08 行：My body makes life full of fun.
+24  full            /fʊl/                  充满的              ← 第 08 行：My body makes life full of fun.
+25  fun             /fʌn/                  乐趣；快乐            ← 第 08 行：My body makes life full of fun.
+26  brain           /breɪn/                大脑；头脑            ← 第 09 行：My brain helps me learn and know,
+27  learn           /lɜːn/                 学习；得知            ← 第 09 行：My brain helps me learn and know,
+28  know            /nəʊ/                  知道；认识；了解         ← 第 09 行：My brain helps me learn and know,
+29  lungs           /lʌŋz/                 肺                ← 第 10 行：My lungs help air move in and out.
+30  air             /eə(r)/                空气               ← 第 10 行：My lungs help air move in and out.
+31  move            /muːv/                 前进               ← 第 10 行：My lungs help air move in and out.
+32  stomach         /ˈstʌmək/              胃；肚子             ← 第 11 行：My stomach helps digest my food,
+33  digest          /daɪˈdʒest/            消化               ← 第 11 行：My stomach helps digest my food,
+34  food            /fuːd/                 食物               ← 第 11 行：My stomach helps digest my food,
+35  bones           /bəʊnz/                骨骼               ← 第 12 行：My bones and muscles make me strong.
+36  muscles         /ˈmʌsəlz/              肌肉               ← 第 12 行：My bones and muscles make me strong.
+37  face            /feɪs/                 脸；面对             ← 第 13 行：I brush my teeth and wash my face,
+38  brush           /brʌʃ/                 刷；刷子             ← 第 13 行：I brush my teeth and wash my face,
+39  teeth           /tiːθ/                 牙齿               ← 第 13 行：I brush my teeth and wash my face,
+40  wash            /wɒʃ/                  洗                ← 第 13 行：I brush my teeth and wash my face,
+
+【重点词组 · 21 条，全部为歌词连续原文】
+  my body                    我的身体               ← 第 01 行：This is my body, strong and true,
+  strong and true            强壮又可靠              ← 第 01 行：This is my body, strong and true,
+  helps me think             帮我思考               ← 第 02 行：My head helps me think things through.
+  My eyes can see            眼睛能看               ← 第 03 行：My eyes can see, my ears can hear,
+  my ears can hear           耳朵能听               ← 第 03 行：My eyes can see, my ears can hear,
+  My nose can smell          鼻子能闻               ← 第 04 行：My nose can smell what's coming near.
+  My heart beats             我的心脏跳动             ← 第 06 行：My heart beats strong along the way.
+  works every day            每天工作               ← 第 05 行：My body, my body, works every day,
+  beats strong               有力地跳动              ← 第 06 行：My heart beats strong along the way.
+  My hands can help          双手能帮忙              ← 第 07 行：My hands can help, my feet can run,
+  my feet can run            双脚能奔跑              ← 第 07 行：My hands can help, my feet can run,
+  digest my food             消化食物               ← 第 11 行：My stomach helps digest my food,
+  helps me learn             帮我学习               ← 第 09 行：My brain helps me learn and know,
+  My lungs help air          肺帮助呼吸              ← 第 10 行：My lungs help air move in and out.
+  make me strong             让我强壮               ← 第 12 行：My bones and muscles make me strong.
+  wash my face               洗脸                 ← 第 13 行：I brush my teeth and wash my face,
+  brush my teeth             刷牙                 ← 第 13 行：I brush my teeth and wash my face,
+  stretch my arms            伸展手臂               ← 第 14 行：I stretch my arms and move with grace.
+  move with grace            优雅地活动              ← 第 14 行：I stretch my arms and move with grace.
+  Healthy habits             健康习惯               ← 第 16 行：Healthy habits help me play.
+  From head to toe           从头到脚               ← 第 19 行：From head to toe, I'll care for me,
+
+【实唱说明】
+  音频从 0 秒直接开唱，首句时间钳到 0.1 秒以保证母版前奏判断正常。
+
+【最终复核】单词 40/40、重点词组 21/21 逐字出自歌词；非歌词内容 0 条。
+

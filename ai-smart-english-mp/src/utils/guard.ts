@@ -6,10 +6,16 @@ const REQUIRE_LOGIN = new Set([
   '/pages/home/home',
   '/pages/learn/learn',
   '/pages/parent/parent',
+  '/pages/songs/list',
+  '/pages/songs/player',
 ])
 
 /** Pages that require learning entitlement when gate is strict. */
-const REQUIRE_LEARNING = new Set(['/pages/learn/learn'])
+const REQUIRE_LEARNING = new Set([
+  '/pages/learn/learn',
+  '/pages/songs/list',
+  '/pages/songs/player',
+])
 
 export async function ensureAccess(path: string): Promise<boolean> {
   const platform = usePlatformStore()

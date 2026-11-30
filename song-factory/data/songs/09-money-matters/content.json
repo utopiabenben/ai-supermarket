@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "id": "09-money-matters",
+    "titleEn": "Money Matters",
+    "titleZh": "钱很重要",
+    "badge": "SONG 09",
+    "titlePage": "Money Matters · 钱很重要",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.209150+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "I keep my money in the bank,",
+      "zh": "我把钱存进银行，",
+      "keys": []
+    },
+    {
+      "en": "I make a budget, neat and clear.",
+      "zh": "我制定预算，清楚又明白。",
+      "keys": []
+    },
+    {
+      "en": "I save each cent, I count each penny,",
+      "zh": "我存下每一分，数好每一便士，",
+      "keys": []
+    },
+    {
+      "en": "A little care can take me far.",
+      "zh": "一点点用心，就能让我走得更远。",
+      "keys": []
+    },
+    {
+      "en": "Can you lend a hand, my friend?",
+      "zh": "朋友，你能帮我一把吗？",
+      "keys": []
+    },
+    {
+      "en": "We make a deal and plan the day.",
+      "zh": "我们达成一笔交易，一起计划这一天。",
+      "keys": []
+    },
+    {
+      "en": "I work to gain a little gold,",
+      "zh": "我努力工作，获得一点黄金，",
+      "keys": []
+    },
+    {
+      "en": "Good choices help along the way.",
+      "zh": "好的选择会帮助我们一路向前。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 7.58,
+      "end": 10.6
+    },
+    {
+      "start": 10.6,
+      "end": 14.7
+    },
+    {
+      "start": 14.7,
+      "end": 17.4
+    },
+    {
+      "start": 17.4,
+      "end": 20.82
+    },
+    {
+      "start": 20.82,
+      "end": 24.68
+    },
+    {
+      "start": 24.68,
+      "end": 27.44
+    },
+    {
+      "start": 27.44,
+      "end": 30.82
+    },
+    {
+      "start": 30.82,
+      "end": 34.82
+    }
+  ]
+}

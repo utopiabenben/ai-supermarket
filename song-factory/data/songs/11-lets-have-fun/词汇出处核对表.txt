@@ -1,0 +1,72 @@
+﻿SONG 11  Let's Have Fun! · 快乐娱乐时光 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  play            /pleɪ/                 玩；玩耍             ← 第 01 行：Let's play a game, let's have some fun,
+02  game            /ɡeɪm/                 游戏               ← 第 01 行：Let's play a game, let's have some fun,
+03  fun             /fʌn/                  乐趣；快乐            ← 第 01 行：Let's play a game, let's have some fun,
+04  kite            /kaɪt/                 风筝               ← 第 02 行：Fly a kite beneath the sun.
+05  fly             /flaɪ/                 飞翔               ← 第 02 行：Fly a kite beneath the sun.
+06  beneath         /bɪˈniːθ/              在…下方             ← 第 02 行：Fly a kite beneath the sun.
+07  sun             /sʌn/                  太阳               ← 第 02 行：Fly a kite beneath the sun.
+08  chess           /tʃes/                 国际象棋             ← 第 03 行：Play some chess, watch a funny show,
+09  funny           /ˈfʌni/                有趣的；滑稽的          ← 第 03 行：Play some chess, watch a funny show,
+10  show            /ʃəʊ/                  演出；节目            ← 第 03 行：Play some chess, watch a funny show,
+11  watch           /wɒtʃ/                 观看               ← 第 03 行：Play some chess, watch a funny show,
+12  know            /nəʊ/                  知道；认识；了解         ← 第 04 行：So many things for us to know.
+13  sing            /sɪŋ/                  唱歌               ← 第 06 行：Sing and dance, let's laugh and play.
+14  dance           /dɑːns/                跳舞               ← 第 06 行：Sing and dance, let's laugh and play.
+15  laugh           /lɑːf/                 大笑               ← 第 06 行：Sing and dance, let's laugh and play.
+16  movie           /ˈmuːvi/               电影               ← 第 07 行：Watch a movie, enjoy the show,
+17  enjoy           /eˈndʒɔɪ/              享受；喜爱            ← 第 07 行：Watch a movie, enjoy the show,
+18  life            /laɪf/                 生命；生活            ← 第 08 行：Life is beautiful wherever we go.
+19  beautiful       /ˈbjuːtɪfl/            美好的              ← 第 08 行：Life is beautiful wherever we go.
+20  hobby           /ˈhɒbi/                爱好               ← 第 09 行：I have a hobby, I love to read,
+21  magazine        /ˌmæɡəˈziːn/           杂志               ← 第 10 行：A magazine is all I need.
+22  favourite       /ˈfeɪvrɪt/             最喜欢的             ← 第 11 行：My favourite cartoon makes me smile,
+23  cartoon         /kɑːˈtuːn/             卡通片              ← 第 11 行：My favourite cartoon makes me smile,
+24  ticket          /ˈtɪkɪt/               票                ← 第 13 行：Buy a ticket, come to the theatre,
+25  theatre         /ˈθɪətə(r)/            剧院               ← 第 13 行：Buy a ticket, come to the theatre,
+26  famous          /ˈfeɪməs/              著名的              ← 第 14 行：A famous actor is playing a role.
+27  actor           /ˈæktə(r)/             演员               ← 第 14 行：A famous actor is playing a role.
+28  role            /rəʊl/                 角色               ← 第 14 行：A famous actor is playing a role.
+29  popular         /ˈpɒpjʊlə(r)/          受欢迎的             ← 第 15 行：A popular band will perform tonight,
+30  band            /bænd/                 乐队               ← 第 15 行：A popular band will perform tonight,
+31  perform         /pəˈfɔːm/              表演；演出            ← 第 15 行：A popular band will perform tonight,
+32  audience        /ˈɔːdiəns/             观众               ← 第 16 行：The audience cheers with all their might.
+33  concert         /ˈkɒnsət/              音乐会              ← 第 17 行：A concert starts, the music plays,
+34  music           /ˈmjuːzɪk/             音乐               ← 第 17 行：A concert starts, the music plays,
+35  host            /həʊst/                主持人              ← 第 18 行：A host comes out and leads the way.
+36  stage           /steɪdʒ/               舞台               ← 第 19 行：On the stage, we sing along,
+37  performance     /pəˈfɔːməns/           表演               ← 第 20 行：Every performance becomes a song.
+38  song            /sɒŋ/                  歌曲               ← 第 20 行：Every performance becomes a song.
+39  art             /ɑːt/                  艺术               ← 第 23 行：Movies, music, games and art,
+40  heart           /hɑːt/                 心；内心             ← 第 24 行：Happiness lives inside our heart!
+
+【重点词组 · 16 条，全部为歌词连续原文】
+  play a game                玩游戏                ← 第 01 行：Let's play a game, let's have some fun,
+  Fly a kite                 放风筝                ← 第 02 行：Fly a kite beneath the sun.
+  have a hobby               有一个爱好              ← 第 09 行：I have a hobby, I love to read,
+  Watch a movie              看电影                ← 第 07 行：Watch a movie, enjoy the show,
+  enjoy the show             欣赏演出               ← 第 07 行：Watch a movie, enjoy the show,
+  laugh and play             欢笑和玩耍              ← 第 06 行：Sing and dance, let's laugh and play.
+  Buy a ticket               买票                 ← 第 13 行：Buy a ticket, come to the theatre,
+  come to the theatre        来到剧院               ← 第 13 行：Buy a ticket, come to the theatre,
+  popular band               受欢迎的乐队             ← 第 15 行：A popular band will perform tonight,
+  perform tonight            今晚演出               ← 第 15 行：A popular band will perform tonight,
+  The audience cheers        观众欢呼               ← 第 16 行：The audience cheers with all their might.
+  A concert starts           音乐会开始              ← 第 17 行：A concert starts, the music plays,
+  A host comes out           主持人走出来             ← 第 18 行：A host comes out and leads the way.
+  On the stage               在舞台上               ← 第 19 行：On the stage, we sing along,
+  sing along                 跟着一起唱              ← 第 19 行：On the stage, we sing along,
+  Every performance          每一次表演              ← 第 20 行：Every performance becomes a song.
+
+【实唱说明】
+  24 行（6 段）全部实唱；含重复的 Chorus / Final Chorus，时间轴分别对齐。
+
+【最终复核】单词 40/40、重点词组 16/16 逐字出自歌词；非歌词内容 0 条。
+

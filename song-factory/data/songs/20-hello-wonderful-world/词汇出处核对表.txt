@@ -1,0 +1,81 @@
+﻿SONG 20  Hello, Wonderful World! · 你好，精彩世界 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  world           /wɜːld/                世界               ← 第 01 行：Hello, wonderful world so wide,
+02  hello           /həˈləʊ/               )                ← 第 01 行：Hello, wonderful world so wide,
+03  wide            /waɪd/                 广阔的              ← 第 01 行：Hello, wonderful world so wide,
+04  nations         /ˈneɪʃənz/             国家               ← 第 02 行：Many nations side by side.
+05  side            /saɪd/                 旁边               ← 第 02 行：Many nations side by side.
+06  different       /ˈdɪfrənt/             不同的              ← 第 03 行：Different languages, different ways,
+07  languages       /ˈlæŋɡwɪdʒɪz/          语言               ← 第 03 行：Different languages, different ways,
+08  ways            /weɪz/                 方式               ← 第 03 行：Different languages, different ways,
+09  cultures        /ˈkʌltʃəz/             文化               ← 第 04 行：Many cultures fill our days.
+10  fill            /fɪl/                  填满               ← 第 04 行：Many cultures fill our days.
+11  family          /ˈfæməli/              家庭               ← 第 05 行：We are one big family,
+12  land            /lænd/                 陆地；土地            ← 第 06 行：Across the land and across the sea.
+13  across          /əˈkrɒs/               穿过；在对面           ← 第 06 行：Across the land and across the sea.
+14  sea             /siː/                  海洋               ← 第 06 行：Across the land and across the sea.
+15  respect         /rɪˈspekt/             尊重               ← 第 07 行：Respect each other, learn and share,
+16  other           /ˈʌðə(r)/              彼此               ← 第 07 行：Respect each other, learn and share,
+17  learn           /lɜːn/                 学习；得知            ← 第 07 行：Respect each other, learn and share,
+18  share           /ʃeə(r)/               分享               ← 第 07 行：Respect each other, learn and share,
+19  kinder          /ˈkaɪndə(r)/           更友善的             ← 第 08 行：A kinder world is ours to care.
+20  ours            /aʊəz/                 我们的              ← 第 08 行：A kinder world is ours to care.
+21  care            /keə(r)/               关心               ← 第 08 行：A kinder world is ours to care.
+22  london          /ˈlʌndən/              伦敦               ← 第 09 行：From London streets to Paris skies,
+23  paris           /ˈpærɪs/               巴黎               ← 第 09 行：From London streets to Paris skies,
+24  streets         /striːts/              街道               ← 第 09 行：From London streets to Paris skies,
+25  skies           /skaɪz/                天空               ← 第 09 行：From London streets to Paris skies,
+26  china's         /ˈtʃaɪnəz/             中国的              ← 第 10 行：From China's mountains, rivers rise.
+27  mountains       /ˈmaʊntɪnz/            山脉               ← 第 10 行：From China's mountains, rivers rise.
+28  rivers          /ˈrɪvəz/               河流               ← 第 10 行：From China's mountains, rivers rise.
+29  rise            /raɪz/                 奔涌               ← 第 10 行：From China's mountains, rivers rise.
+30  canada          /ˈkænədə/              加拿大              ← 第 11 行：Japan, Canada, and Italy,
+31  japan           /dʒəˈpæn/              日本               ← 第 11 行：Japan, Canada, and Italy,
+32  italy           /ˈɪtəli/               意大利              ← 第 11 行：Japan, Canada, and Italy,
+33  places          /ˈpleɪsɪz/             地方               ← 第 12 行：So many places for us to see.
+34  asia            /ˈeɪʒə/                亚洲               ← 第 13 行：Asia, Europe, Africa too,
+35  europe          /ˈjʊərəp/              欧洲               ← 第 13 行：Asia, Europe, Africa too,
+36  africa          /ˈæfrɪkə/              非洲               ← 第 13 行：Asia, Europe, Africa too,
+37  australia       /ɒˈstreɪliə/           澳大利亚             ← 第 14 行：Australia has wonders new.
+38  wonders         /ˈwʌndəz/              奇观               ← 第 14 行：Australia has wonders new.
+39  earth           /ɜːθ/                  地球；              ← 第 15 行：Our earth is home for you and me,
+40  home            /həʊm/                 家                ← 第 15 行：Our earth is home for you and me,
+
+【重点词组 · 25 条，全部为歌词连续原文】
+  wonderful world            精彩的世界              ← 第 01 行：Hello, wonderful world so wide,
+  Many nations               许多国家               ← 第 02 行：Many nations side by side.
+  Different languages        不同的语言              ← 第 03 行：Different languages, different ways,
+  so wide                    如此广阔               ← 第 01 行：Hello, wonderful world so wide,
+  side by side               并肩                 ← 第 02 行：Many nations side by side.
+  different ways             不同的方式              ← 第 03 行：Different languages, different ways,
+  fill our days              填满我们的日子            ← 第 04 行：Many cultures fill our days.
+  one big family             一个大家庭              ← 第 05 行：We are one big family,
+  across the sea             跨越海洋               ← 第 06 行：Across the land and across the sea.
+  Respect each other         彼此尊重               ← 第 07 行：Respect each other, learn and share,
+  Across the land            跨越陆地               ← 第 06 行：Across the land and across the sea.
+  learn and share            学习与分享              ← 第 07 行：Respect each other, learn and share,
+  A kinder world             更友善的世界             ← 第 08 行：A kinder world is ours to care.
+  Our earth                  我们的地球              ← 第 15 行：Our earth is home for you and me,
+  keep it safe               守护它的安全             ← 第 16 行：Let's keep it safe for all to see.
+  wonders new                新的奇观               ← 第 14 行：Australia has wonders new.
+  is home for you and me     是你我的家              ← 第 15 行：Our earth is home for you and me,
+  for all to see             让所有人看见             ← 第 16 行：Let's keep it safe for all to see.
+  Paris skies                巴黎的天空              ← 第 09 行：From London streets to Paris skies,
+  rivers rise                河流奔涌               ← 第 10 行：From China's mountains, rivers rise.
+  So many places             这么多地方              ← 第 12 行：So many places for us to see.
+  for us to see              等我们去看              ← 第 12 行：So many places for us to see.
+  one bright home            一个明亮的家             ← 第 19 行：Different places, one bright home,
+  Together through the world 一起走遍世界             ← 第 20 行：Together through the world we roam.
+  we roam                    我们漫游               ← 第 20 行：Together through the world we roam.
+
+【实唱说明】
+  docx 歌词与实唱逐句一致（Whisper 双模型复核）。
+
+【最终复核】单词 40/40、重点词组 25/25 逐字出自歌词；非歌词内容 0 条。
+

@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "id": "25-the-magic-of-numbers",
+    "titleEn": "The Magic of Numbers",
+    "titleZh": "数字的魔法",
+    "badge": "SONG 25",
+    "titlePage": "The Magic of Numbers · 数字的魔法",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.504544+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Numbers are magic, come and see,",
+      "zh": "数字多么奇妙，快来看看，",
+      "keys": []
+    },
+    {
+      "en": "They help us count so carefully.",
+      "zh": "它们帮助我们仔细计算。",
+      "keys": []
+    },
+    {
+      "en": "Add two and three, what do we get?",
+      "zh": "二加三，结果是多少？",
+      "keys": []
+    },
+    {
+      "en": "Five bright stars we won't forget.",
+      "zh": "五颗闪亮的星星，永远记牢。",
+      "keys": []
+    },
+    {
+      "en": "Plus and minus, big or small,",
+      "zh": "加法与减法，数字有大有小，",
+      "keys": []
+    },
+    {
+      "en": "We can calculate them all.",
+      "zh": "我们都能把它们算好。",
+      "keys": []
+    },
+    {
+      "en": "A circle, a square, a triangle, too,",
+      "zh": "圆形、正方形，还有三角形，",
+      "keys": []
+    },
+    {
+      "en": "Each has a shape for me and you.",
+      "zh": "每一种形状都有自己的姓名。",
+      "keys": []
+    },
+    {
+      "en": "Measure the length, count the mile,",
+      "zh": "测量长度，数一数英里，",
+      "keys": []
+    },
+    {
+      "en": "Maths makes every problem worthwhile.",
+      "zh": "数学让每个问题都有意义。",
+      "keys": []
+    },
+    {
+      "en": "Zero to a million, let's explore,",
+      "zh": "从零到一百万，我们继续探索，",
+      "keys": []
+    },
+    {
+      "en": "Numbers open up a thousand doors.",
+      "zh": "数字为我们打开无数扇门。",
+      "keys": []
+    },
+    {
+      "en": "A number tells us what we see,",
+      "zh": "数字告诉我们眼前的数量，",
+      "keys": []
+    },
+    {
+      "en": "Addition joins them carefully.",
+      "zh": "加法把它们仔细相加。",
+      "keys": []
+    },
+    {
+      "en": "Twice the number, then divide,",
+      "zh": "把数字加倍，再来除法计算，",
+      "keys": []
+    },
+    {
+      "en": "A quarter makes one part inside.",
+      "zh": "四分之一是其中的一份。",
+      "keys": []
+    },
+    {
+      "en": "Find the area, measure an inch,",
+      "zh": "求出面积，量一量英寸，",
+      "keys": []
+    },
+    {
+      "en": "A double length is twice as much.",
+      "zh": "长度加倍，就是两倍的尺寸。",
+      "keys": []
+    },
+    {
+      "en": "The average helps us compare,",
+      "zh": "平均数帮助我们比较，",
+      "keys": []
+    },
+    {
+      "en": "A degree can measure heat in air.",
+      "zh": "度数也能测量空气的冷热。",
+      "keys": []
+    },
+    {
+      "en": "A metre, a figure, equal and clear,",
+      "zh": "米、数字，相等而清晰，",
+      "keys": []
+    },
+    {
+      "en": "Maths makes the answer appear.",
+      "zh": "数学让答案逐渐显现。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0.1,
+      "end": 2.86
+    },
+    {
+      "start": 2.86,
+      "end": 5.38
+    },
+    {
+      "start": 5.38,
+      "end": 8.78
+    },
+    {
+      "start": 8.78,
+      "end": 10.72
+    },
+    {
+      "start": 10.72,
+      "end": 13.34
+    },
+    {
+      "start": 13.34,
+      "end": 16.12
+    },
+    {
+      "start": 16.12,
+      "end": 18.66
+    },
+    {
+      "start": 18.66,
+      "end": 22.16
+    },
+    {
+      "start": 22.16,
+      "end": 26.92
+    },
+    {
+      "start": 26.92,
+      "end": 32.0
+    },
+    {
+      "start": 32.0,
+      "end": 36.02
+    },
+    {
+      "start": 36.02,
+      "end": 41.24
+    },
+    {
+      "start": 41.24,
+      "end": 44.88
+    },
+    {
+      "start": 44.88,
+      "end": 47.2
+    },
+    {
+      "start": 47.2,
+      "end": 49.94
+    },
+    {
+      "start": 49.94,
+      "end": 52.62
+    },
+    {
+      "start": 52.62,
+      "end": 55.54
+    },
+    {
+      "start": 55.54,
+      "end": 58.2
+    },
+    {
+      "start": 58.2,
+      "end": 61.14
+    },
+    {
+      "start": 61.14,
+      "end": 64.76
+    },
+    {
+      "start": 64.76,
+      "end": 66.98
+    },
+    {
+      "start": 66.98,
+      "end": 70.98
+    }
+  ]
+}

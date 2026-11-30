@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "id": "13-when-i-grow-up",
+    "titleEn": "When I Grow Up",
+    "titleZh": "长大以后",
+    "badge": "SONG 13",
+    "titlePage": "When I Grow Up · 长大以后",
+    "cover": "assets/cover.jpg",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.285818+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "When I grow up, what will I be?",
+      "zh": "长大以后，我会成为什么？",
+      "keys": []
+    },
+    {
+      "en": "A doctor, a teacher, or maybe a chef.",
+      "zh": "医生、老师，或者也许是一名厨师。",
+      "keys": []
+    },
+    {
+      "en": "A pilot can fly across the sky,",
+      "zh": "飞行员可以飞越天空，",
+      "keys": []
+    },
+    {
+      "en": "An artist can paint dreams up high.",
+      "zh": "艺术家可以把梦想画得高高的。",
+      "keys": []
+    },
+    {
+      "en": "I can learn, I can try,",
+      "zh": "我可以学习，我可以尝试，",
+      "keys": []
+    },
+    {
+      "en": "Keep my dream up in the sky.",
+      "zh": "让梦想一直飞在天空里。",
+      "keys": []
+    },
+    {
+      "en": "Be a helper, be a guide,",
+      "zh": "成为帮助别人的人，成为引路的人，",
+      "keys": []
+    },
+    {
+      "en": "There are many jobs to try.",
+      "zh": "有许多职业值得去尝试。",
+      "keys": []
+    },
+    {
+      "en": "A farmer grows food in the field,",
+      "zh": "农民在田野里种植粮食，",
+      "keys": []
+    },
+    {
+      "en": "An engineer makes new things real.",
+      "zh": "工程师让新的创造成为现实。",
+      "keys": []
+    },
+    {
+      "en": "A scientist asks questions why,",
+      "zh": "科学家不断提出问题、探索原因，",
+      "keys": []
+    },
+    {
+      "en": "A firefighter is brave when dangers are nigh.",
+      "zh": "消防员在危险面前勇敢无畏。",
+      "keys": []
+    },
+    {
+      "en": "A coach helps a team to play,",
+      "zh": "教练帮助团队训练和比赛，",
+      "keys": []
+    },
+    {
+      "en": "A nurse cares for us every day.",
+      "zh": "护士每天关心和照顾我们。",
+      "keys": []
+    },
+    {
+      "en": "A reporter shares what is true,",
+      "zh": "记者分享真实发生的事情，",
+      "keys": []
+    },
+    {
+      "en": "The future has a place for you.",
+      "zh": "未来也有属于你的位置。",
+      "keys": []
+    },
+    {
+      "en": "I can learn, I can try,",
+      "zh": "我可以学习，我可以尝试，",
+      "keys": []
+    },
+    {
+      "en": "Keep my dream up in the sky.",
+      "zh": "让梦想一直飞在天空里。",
+      "keys": []
+    },
+    {
+      "en": "Work with heart, do what is right,",
+      "zh": "用心工作，做正确的事，",
+      "keys": []
+    },
+    {
+      "en": "My future can be shining bright.",
+      "zh": "我的未来一定可以闪闪发光。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 8.14,
+      "end": 14.66
+    },
+    {
+      "start": 14.66,
+      "end": 18.82
+    },
+    {
+      "start": 18.82,
+      "end": 23.98
+    },
+    {
+      "start": 23.98,
+      "end": 27.76
+    },
+    {
+      "start": 27.76,
+      "end": 32.74
+    },
+    {
+      "start": 32.74,
+      "end": 37.44
+    },
+    {
+      "start": 37.44,
+      "end": 41.16
+    },
+    {
+      "start": 41.16,
+      "end": 46.62
+    },
+    {
+      "start": 46.62,
+      "end": 51.76
+    },
+    {
+      "start": 51.76,
+      "end": 55.36
+    },
+    {
+      "start": 55.36,
+      "end": 59.98
+    },
+    {
+      "start": 59.98,
+      "end": 66.04
+    },
+    {
+      "start": 66.04,
+      "end": 70.52
+    },
+    {
+      "start": 70.52,
+      "end": 74.22
+    },
+    {
+      "start": 74.22,
+      "end": 78.78
+    },
+    {
+      "start": 78.78,
+      "end": 85.42
+    },
+    {
+      "start": 85.42,
+      "end": 88.78
+    },
+    {
+      "start": 88.78,
+      "end": 92.48
+    },
+    {
+      "start": 92.48,
+      "end": 97.34
+    },
+    {
+      "start": 97.34,
+      "end": 101.34
+    }
+  ]
+}

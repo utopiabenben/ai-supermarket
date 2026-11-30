@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "id": "24-time-goes-by",
+    "titleEn": "Time Goes By",
+    "titleZh": "时光悄悄向前走",
+    "badge": "SONG 24",
+    "titlePage": "Time Goes By · 时光悄悄向前走",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.490403+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Tick-tock, tick-tock, hear the clock,",
+      "zh": "滴答、滴答，听时钟在歌唱，",
+      "keys": []
+    },
+    {
+      "en": "Every minute moves along.",
+      "zh": "每一分钟都在向前流淌。",
+      "keys": []
+    },
+    {
+      "en": "In the morning, in the night,",
+      "zh": "从清晨到夜晚，",
+      "keys": []
+    },
+    {
+      "en": "Time keeps walking out of sight.",
+      "zh": "时间悄悄走向远方。",
+      "keys": []
+    },
+    {
+      "en": "An hour passes, then a day,",
+      "zh": "一小时过去，又迎来一天，",
+      "keys": []
+    },
+    {
+      "en": "A week and month soon find their way.",
+      "zh": "一周和一个月也接踵而来。",
+      "keys": []
+    },
+    {
+      "en": "Yesterday has gone to rest,",
+      "zh": "昨天已经安静地休息，",
+      "keys": []
+    },
+    {
+      "en": "Tomorrow brings a brand-new quest.",
+      "zh": "明天带来崭新的探索与惊喜。",
+      "keys": []
+    },
+    {
+      "en": "The future waits, so bright and wide,",
+      "zh": "未来就在前方，辽阔又明亮，",
+      "keys": []
+    },
+    {
+      "en": "We make good use of time with pride.",
+      "zh": "我们珍惜时间，满怀希望。",
+      "keys": []
+    },
+    {
+      "en": "Every moment, every year,",
+      "zh": "每一个瞬间，每一年，",
+      "keys": []
+    },
+    {
+      "en": "Make today a day to cheer.",
+      "zh": "让今天成为值得欢呼的一天。",
+      "keys": []
+    },
+    {
+      "en": "In the afternoon, the daylight glows,",
+      "zh": "下午的阳光温柔闪耀，",
+      "keys": []
+    },
+    {
+      "en": "By evening, the quiet coolness grows.",
+      "zh": "傍晚时分，宁静渐渐来到。",
+      "keys": []
+    },
+    {
+      "en": "At noon or tonight, the clock moves on,",
+      "zh": "无论正午还是今晚，时钟都不停转，",
+      "keys": []
+    },
+    {
+      "en": "A second passes, then it is gone.",
+      "zh": "一秒钟过去，便不再回来。",
+      "keys": []
+    },
+    {
+      "en": "During the weekend, we laugh and play,",
+      "zh": "周末期间，我们欢笑玩耍，",
+      "keys": []
+    },
+    {
+      "en": "An early start can brighten the day.",
+      "zh": "早早开始能让一天更加明亮。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 6.88,
+      "end": 13.34
+    },
+    {
+      "start": 13.34,
+      "end": 16.26
+    },
+    {
+      "start": 16.26,
+      "end": 19.84
+    },
+    {
+      "start": 19.84,
+      "end": 24.6
+    },
+    {
+      "start": 24.6,
+      "end": 26.78
+    },
+    {
+      "start": 26.78,
+      "end": 32.94
+    },
+    {
+      "start": 32.94,
+      "end": 36.62
+    },
+    {
+      "start": 36.62,
+      "end": 40.6
+    },
+    {
+      "start": 40.6,
+      "end": 44.8
+    },
+    {
+      "start": 44.8,
+      "end": 49.78
+    },
+    {
+      "start": 49.78,
+      "end": 54.0
+    },
+    {
+      "start": 54.0,
+      "end": 57.6
+    },
+    {
+      "start": 57.6,
+      "end": 65.82
+    },
+    {
+      "start": 65.82,
+      "end": 70.0
+    },
+    {
+      "start": 70.0,
+      "end": 74.36
+    },
+    {
+      "start": 74.36,
+      "end": 79.62
+    },
+    {
+      "start": 79.62,
+      "end": 85.6
+    },
+    {
+      "start": 85.6,
+      "end": 89.6
+    }
+  ]
+}

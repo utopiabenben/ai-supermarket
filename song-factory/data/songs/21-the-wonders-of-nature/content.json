@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "id": "21-the-wonders-of-nature",
+    "titleEn": "The Wonders of Nature",
+    "titleZh": "大自然的奇妙世界",
+    "badge": "SONG 21",
+    "titlePage": "The Wonders of Nature · 大自然的奇妙世界",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.440751+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "The sun is shining, the sky is blue,",
+      "zh": "阳光灿烂，天空湛蓝，",
+      "keys": []
+    },
+    {
+      "en": "The wind is dancing, the clouds drift through.",
+      "zh": "微风起舞，白云轻轻飘散。",
+      "keys": []
+    },
+    {
+      "en": "The rain may fall, the snow may glow,",
+      "zh": "雨会落下，雪会闪耀，",
+      "keys": []
+    },
+    {
+      "en": "A rainbow paints the world below.",
+      "zh": "彩虹为大地披上七彩外衣。",
+      "keys": []
+    },
+    {
+      "en": "In sunny fields and forests green,",
+      "zh": "在阳光照耀的田野与绿林间，",
+      "keys": []
+    },
+    {
+      "en": "Nature makes the loveliest scene.",
+      "zh": "大自然展现最美的画面。",
+      "keys": []
+    },
+    {
+      "en": "When thunder rolls and lightning flies,",
+      "zh": "雷声滚滚，闪电划过天际，",
+      "keys": []
+    },
+    {
+      "en": "We watch the wonder in the skies.",
+      "zh": "我们仰望天空的神奇。",
+      "keys": []
+    },
+    {
+      "en": "Oh, nature, nature, wild and free,",
+      "zh": "哦，大自然啊，自由而美丽，",
+      "keys": []
+    },
+    {
+      "en": "You bring a thousand songs to me.",
+      "zh": "你为我带来千千万万首歌。",
+      "keys": []
+    },
+    {
+      "en": "Through every season, come what may,",
+      "zh": "无论四季如何更迭，",
+      "keys": []
+    },
+    {
+      "en": "Your beauty brightens every day.",
+      "zh": "你的美丽照亮每一天。",
+      "keys": []
+    },
+    {
+      "en": "Cloudy mornings, foggy skies,",
+      "zh": "多云的清晨，雾气弥漫，",
+      "keys": []
+    },
+    {
+      "en": "The weather changes before our eyes.",
+      "zh": "天气就在我们眼前不断变换。",
+      "keys": []
+    },
+    {
+      "en": "Rainy days can cool the air,",
+      "zh": "下雨的日子让空气清凉，",
+      "keys": []
+    },
+    {
+      "en": "The atmosphere is everywhere.",
+      "zh": "大气环绕着我们每一个地方。",
+      "keys": []
+    },
+    {
+      "en": "When winter comes, the lakes may freeze,",
+      "zh": "冬天到来，湖面可能结冰，",
+      "keys": []
+    },
+    {
+      "en": "Soft white clouds float through the breeze.",
+      "zh": "柔软的白云随风轻轻飘行。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 12.28,
+      "end": 19.54
+    },
+    {
+      "start": 19.54,
+      "end": 26.74
+    },
+    {
+      "start": 26.74,
+      "end": 33.68
+    },
+    {
+      "start": 33.68,
+      "end": 41.26
+    },
+    {
+      "start": 41.26,
+      "end": 47.56
+    },
+    {
+      "start": 47.56,
+      "end": 54.66
+    },
+    {
+      "start": 54.66,
+      "end": 62.66
+    },
+    {
+      "start": 62.66,
+      "end": 67.2
+    },
+    {
+      "start": 67.2,
+      "end": 74.66
+    },
+    {
+      "start": 74.66,
+      "end": 81.04
+    },
+    {
+      "start": 81.04,
+      "end": 88.36
+    },
+    {
+      "start": 88.36,
+      "end": 112.28
+    },
+    {
+      "start": 112.28,
+      "end": 117.86
+    },
+    {
+      "start": 117.86,
+      "end": 126.9
+    },
+    {
+      "start": 126.9,
+      "end": 131.76
+    },
+    {
+      "start": 131.76,
+      "end": 139.54
+    },
+    {
+      "start": 139.54,
+      "end": 146.12
+    },
+    {
+      "start": 146.12,
+      "end": 150.12
+    }
+  ]
+}

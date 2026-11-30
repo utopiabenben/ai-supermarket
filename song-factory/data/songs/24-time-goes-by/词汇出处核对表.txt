@@ -1,0 +1,78 @@
+﻿SONG 24  Time Goes By · 时光悄悄向前走 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  tick            /tɪk/                  滴                ← 第 01 行：Tick-tock, tick-tock, hear the clock,
+02  tock            /tɒk/                  答                ← 第 01 行：Tick-tock, tick-tock, hear the clock,
+03  clock           /klɒk/                 时钟               ← 第 01 行：Tick-tock, tick-tock, hear the clock,
+04  minute          /ˈmɪnɪt/               分钟               ← 第 02 行：Every minute moves along.
+05  along           /əˈlɒŋ/                沿着；向前            ← 第 02 行：Every minute moves along.
+06  night           /naɪt/                 夜晚               ← 第 03 行：In the morning, in the night,
+07  morning         /ˈmɔːnɪŋ/              早晨；上午            ← 第 03 行：In the morning, in the night,
+08  keeps           /kiːps/                继续               ← 第 04 行：Time keeps walking out of sight.
+09  walking         /ˈwɔːkɪŋ/              走远               ← 第 04 行：Time keeps walking out of sight.
+10  sight           /saɪt/                 视力；风景；看见         ← 第 04 行：Time keeps walking out of sight.
+11  hour            /aʊə(r)/               小时               ← 第 05 行：An hour passes, then a day,
+12  passes          /ˈpɑːsɪz/              流逝               ← 第 05 行：An hour passes, then a day,
+13  soon            /suːn/                 不久；很快            ← 第 06 行：A week and month soon find their way.
+14  week            /wiːk/                 星期；周             ← 第 06 行：A week and month soon find their way.
+15  month           /mʌnθ/                 月份               ← 第 06 行：A week and month soon find their way.
+16  yesterday       /ˈjestədeɪ/            昨天               ← 第 07 行：Yesterday has gone to rest,
+17  gone            /ɡɒn/                  逝去               ← 第 07 行：Yesterday has gone to rest,
+18  rest            /rest/                 休息；剩余部分          ← 第 07 行：Yesterday has gone to rest,
+19  tomorrow        /təˈmɒrəʊ/             明天               ← 第 08 行：Tomorrow brings a brand-new quest.
+20  brand           /brænd/                崭新的              ← 第 08 行：Tomorrow brings a brand-new quest.
+21  quest           /kwest/                新旅程              ← 第 08 行：Tomorrow brings a brand-new quest.
+22  future          /ˈfjuːtʃə(r)/          未来；将来            ← 第 09 行：The future waits, so bright and wide,
+23  waits           /weɪts/                等候               ← 第 09 行：The future waits, so bright and wide,
+24  use             /juːs/                 善用               ← 第 10 行：We make good use of time with pride.
+25  pride           /praɪd/                自豪               ← 第 10 行：We make good use of time with pride.
+26  year            /jɪə(r)/               年；岁数             ← 第 11 行：Every moment, every year,
+27  moment          /ˈməʊmənt/             片刻；瞬间            ← 第 11 行：Every moment, every year,
+28  cheer           /tʃɪə(r)/              欢呼；鼓舞            ← 第 12 行：Make today a day to cheer.
+29  afternoon       /ˌɑːftəˈnuːn/          下午               ← 第 13 行：In the afternoon, the daylight glows,
+30  daylight        /ˈdeɪlaɪt/             日光               ← 第 13 行：In the afternoon, the daylight glows,
+31  glows           /ɡləʊz/                发亮               ← 第 13 行：In the afternoon, the daylight glows,
+32  evening         /ˈiːvnɪŋ/              傍晚；晚上            ← 第 14 行：By evening, the quiet coolness grows.
+33  quiet           /kwaɪət/               安静的              ← 第 14 行：By evening, the quiet coolness grows.
+34  coolness        /ˈkuːlnəs/             凉意               ← 第 14 行：By evening, the quiet coolness grows.
+35  tonight         /təˈnaɪt/              今晚               ← 第 15 行：At noon or tonight, the clock moves on,
+36  noon            /nuːn/                 中午；正午            ← 第 15 行：At noon or tonight, the clock moves on,
+37  second          /ˈsekənd/              秒；第二             ← 第 16 行：A second passes, then it is gone.
+38  during          /ˈdjʊərɪŋ/             在……期间            ← 第 17 行：During the weekend, we laugh and play,
+39  weekend         /ˌwiːkˈend/            周末               ← 第 17 行：During the weekend, we laugh and play,
+40  early           /ˈɜːli/                早的；早地            ← 第 18 行：An early start can brighten the day.
+
+【重点词组 · 22 条，全部为歌词连续原文】
+  In the morning             在早晨                ← 第 03 行：In the morning, in the night,
+  Tick-tock, tick-tock       滴答，滴答              ← 第 01 行：Tick-tock, tick-tock, hear the clock,
+  hear the clock             听时钟响               ← 第 01 行：Tick-tock, tick-tock, hear the clock,
+  Every minute moves along   每一分钟都在向前           ← 第 02 行：Every minute moves along.
+  in the night               在夜里                ← 第 03 行：In the morning, in the night,
+  Time keeps walking out of sight 时间悄悄走远             ← 第 04 行：Time keeps walking out of sight.
+  An hour passes             一小时过去              ← 第 05 行：An hour passes, then a day,
+  An hour passes, then a day 一小时过去，一天又到         ← 第 05 行：An hour passes, then a day,
+  A week and month soon find their way 一周一月接踵而来           ← 第 06 行：A week and month soon find their way.
+  Yesterday has gone to rest 昨天已经过去             ← 第 07 行：Yesterday has gone to rest,
+  Tomorrow brings a brand-new quest 明天带来全新旅程           ← 第 08 行：Tomorrow brings a brand-new quest.
+  make good use of time      好好利用时间             ← 第 10 行：We make good use of time with pride.
+  The future waits           未来在等待              ← 第 09 行：The future waits, so bright and wide,
+  so bright and wide         明亮又宽广              ← 第 09 行：The future waits, so bright and wide,
+  Every moment, every year   每一刻、每一年            ← 第 11 行：Every moment, every year,
+  Make today a day to cheer  让今天值得欢呼            ← 第 12 行：Make today a day to cheer.
+  In the afternoon           在午后                ← 第 13 行：In the afternoon, the daylight glows,
+  the daylight glows         日光闪耀               ← 第 13 行：In the afternoon, the daylight glows,
+  At noon or tonight         无论正午或夜晚            ← 第 15 行：At noon or tonight, the clock moves on,
+  A second passes            一秒钟过去              ← 第 16 行：A second passes, then it is gone.
+  During the weekend         在周末                ← 第 17 行：During the weekend, we laugh and play,
+  An early start             早早开始               ← 第 18 行：An early start can brighten the day.
+
+【实唱说明】
+  Whisper 把 'Tick-tock' 听成 'Tic-tac'、'An hour passes' 听成 'And our past'；按 docx 原词收录并钳正首句起点。
+
+【最终复核】单词 40/40、重点词组 22/22 逐字出自歌词；非歌词内容 0 条。
+

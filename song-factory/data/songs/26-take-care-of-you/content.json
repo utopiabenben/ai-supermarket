@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "id": "26-take-care-of-you",
+    "titleEn": "Take Care of You",
+    "titleZh": "照顾好自己",
+    "badge": "SONG 26",
+    "titlePage": "Take Care of You · 照顾好自己",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.523854+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "A healthy day begins with care,",
+      "zh": "健康的一天从关爱开始，",
+      "keys": []
+    },
+    {
+      "en": "Good food and water everywhere.",
+      "zh": "身边有好食物，也要喝足水。",
+      "keys": []
+    },
+    {
+      "en": "Take a breath and rest a while,",
+      "zh": "深呼吸，再休息一会儿，",
+      "keys": []
+    },
+    {
+      "en": "A happy heart can bring a smile.",
+      "zh": "快乐的心会带来笑容。",
+      "keys": []
+    },
+    {
+      "en": "If illness comes and you feel weak,",
+      "zh": "如果疾病来临，让你感到虚弱，",
+      "keys": []
+    },
+    {
+      "en": "Tell someone and help you seek.",
+      "zh": "告诉身边的人，一起寻找帮助。",
+      "keys": []
+    },
+    {
+      "en": "At the clinic or hospital door,",
+      "zh": "走进诊所或医院的大门，",
+      "keys": []
+    },
+    {
+      "en": "A doctor checks and helps once more.",
+      "zh": "医生检查身体，再次给予帮助。",
+      "keys": []
+    },
+    {
+      "en": "Take medicine as advised,",
+      "zh": "按照建议服用药物，",
+      "keys": []
+    },
+    {
+      "en": "Keep your body strong and wise.",
+      "zh": "让身体保持健康与活力。",
+      "keys": []
+    },
+    {
+      "en": "Rest, recover, start anew,",
+      "zh": "休息、恢复，再重新出发，",
+      "keys": []
+    },
+    {
+      "en": "Taking care begins with you.",
+      "zh": "照顾好自己，从你开始做起。",
+      "keys": []
+    },
+    {
+      "en": "Health is precious, every day,",
+      "zh": "健康珍贵，每一天都要珍惜，",
+      "keys": []
+    },
+    {
+      "en": "A patient may need help along the way.",
+      "zh": "病人可能需要一路上的照料。",
+      "keys": []
+    },
+    {
+      "en": "A medical team will examine,",
+      "zh": "医疗团队会进行检查，",
+      "keys": []
+    },
+    {
+      "en": "An operation may help them regain.",
+      "zh": "手术也许帮助他们恢复健康。",
+      "keys": []
+    },
+    {
+      "en": "A pill is not a toy to play,",
+      "zh": "药片不是玩具，不能随意玩耍，",
+      "keys": []
+    },
+    {
+      "en": "Ask an adult what is safe each day.",
+      "zh": "每天都要询问大人怎样才安全。",
+      "keys": []
+    },
+    {
+      "en": "Stay fit with care and rest,",
+      "zh": "认真照顾自己，保持健康，",
+      "keys": []
+    },
+    {
+      "en": "A healthy life is truly best.",
+      "zh": "健康的生活才是最好的礼物。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 9.74,
+      "end": 13.06
+    },
+    {
+      "start": 13.06,
+      "end": 19.82
+    },
+    {
+      "start": 19.82,
+      "end": 22.7
+    },
+    {
+      "start": 22.7,
+      "end": 28.96
+    },
+    {
+      "start": 28.96,
+      "end": 32.38
+    },
+    {
+      "start": 32.38,
+      "end": 38.36
+    },
+    {
+      "start": 38.36,
+      "end": 42.4
+    },
+    {
+      "start": 42.4,
+      "end": 47.54
+    },
+    {
+      "start": 47.54,
+      "end": 52.2
+    },
+    {
+      "start": 52.2,
+      "end": 58.38
+    },
+    {
+      "start": 58.38,
+      "end": 63.26
+    },
+    {
+      "start": 63.26,
+      "end": 66.92
+    },
+    {
+      "start": 66.92,
+      "end": 71.36
+    },
+    {
+      "start": 71.36,
+      "end": 76.44
+    },
+    {
+      "start": 76.44,
+      "end": 81.1
+    },
+    {
+      "start": 81.1,
+      "end": 87.38
+    },
+    {
+      "start": 87.38,
+      "end": 92.34
+    },
+    {
+      "start": 92.34,
+      "end": 97.36
+    },
+    {
+      "start": 97.36,
+      "end": 102.1
+    },
+    {
+      "start": 102.1,
+      "end": 106.1
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+﻿SONG 02  A Busy Day at Home · 忙碌的居家日 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 28 词，全部逐字出自歌词】
+01  awake           /əwˈeɪk/               醒着的；唤醒           ← 第 01 行：The morning bell rings; I'm awake and bright,
+02  bell            /bˈɛl/                 铃；钟              ← 第 01 行：The morning bell rings; I'm awake and bright,
+03  lamp            /lˈæmp/                灯；台灯             ← 第 02 行：I leave my bedroom and turn on the lamp light.
+04  bedroom         /bˈɛdrˌum/             卧室               ← 第 02 行：I leave my bedroom and turn on the lamp light.
+05  light           /laɪt/                 光                ← 第 02 行：I leave my bedroom and turn on the lamp light.
+06  mirror          /mˈɪrɚ/                镜子               ← 第 03 行：I look in the mirror, then use my brush with care,
+07  brush           /brˈʌʃ/                刷；刷子             ← 第 03 行：I look in the mirror, then use my brush with care,
+08  brightly        /brˈaɪtli/             明亮地              ← 第 04 行：My smile shines brightly everywhere.
+09  smile           /smaɪl/                微笑               ← 第 04 行：My smile shines brightly everywhere.
+10  kettle          /ˈketl/                水壶               ← 第 05 行：The kettle hums, the curtains sway,
+11  curtains        /ˈkɜːtnz/              窗帘               ← 第 05 行：The kettle hums, the curtains sway,
+12  busy            /ˈbɪzi/                忙碌的              ← 第 07 行：A busy day at home,
+13  home            /həʊm/                 家                ← 第 07 行：A busy day at home,
+14  stride          /straɪd/               从容应对             ← 第 08 行：But we take it in stride,
+15  job             /dʒɒb/                 小任务              ← 第 09 行：One little job at a time,
+16  mess            /mˈɛs/                 凌乱；混乱；弄乱         ← 第 15 行：A little mess is waiting on the floor,
+17  sweep           /swˈip/                扫；打扫             ← 第 16 行：I sweep and finish every chore.
+18  chore           /tʃˈɔr/                日常琐事；杂活          ← 第 16 行：I sweep and finish every chore.
+19  furniture       /fˈɝnɪtʃɚ/             家具（总称）           ← 第 17 行：The furniture is neat, the sofa is clean,
+20  sofa            /sˈoʊfə/               沙发               ← 第 17 行：The furniture is neat, the sofa is clean,
+21  clean           /klˈin/                干净、打扫            ← 第 17 行：The furniture is neat, the sofa is clean,
+22  chair           /tʃˈɛr/                椅子               ← 第 18 行：I move a chair; the room looks serene.
+23  table           /tˈeɪbəl/              桌子；表格            ← 第 19 行：The cushions line up, the table shines,
+24  cushions        /ˈkʊʃnz/               靠垫               ← 第 19 行：The cushions line up, the table shines,
+25  pause           /pɔːz/                 暂停               ← 第 29 行：Then I'll pause and have a drink,
+26  drink           /drˈɪŋk/               喝；饮料             ← 第 29 行：Then I'll pause and have a drink,
+27  fresh           /freʃ/                 清新的              ← 第 32 行：Makes this home feel fresh and new.
+28  plenty          /ˈplenti/              许多               ← 第 41 行：A busy day at home, we've got plenty to do.
+
+【重点词组 · 19 条，全部为歌词连续原文】
+  The morning bell rings     清晨的铃声响起            ← 第 01 行：The morning bell rings; I'm awake and bright,
+  awake and bright           醒来后精神十足            ← 第 01 行：The morning bell rings; I'm awake and bright,
+  leave my bedroom           走出我的卧室             ← 第 02 行：I leave my bedroom and turn on the lamp light.
+  turn on the lamp           打开台灯               ← 第 02 行：I leave my bedroom and turn on the lamp light.
+  look in the mirror         照镜子                ← 第 03 行：I look in the mirror, then use my brush with care,
+  with care                  认真地；小心地            ← 第 03 行：I look in the mirror, then use my brush with care,
+  A little mess              一点儿凌乱              ← 第 15 行：A little mess is waiting on the floor,
+  on the floor               在地板上               ← 第 15 行：A little mess is waiting on the floor,
+  finish every chore         做完每一件杂活            ← 第 16 行：I sweep and finish every chore.
+  The furniture is neat      家具摆放整齐             ← 第 17 行：The furniture is neat, the sofa is clean,
+  move a chair               挪动椅子               ← 第 18 行：I move a chair; the room looks serene.
+  A busy day at home         忙碌的居家一天            ← 第 07 行：A busy day at home,
+  One little job at a time   一件一件慢慢做            ← 第 09 行：One little job at a time,
+  With a smile by our side   笑容常伴身边             ← 第 10 行：With a smile by our side,
+  From the first morning light 从清晨第一缕光            ← 第 11 行：From the first morning light,
+  Till the day is done       直到一天结束             ← 第 12 行：Till the day is done,
+  Can be lots of fun         也能充满乐趣             ← 第 14 行：Can be lots of fun.
+  take it in stride          从容应对               ← 第 08 行：But we take it in stride,
+  in its place               放回原处               ← 第 20 行：I put each thing back in its place just fine.
+
+【实唱说明】
+  音频为含 3 段副歌 + bridge 的改编版；docx 后 4 段 17 行未演唱，已按实唱重建。
+
+【最终复核】单词 28/28、重点词组 19/19 逐字出自歌词；非歌词内容 0 条。
+

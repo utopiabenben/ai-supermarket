@@ -1,0 +1,54 @@
+﻿SONG 10  A Celebration to Remember · 一场难忘的庆祝活动 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 24 词，全部逐字出自歌词】
+01  friend          /frˈɛnd/               朋友               ← 第 01 行：My friend, come join the party,
+02  party           /pˈɑrti/               聚会；派对            ← 第 01 行：My friend, come join the party,
+03  join            /dʒˈɔɪn/               加入；参加            ← 第 01 行：My friend, come join the party,
+04  welcome         /wˈɛlkʌm/              欢迎               ← 第 02 行：We welcome everyone today.
+05  invite          /ˌɪnvˈaɪt/             邀请               ← 第 03 行：I invite you; your invitation says, "Come and sing,"
+06  invitation      /ˌɪnvɪtˈeɪʃʌn/         邀请；请帖            ← 第 03 行：I invite you; your invitation says, "Come and sing,"
+07  crowd           /krˈaʊd/               人群               ← 第 04 行：A happy crowd is on its way.
+08  friendly        /frˈɛndli/             友好的              ← 第 05 行：Our friendly voices fill the hall,
+09  friendship      /frˈɛndʃɪp/            友谊；友情            ← 第 06 行：Friendship makes the day shine bright.
+10  absent          /ˈæbsʌnt/              缺席的；不在场的         ← 第 07 行：Some friends are absent, that's okay,
+11  arrange         /ɝˈeɪndʒ/              安排；布置            ← 第 09 行：We arrange the flowers by the door,
+12  balloon         /bʌlˈun/               气球               ← 第 10 行：A balloon dances in the air.
+13  programme       /prˈoʊɡrˌæm/           节目；项目            ← 第 11 行：The programme starts; we cheer out loud,
+14  cheer           /tʃˈɪr/                欢呼；鼓舞            ← 第 11 行：The programme starts; we cheer out loud,
+15  noisy           /nˈɔɪzi/               喧闹的；嘈杂的          ← 第 12 行：The room is noisy everywhere.
+16  firework        /fˈaɪrwˌɝk/            焰火；烟花            ← 第 13 行：We celebrate; one firework lights the night,
+17  celebrate       /sˈɛlʌbrˌeɪt/          庆祝               ← 第 13 行：We celebrate; one firework lights the night,
+18  congratulation  /kʌnɡrˌætʃʌlˈeɪʃʌn/    祝贺；庆贺            ← 第 14 行：A congratulation for each friend, hooray!
+19  present         /prˈɛzʌnt/             礼物；在场的；目前的       ← 第 15 行：A present makes the moment sweet,
+20  unforgettable   /ˌʌnfɝɡˈɛtʌbʌl/        难忘的              ← 第 16 行：This unforgettable day will stay.
+21  olympic         /oʊlˈɪmpɪk/            奥林匹克的            ← 第 17 行：At the Olympic games we cheer,
+22  together        /təɡˈɛðɚ/              一起；共同            ← 第 18 行：We join together, side by side.
+23  participate     /pɑrtˈɪsʌpˌeɪt/        参加；参与            ← 第 19 行：We participate with happy hearts,
+24  guide           /ɡˈaɪd/                导游；指南            ← 第 20 行：And let our friendship be our guide.
+
+【重点词组 · 14 条，全部为歌词连续原文】
+  join the party             参加聚会               ← 第 01 行：My friend, come join the party,
+  welcome everyone           欢迎每一个人             ← 第 02 行：We welcome everyone today.
+  invite you                 邀请你                ← 第 03 行：I invite you; your invitation says, "Come and sing,"
+  A happy crowd              快乐的人群              ← 第 04 行：A happy crowd is on its way.
+  friendly voices            友好的声音              ← 第 05 行：Our friendly voices fill the hall,
+  fill the hall              充满大厅               ← 第 05 行：Our friendly voices fill the hall,
+  Some friends are absent    有些朋友缺席了            ← 第 07 行：Some friends are absent, that's okay,
+  arrange the flowers        摆放鲜花               ← 第 09 行：We arrange the flowers by the door,
+  A balloon dances           气球在跳舞              ← 第 10 行：A balloon dances in the air.
+  The programme starts       节目开始了              ← 第 11 行：The programme starts; we cheer out loud,
+  cheer out loud             大声欢呼               ← 第 11 行：The programme starts; we cheer out loud,
+  A present makes the moment sweet 一份礼物让这一刻更甜蜜        ← 第 15 行：A present makes the moment sweet,
+  join together              一起加入               ← 第 18 行：We join together, side by side.
+  side by side               肩并肩                ← 第 18 行：We join together, side by side.
+
+【实唱说明】
+  docx 歌词与实唱一致。
+
+【最终复核】单词 24/24、重点词组 14/14 逐字出自歌词；非歌词内容 0 条。
+

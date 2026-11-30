@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "id": "12-people-around-me",
+    "titleEn": "People Around Me",
+    "titleZh": "我身边的人",
+    "badge": "SONG 12",
+    "titlePage": "People Around Me · 我身边的人",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.269312+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "People around me, near and far,",
+      "zh": "我身边的人，有远也有近，",
+      "keys": []
+    },
+    {
+      "en": "Everyone shines just like a star.",
+      "zh": "每个人都像星星一样闪亮。",
+      "keys": []
+    },
+    {
+      "en": "Neighbors smile and friends say hi,",
+      "zh": "邻居微笑，朋友说你好，",
+      "keys": []
+    },
+    {
+      "en": "We share our stories, you and I.",
+      "zh": "你和我分享彼此的故事。",
+      "keys": []
+    },
+    {
+      "en": "Side by side, we laugh and play,",
+      "zh": "肩并着肩，我们欢笑玩耍，",
+      "keys": []
+    },
+    {
+      "en": "Helping each other every day.",
+      "zh": "每天都互相帮助。",
+      "keys": []
+    },
+    {
+      "en": "Share a smile, lend a hand,",
+      "zh": "分享一个微笑，伸出一只手，",
+      "keys": []
+    },
+    {
+      "en": "Friendship makes our world so grand.",
+      "zh": "友谊让我们的世界更加美好。",
+      "keys": []
+    },
+    {
+      "en": "A friendly neighbor waves hello,",
+      "zh": "友善的邻居挥手问好，",
+      "keys": []
+    },
+    {
+      "en": "A helping hand can make love grow.",
+      "zh": "一只帮助别人的手能让爱生长。",
+      "keys": []
+    },
+    {
+      "en": "We work together, we take turns,",
+      "zh": "我们一起合作，学会轮流，",
+      "keys": []
+    },
+    {
+      "en": "There is so much our heart can learn.",
+      "zh": "我们的心可以学会很多东西。",
+      "keys": []
+    },
+    {
+      "en": "When someone needs a little care,",
+      "zh": "当有人需要一点关心，",
+      "keys": []
+    },
+    {
+      "en": "We give our time and gladly share.",
+      "zh": "我们愿意付出时间，乐于分享。",
+      "keys": []
+    },
+    {
+      "en": "A kind word makes a sunny day,",
+      "zh": "一句温暖的话让日子充满阳光，",
+      "keys": []
+    },
+    {
+      "en": "A little love goes a long way.",
+      "zh": "一点点爱也能带来很大的改变。",
+      "keys": []
+    },
+    {
+      "en": "Side by side, we laugh and play,",
+      "zh": "肩并着肩，我们欢笑玩耍，",
+      "keys": []
+    },
+    {
+      "en": "Helping each other every day.",
+      "zh": "每天都互相帮助。",
+      "keys": []
+    },
+    {
+      "en": "Share a smile, lend a hand,",
+      "zh": "分享一个微笑，伸出一只手，",
+      "keys": []
+    },
+    {
+      "en": "Friendship makes our world so grand.",
+      "zh": "友谊让我们的世界更加美好。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 17.62,
+      "end": 21.1
+    },
+    {
+      "start": 21.1,
+      "end": 28.48
+    },
+    {
+      "start": 28.48,
+      "end": 31.06
+    },
+    {
+      "start": 31.06,
+      "end": 37.76
+    },
+    {
+      "start": 37.76,
+      "end": 42.18
+    },
+    {
+      "start": 42.18,
+      "end": 47.2
+    },
+    {
+      "start": 47.2,
+      "end": 52.02
+    },
+    {
+      "start": 52.02,
+      "end": 56.58
+    },
+    {
+      "start": 56.58,
+      "end": 60.96
+    },
+    {
+      "start": 60.96,
+      "end": 66.0
+    },
+    {
+      "start": 66.0,
+      "end": 70.96
+    },
+    {
+      "start": 70.96,
+      "end": 76.98
+    },
+    {
+      "start": 76.98,
+      "end": 80.44
+    },
+    {
+      "start": 80.44,
+      "end": 86.48
+    },
+    {
+      "start": 86.48,
+      "end": 89.92
+    },
+    {
+      "start": 89.92,
+      "end": 115.7
+    },
+    {
+      "start": 115.7,
+      "end": 120.5
+    },
+    {
+      "start": 120.5,
+      "end": 125.52
+    },
+    {
+      "start": 125.52,
+      "end": 130.92
+    },
+    {
+      "start": 130.92,
+      "end": 134.92
+    }
+  ]
+}

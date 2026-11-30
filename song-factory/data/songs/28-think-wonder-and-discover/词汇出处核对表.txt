@@ -1,0 +1,79 @@
+﻿SONG 28  Think, Wonder and Discover · 思考、好奇与发现 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  world           /wɜːld/                世界               ← 第 02 行：A world of answers can be found.
+02  answers         /ˈɑːnsəz/              答案               ← 第 02 行：A world of answers can be found.
+03  found           /faʊnd/                找到               ← 第 02 行：A world of answers can be found.
+04  think           /θɪŋk/                 思考；认为            ← 第 03 行：Think for a moment, use your mind,
+05  mind            /maɪnd/                头脑；想法            ← 第 03 行：Think for a moment, use your mind,
+06  moment          /ˈməʊmənt/             片刻；瞬间            ← 第 03 行：Think for a moment, use your mind,
+07  use             /juːs/                 善用               ← 第 03 行：Think for a moment, use your mind,
+08  hidden          /ˈhɪdn/                藏着的              ← 第 04 行：A hidden reason you may find.
+09  reason          /ˈriːzn/               原因，理由            ← 第 04 行：A hidden reason you may find.
+10  possibly        /ˈpɒsəbli/             可能地              ← 第 05 行：Imagine what could possibly be,
+11  imagine         /ɪˈmædʒɪn/             想象               ← 第 05 行：Imagine what could possibly be,
+12  consider        /kəˈnsɪdə(r)/          考虑；认为            ← 第 06 行：Consider each fact carefully.
+13  fact            /fækt/                 事实               ← 第 06 行：Consider each fact carefully.
+14  carefully       /ˈkeəfəli/             仔细地              ← 第 06 行：Consider each fact carefully.
+15  guess           /ɡes/                  猜测               ← 第 07 行：Sometimes we guess, sometimes we doubt,
+16  doubt           /daʊt/                 怀疑；疑惑            ← 第 07 行：Sometimes we guess, sometimes we doubt,
+17  wisdom          /ˈwɪsdəm/              智慧               ← 第 08 行：Wisdom grows when we work it out.
+18  work            /wɜːk/                 工作；运转            ← 第 08 行：Wisdom grows when we work it out.
+19  remember        /rɪˈmembə(r)/          记得；记住            ← 第 09 行：Remember, wonder, learn and explore,
+20  wonder          /ˈwʌndə(r)/            奇妙               ← 第 09 行：Remember, wonder, learn and explore,
+21  learn           /lɜːn/                 学习；得知            ← 第 09 行：Remember, wonder, learn and explore,
+22  explore         /ɪkˈsplɔː(r)/          探险；探索            ← 第 09 行：Remember, wonder, learn and explore,
+23  thought         /θɔːt/                 想法；思考            ← 第 10 行：Each new thought can open a door.
+24  open            /ˈəʊpən/               打开               ← 第 10 行：Each new thought can open a door.
+25  door            /dɔː(r)/               门口               ← 第 10 行：Each new thought can open a door.
+26  asking          /ˈɑːskɪŋ/              不断提问             ← 第 11 行：Keep asking why, keep seeking more,
+27  seeking         /ˈsiːkɪŋ/              追寻               ← 第 11 行：Keep asking why, keep seeking more,
+28  curious         /ˈkjʊəriəs/            好奇的              ← 第 12 行：The curious mind can always soar.
+29  soar            /sɔː(r)/               高飞               ← 第 12 行：The curious mind can always soar.
+30  memory          /ˈmeməri/              记忆；回忆            ← 第 13 行：A memory helps us not forget,
+31  forget          /fəˈɡet/               忘记               ← 第 13 行：A memory helps us not forget,
+32  suppose         /sʌˈpəʊz/              认为；假定            ← 第 14 行：Suppose a secret is not clear yet.
+33  secret          /ˈsiːkrət/             秘密；秘密的           ← 第 14 行：Suppose a secret is not clear yet.
+34  clear           /klɪə(r)/              清晰的              ← 第 14 行：Suppose a secret is not clear yet.
+35  yet             /jet/                  尚未               ← 第 14 行：Suppose a secret is not clear yet.
+36  maybe           /ˈmeɪbiː/              也许；大概            ← 第 15 行：Maybe we wish, but hesitate,
+37  wish            /wɪʃ/                  愿望；希望            ← 第 15 行：Maybe we wish, but hesitate,
+38  hesitate        /ˈhezɪteɪt/            犹豫               ← 第 15 行：Maybe we wish, but hesitate,
+39  causes          /ˈkɔːzɪz/              引发               ← 第 16 行：We ask what causes this debate.
+40  aware           /əˈweə(r)/             意识到的；知道的         ← 第 17 行：Be aware, and think things through,
+
+【重点词组 · 23 条，全部为歌词连续原文】
+  Ask a question             提出问题               ← 第 01 行：Ask a question, look around,
+  use your mind              运用你的头脑             ← 第 03 行：Think for a moment, use your mind,
+  look around                环顾四周               ← 第 01 行：Ask a question, look around,
+  A world of answers can be found 答案的世界等着发现          ← 第 02 行：A world of answers can be found.
+  Think for a moment         想一想                ← 第 03 行：Think for a moment, use your mind,
+  A hidden reason you may find 你会发现藏着的道理          ← 第 04 行：A hidden reason you may find.
+  Consider each fact         思考每一个事实            ← 第 06 行：Consider each fact carefully.
+  work it out                弄明白；解决             ← 第 08 行：Wisdom grows when we work it out.
+  Imagine what could possibly be 想象一切可能             ← 第 05 行：Imagine what could possibly be,
+  Consider each fact carefully 仔细斟酌每个事实           ← 第 06 行：Consider each fact carefully.
+  Sometimes we guess, sometimes we doubt 有时猜想，有时怀疑          ← 第 07 行：Sometimes we guess, sometimes we doubt,
+  Wisdom grows when we work it out 想明白就长了智慧           ← 第 08 行：Wisdom grows when we work it out.
+  Keep asking why            不断追问为什么            ← 第 11 行：Keep asking why, keep seeking more,
+  Remember, wonder, learn and explore 记忆、好奇、学习与探索        ← 第 09 行：Remember, wonder, learn and explore,
+  Each new thought can open a door 每个新念头都打开一扇门        ← 第 10 行：Each new thought can open a door.
+  keep seeking more          不断追寻更多             ← 第 11 行：Keep asking why, keep seeking more,
+  The curious mind can always soar 好奇的心总能高飞           ← 第 12 行：The curious mind can always soar.
+  A memory helps us not forget 记忆帮我们不忘记           ← 第 13 行：A memory helps us not forget,
+  Suppose a secret is not clear yet 假如秘密还没解开           ← 第 14 行：Suppose a secret is not clear yet.
+  Maybe we wish, but hesitate 也许想做却犹豫            ← 第 15 行：Maybe we wish, but hesitate,
+  We ask what causes this debate 我们追问缘由             ← 第 16 行：We ask what causes this debate.
+  Be aware, and think things through 保持觉察，把事想透          ← 第 17 行：Be aware, and think things through,
+  A curious mind can start anew 好奇的心重新出发           ← 第 18 行：A curious mind can start anew.
+
+【实唱说明】
+  18 行全部实唱；62–81 秒为间奏，Verse 3/4 从 81 秒继续。
+
+【最终复核】单词 40/40、重点词组 23/23 逐字出自歌词；非歌词内容 0 条。
+

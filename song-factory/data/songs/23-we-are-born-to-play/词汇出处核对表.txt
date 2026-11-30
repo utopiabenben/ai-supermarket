@@ -1,0 +1,78 @@
+﻿SONG 23  We Are Born to Play · 我们天生热爱运动 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 39 词，全部逐字出自歌词】
+01  jump            /dʒʌmp/                跳跃               ← 第 01 行：We run, we jump, we play as one,
+02  play            /pleɪ/                 玩；玩耍             ← 第 01 行：We run, we jump, we play as one,
+03  sport           /spɔːt/                体育运动             ← 第 02 行：A game of sport is full of fun.
+04  game            /ɡeɪm/                 游戏               ← 第 02 行：A game of sport is full of fun.
+05  fun             /fʌn/                  乐趣；快乐            ← 第 02 行：A game of sport is full of fun.
+06  swim            /swɪm/                 游泳               ← 第 03 行：We swim through water, cool and blue,
+07  cool            /kuːl/                 清凉的              ← 第 03 行：We swim through water, cool and blue,
+08  ball            /bɔːl/                 球                ← 第 04 行：Then kick the ball and score one, too.
+09  kick            /kɪk/                  踢                ← 第 04 行：Then kick the ball and score one, too.
+10  score           /skɔː(r)/              进球               ← 第 04 行：Then kick the ball and score one, too.
+11  tennis          /ˈtenɪs/               网球               ← 第 05 行：On the tennis court we try,
+12  court           /kɔːt/                 球场               ← 第 05 行：On the tennis court we try,
+13  bouncing        /ˈbaʊnsɪŋ/             弹跳               ← 第 06 行：The ball goes bouncing through the sky.
+14  sky             /skaɪ/                 天空               ← 第 06 行：The ball goes bouncing through the sky.
+15  skate           /skeɪt/                滑冰；滑行            ← 第 07 行：We skate, we serve, we cheer our team,
+16  serve           /sɜːv/                 发球；服务            ← 第 07 行：We skate, we serve, we cheer our team,
+17  cheer           /tʃɪə(r)/              欢呼；鼓舞            ← 第 07 行：We skate, we serve, we cheer our team,
+18  build           /bɪld/                 建造，搭建            ← 第 08 行：Each little step can build a dream.
+19  dream           /driːm/                梦想               ← 第 08 行：Each little step can build a dream.
+20  win             /wɪn/                  赢                ← 第 09 行：Win or lose, we stand up tall,
+21  lose            /luːz/                 输                ← 第 09 行：Win or lose, we stand up tall,
+22  stand           /stænd/                挺立               ← 第 09 行：Win or lose, we stand up tall,
+23  joy             /dʒɔɪ/                 快乐               ← 第 10 行：The joy of playing belongs to all.
+24  belongs         /bɪˈlɒŋz/              属于               ← 第 10 行：The joy of playing belongs to all.
+25  practice        /ˈpræktɪs/             练习               ← 第 11 行：With practice, courage, heart and cheer,
+26  courage         /ˈkʌrɪdʒ/              勇气               ← 第 11 行：With practice, courage, heart and cheer,
+27  heart           /hɑːt/                 心；内心             ← 第 11 行：With practice, courage, heart and cheer,
+28  grow            /ɡrəʊ/                 生长；种植；变得         ← 第 12 行：We grow much stronger year by year.
+29  year            /jɪə(r)/               年；岁数             ← 第 12 行：We grow much stronger year by year.
+30  football        /ˈfʊtbɔːl/             足球               ← 第 13 行：Football, basketball, baseball too,
+31  baseball        /ˈbeɪsbɔːl/            棒球               ← 第 13 行：Football, basketball, baseball too,
+32  basketball      /ˈbɑːskɪtbɔːl/         篮球               ← 第 13 行：Football, basketball, baseball too,
+33  badminton       /ˈbædmɪntən/           羽毛球              ← 第 15 行：Volleyball and badminton fly,
+34  volleyball      /ˈvɒlibɔːl/            排球               ← 第 15 行：Volleyball and badminton fly,
+35  rush            /rʌʃ/                  冲；奔跑             ← 第 16 行：We rush to catch them passing by.
+36  catch           /kætʃ/                 接住               ← 第 16 行：We rush to catch them passing by.
+37  passing         /ˈpɑːsɪŋ/              掠过的              ← 第 16 行：We rush to catch them passing by.
+38  goal            /ɡəʊl/                 目标；球门；进球         ← 第 17 行：A goal can make the whole team cheer,
+39  whole           /həʊl/                 整支               ← 第 17 行：A goal can make the whole team cheer,
+
+【重点词组 · 23 条，全部为歌词连续原文】
+  swim through water         在水中游泳              ← 第 03 行：We swim through water, cool and blue,
+  We run, we jump            我们奔跑、跳跃            ← 第 01 行：We run, we jump, we play as one,
+  A game of sport            一场运动比赛             ← 第 02 行：A game of sport is full of fun.
+  is full of fun             充满乐趣               ← 第 02 行：A game of sport is full of fun.
+  cool and blue              清凉湛蓝               ← 第 03 行：We swim through water, cool and blue,
+  Then kick the ball         再踢起球               ← 第 04 行：Then kick the ball and score one, too.
+  cheer our team             为我们的队伍加油           ← 第 07 行：We skate, we serve, we cheer our team,
+  On the tennis court        在网球场上              ← 第 05 行：On the tennis court we try,
+  The ball goes bouncing     球儿弹跳               ← 第 06 行：The ball goes bouncing through the sky.
+  through the sky            划过天空               ← 第 06 行：The ball goes bouncing through the sky.
+  We skate, we serve         我们滑行、发球            ← 第 07 行：We skate, we serve, we cheer our team,
+  Each little step           每一小步               ← 第 08 行：Each little step can build a dream.
+  build a dream              筑起梦想               ← 第 08 行：Each little step can build a dream.
+  Win or lose                无论输赢               ← 第 09 行：Win or lose, we stand up tall,
+  we stand up tall           我们挺直胸膛             ← 第 09 行：Win or lose, we stand up tall,
+  The joy of playing         运动的快乐              ← 第 10 行：The joy of playing belongs to all.
+  belongs to all             属于每一个人             ← 第 10 行：The joy of playing belongs to all.
+  With practice, courage, heart and cheer 带着练习、勇气、热情与欢笑      ← 第 11 行：With practice, courage, heart and cheer,
+  We grow much stronger      我们变得更强壮            ← 第 12 行：We grow much stronger year by year.
+  so many games              好多运动项目             ← 第 14 行：There are so many games to do.
+  Volleyball and badminton fly 排球与羽毛球飞舞           ← 第 15 行：Volleyball and badminton fly,
+  We rush to catch them      我们飞快跑去接住           ← 第 16 行：We rush to catch them passing by.
+  We serve with courage      我们勇敢发球             ← 第 18 行：We serve with courage, year by year.
+
+【实唱说明】
+  音频开头有 'Yeah' 前奏；18 行全部实唱，Chorus 含重复衬词按 docx 原词收录。
+
+【最终复核】单词 39/39、重点词组 23/23 逐字出自歌词；非歌词内容 0 条。
+

@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "id": "27-let-your-imagination-fly",
+    "titleEn": "Let Your Imagination Fly",
+    "titleZh": "让想象力飞起来",
+    "badge": "SONG 27",
+    "titlePage": "Let Your Imagination Fly · 让想象力飞起来",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.541529+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Pick up a pencil, draw a line,",
+      "zh": "拿起铅笔，画下一条线，",
+      "keys": []
+    },
+    {
+      "en": "A little picture can shine and shine.",
+      "zh": "一幅小小的图画也能闪耀光彩。",
+      "keys": []
+    },
+    {
+      "en": "Paint a rainbow, play a tune,",
+      "zh": "画一道彩虹，弹奏一支曲子，",
+      "keys": []
+    },
+    {
+      "en": "Let your dreams dance with the moon.",
+      "zh": "让梦想伴着月亮翩翩起舞。",
+      "keys": []
+    },
+    {
+      "en": "A poem can whisper, a novel can sing,",
+      "zh": "诗歌可以轻声诉说，小说也能歌唱，",
+      "keys": []
+    },
+    {
+      "en": "A story can make your spirit spring.",
+      "zh": "一个故事能让心灵自由飞翔。",
+      "keys": []
+    },
+    {
+      "en": "A writer creates with words and art,",
+      "zh": "作家用文字和艺术创造，",
+      "keys": []
+    },
+    {
+      "en": "A song can speak straight to the heart.",
+      "zh": "一首歌能直接唱进心房。",
+      "keys": []
+    },
+    {
+      "en": "With every colour, sound and rhyme,",
+      "zh": "每一种色彩、声音与韵律，",
+      "keys": []
+    },
+    {
+      "en": "Imagination grows with time.",
+      "zh": "都让想象力不断生长。",
+      "keys": []
+    },
+    {
+      "en": "Make something lovely, make it true,",
+      "zh": "创造美好的作品，表达真实的你，",
+      "keys": []
+    },
+    {
+      "en": "The world has room for art from you.",
+      "zh": "世界为你的艺术留有天地。",
+      "keys": []
+    },
+    {
+      "en": "A photo keeps a moment bright,",
+      "zh": "照片留住闪亮的瞬间，",
+      "keys": []
+    },
+    {
+      "en": "A painting fills the room with light.",
+      "zh": "一幅画让房间充满光彩。",
+      "keys": []
+    },
+    {
+      "en": "A piano, violin, guitar can play,",
+      "zh": "钢琴、小提琴和吉他都能演奏，",
+      "keys": []
+    },
+    {
+      "en": "Each instrument has its own way.",
+      "zh": "每种乐器都有自己的声音。",
+      "keys": []
+    },
+    {
+      "en": "A symbol, a sentence, a word we write,",
+      "zh": "一个符号、一句话、一个写下的词，",
+      "keys": []
+    },
+    {
+      "en": "A language gives our thoughts their flight.",
+      "zh": "语言让思想展翅飞翔。",
+      "keys": []
+    },
+    {
+      "en": "A poet writes; an artist can design,",
+      "zh": "诗人写诗，艺术家设计创造，",
+      "keys": []
+    },
+    {
+      "en": "A novel and literature help stories shine.",
+      "zh": "小说与文学让故事更加闪耀。",
+      "keys": []
+    },
+    {
+      "en": "A background sets the scene just right,",
+      "zh": "背景为画面营造恰当氛围，",
+      "keys": []
+    },
+    {
+      "en": "Our creative world is full of light.",
+      "zh": "我们的创意世界充满光辉。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 9.64,
+      "end": 13.64
+    },
+    {
+      "start": 13.64,
+      "end": 19.0
+    },
+    {
+      "start": 19.0,
+      "end": 22.98
+    },
+    {
+      "start": 22.98,
+      "end": 26.6
+    },
+    {
+      "start": 26.6,
+      "end": 31.62
+    },
+    {
+      "start": 31.62,
+      "end": 36.54
+    },
+    {
+      "start": 36.54,
+      "end": 41.9
+    },
+    {
+      "start": 41.9,
+      "end": 46.66
+    },
+    {
+      "start": 46.66,
+      "end": 51.02
+    },
+    {
+      "start": 51.02,
+      "end": 54.66
+    },
+    {
+      "start": 54.66,
+      "end": 59.28
+    },
+    {
+      "start": 59.28,
+      "end": 64.66
+    },
+    {
+      "start": 64.66,
+      "end": 68.78
+    },
+    {
+      "start": 68.78,
+      "end": 73.46
+    },
+    {
+      "start": 73.46,
+      "end": 78.28
+    },
+    {
+      "start": 78.28,
+      "end": 85.1
+    },
+    {
+      "start": 85.1,
+      "end": 87.1
+    },
+    {
+      "start": 87.1,
+      "end": 89.72
+    },
+    {
+      "start": 89.72,
+      "end": 91.92
+    },
+    {
+      "start": 91.92,
+      "end": 97.58
+    },
+    {
+      "start": 97.58,
+      "end": 102.66
+    },
+    {
+      "start": 102.66,
+      "end": 106.66
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "id": "16-my-wonderful-city",
+    "titleEn": "My Wonderful City",
+    "titleZh": "美丽的城市",
+    "badge": "SONG 16",
+    "titlePage": "My Wonderful City · 美丽的城市",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.340004+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "This is my city, big and bright,",
+      "zh": "这是我的城市，宽广又明亮，",
+      "keys": []
+    },
+    {
+      "en": "With busy streets and buildings in sight.",
+      "zh": "繁忙的街道和建筑映入眼帘。",
+      "keys": []
+    },
+    {
+      "en": "There is a museum, a park, and a square,",
+      "zh": "这里有博物馆、公园和广场，",
+      "keys": []
+    },
+    {
+      "en": "A bridge that takes us everywhere.",
+      "zh": "还有一座桥带我们通往各处。",
+      "keys": []
+    },
+    {
+      "en": "My city, my home, my place to be,",
+      "zh": "我的城市，我的家，我生活的地方，",
+      "keys": []
+    },
+    {
+      "en": "So many wonderful things to see.",
+      "zh": "有许多美好的事物值得欣赏。",
+      "keys": []
+    },
+    {
+      "en": "People, places, old and new,",
+      "zh": "这里有不同的人和新旧交织的地方，",
+      "keys": []
+    },
+    {
+      "en": "I love my city through and through.",
+      "zh": "我深深地热爱我的城市。",
+      "keys": []
+    },
+    {
+      "en": "We visit the library and the town,",
+      "zh": "我们去图书馆和小镇走走，",
+      "keys": []
+    },
+    {
+      "en": "The tower is tall, looking down.",
+      "zh": "高高的塔楼俯瞰着四周。",
+      "keys": []
+    },
+    {
+      "en": "A restaurant welcomes us inside,",
+      "zh": "餐馆热情地欢迎我们进去，",
+      "keys": []
+    },
+    {
+      "en": "A fountain sparkles with water bright.",
+      "zh": "喷泉闪烁着明亮的水花。",
+      "keys": []
+    },
+    {
+      "en": "A factory works from day to night,",
+      "zh": "工厂从白天一直工作到夜晚，",
+      "keys": []
+    },
+    {
+      "en": "A church stands calm in morning light.",
+      "zh": "教堂在晨光中安静地伫立。",
+      "keys": []
+    },
+    {
+      "en": "We build our future, you and me,",
+      "zh": "你和我一起建设未来，",
+      "keys": []
+    },
+    {
+      "en": "A better city for all to see.",
+      "zh": "让每个人都能看见更美好的城市。",
+      "keys": []
+    },
+    {
+      "en": "My city, my home, my place to be,",
+      "zh": "我的城市，我的家，我生活的地方，",
+      "keys": []
+    },
+    {
+      "en": "So many wonderful things to see.",
+      "zh": "有许多美好的事物值得欣赏。",
+      "keys": []
+    },
+    {
+      "en": "Take care of every street and tree,",
+      "zh": "爱护每一条街道和每一棵树，",
+      "keys": []
+    },
+    {
+      "en": "A lovely place for you and me.",
+      "zh": "让这里成为你我共同的美好家园。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 14.64,
+      "end": 20.58
+    },
+    {
+      "start": 20.58,
+      "end": 24.86
+    },
+    {
+      "start": 24.86,
+      "end": 29.81
+    },
+    {
+      "start": 29.81,
+      "end": 33.86
+    },
+    {
+      "start": 33.86,
+      "end": 38.64
+    },
+    {
+      "start": 38.64,
+      "end": 43.02
+    },
+    {
+      "start": 43.02,
+      "end": 47.67
+    },
+    {
+      "start": 47.67,
+      "end": 53.6
+    },
+    {
+      "start": 53.6,
+      "end": 58.5
+    },
+    {
+      "start": 58.5,
+      "end": 62.8
+    },
+    {
+      "start": 62.8,
+      "end": 66.88
+    },
+    {
+      "start": 66.88,
+      "end": 72.16
+    },
+    {
+      "start": 72.16,
+      "end": 77.46
+    },
+    {
+      "start": 77.46,
+      "end": 81.62
+    },
+    {
+      "start": 81.62,
+      "end": 85.88
+    },
+    {
+      "start": 85.88,
+      "end": 90.88
+    },
+    {
+      "start": 90.88,
+      "end": 95.3
+    },
+    {
+      "start": 95.3,
+      "end": 99.54
+    },
+    {
+      "start": 99.54,
+      "end": 103.58
+    },
+    {
+      "start": 103.58,
+      "end": 107.58
+    }
+  ]
+}

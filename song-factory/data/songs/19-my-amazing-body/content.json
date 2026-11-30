@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "id": "19-my-amazing-body",
+    "titleEn": "My Amazing Body",
+    "titleZh": "神奇的人体",
+    "badge": "SONG 19",
+    "titlePage": "My Amazing Body · 神奇的人体",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.401951+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "This is my body, strong and true,",
+      "zh": "这就是我的身体，健康又强壮，",
+      "keys": []
+    },
+    {
+      "en": "My head helps me think things through.",
+      "zh": "我的头脑帮助我思考问题。",
+      "keys": []
+    },
+    {
+      "en": "My eyes can see, my ears can hear,",
+      "zh": "我的眼睛能看见，耳朵能听见，",
+      "keys": []
+    },
+    {
+      "en": "My nose can smell what's coming near.",
+      "zh": "我的鼻子能闻到靠近的气味。",
+      "keys": []
+    },
+    {
+      "en": "My body, my body, works every day,",
+      "zh": "我的身体，每天都在努力工作，",
+      "keys": []
+    },
+    {
+      "en": "My heart beats strong along the way.",
+      "zh": "我的心脏一路有力地跳动。",
+      "keys": []
+    },
+    {
+      "en": "My hands can help, my feet can run,",
+      "zh": "我的双手可以帮忙，双脚可以奔跑，",
+      "keys": []
+    },
+    {
+      "en": "My body makes life full of fun.",
+      "zh": "我的身体让生活充满乐趣。",
+      "keys": []
+    },
+    {
+      "en": "My brain helps me learn and know,",
+      "zh": "大脑帮助我学习和认识世界，",
+      "keys": []
+    },
+    {
+      "en": "My lungs help air move in and out.",
+      "zh": "肺帮助空气吸入和呼出。",
+      "keys": []
+    },
+    {
+      "en": "My stomach helps digest my food,",
+      "zh": "胃帮助我消化食物，",
+      "keys": []
+    },
+    {
+      "en": "My bones and muscles make me strong.",
+      "zh": "骨骼和肌肉让身体更加强壮。",
+      "keys": []
+    },
+    {
+      "en": "I brush my teeth and wash my face,",
+      "zh": "我刷牙，也洗脸，",
+      "keys": []
+    },
+    {
+      "en": "I stretch my arms and move with grace.",
+      "zh": "我伸展手臂，优雅地活动。",
+      "keys": []
+    },
+    {
+      "en": "I care for my body every day,",
+      "zh": "我每天都照顾自己的身体，",
+      "keys": []
+    },
+    {
+      "en": "Healthy habits help me play.",
+      "zh": "健康的习惯让我快乐地玩耍。",
+      "keys": []
+    },
+    {
+      "en": "My body, my body, works every day,",
+      "zh": "我的身体，每天都在努力工作，",
+      "keys": []
+    },
+    {
+      "en": "My heart beats strong along the way.",
+      "zh": "我的心脏一路有力地跳动。",
+      "keys": []
+    },
+    {
+      "en": "From head to toe, I'll care for me,",
+      "zh": "从头到脚，我都会好好照顾自己，",
+      "keys": []
+    },
+    {
+      "en": "My amazing body helps me be.",
+      "zh": "神奇的身体帮助我成长。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0.1,
+      "end": 5.12
+    },
+    {
+      "start": 5.12,
+      "end": 8.86
+    },
+    {
+      "start": 8.86,
+      "end": 13.64
+    },
+    {
+      "start": 13.64,
+      "end": 19.0
+    },
+    {
+      "start": 19.0,
+      "end": 23.86
+    },
+    {
+      "start": 23.86,
+      "end": 28.52
+    },
+    {
+      "start": 28.52,
+      "end": 33.16
+    },
+    {
+      "start": 33.16,
+      "end": 37.52
+    },
+    {
+      "start": 37.52,
+      "end": 41.18
+    },
+    {
+      "start": 41.18,
+      "end": 46.52
+    },
+    {
+      "start": 46.52,
+      "end": 50.5
+    },
+    {
+      "start": 50.5,
+      "end": 54.82
+    },
+    {
+      "start": 54.82,
+      "end": 59.64
+    },
+    {
+      "start": 59.64,
+      "end": 64.46
+    },
+    {
+      "start": 64.46,
+      "end": 69.82
+    },
+    {
+      "start": 69.82,
+      "end": 74.8
+    },
+    {
+      "start": 74.8,
+      "end": 79.46
+    },
+    {
+      "start": 79.46,
+      "end": 83.86
+    },
+    {
+      "start": 83.86,
+      "end": 91.36
+    },
+    {
+      "start": 91.36,
+      "end": 95.36
+    }
+  ]
+}

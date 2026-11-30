@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "id": "03-a-day-at-school",
+    "titleEn": "A Day at School",
+    "titleZh": "在学校的一天",
+    "badge": "SONG 03",
+    "titlePage": "A Day at School · 在学校的一天",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.116704+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "I like my lessons; learning is easy,",
+      "zh": "我喜欢上课，学习其实很容易，",
+      "keys": []
+    },
+    {
+      "en": "I choose a course that feels just right.",
+      "zh": "我选择一门适合自己的课程。",
+      "keys": []
+    },
+    {
+      "en": "I control my time and create a plan,",
+      "zh": "我管理好时间，制定一个计划，",
+      "keys": []
+    },
+    {
+      "en": "I record new things with all my might.",
+      "zh": "我尽自己最大的努力，记录新的知识。",
+      "keys": []
+    },
+    {
+      "en": "I continue on; I develop each day,",
+      "zh": "我每天坚持学习，不断成长，",
+      "keys": []
+    },
+    {
+      "en": "My teachers encourage me to try.",
+      "zh": "老师鼓励我勇敢尝试。",
+      "keys": []
+    },
+    {
+      "en": "Good reading has a lovely effect,",
+      "zh": "良好的阅读会带来积极的影响，",
+      "keys": []
+    },
+    {
+      "en": "I underline new words as they pass by.",
+      "zh": "遇到新单词，我会把它们划出来。",
+      "keys": []
+    },
+    {
+      "en": "A creative mind can easily see,",
+      "zh": "有创造力的头脑能够轻松发现，",
+      "keys": []
+    },
+    {
+      "en": "New things to discover in the world.",
+      "zh": "这个世界上还有许多新鲜事物。",
+      "keys": []
+    },
+    {
+      "en": "Pictures remind me what I have learned,",
+      "zh": "图片会提醒我曾经学过的内容，",
+      "keys": []
+    },
+    {
+      "en": "I collect bright ideas, like flags unfurled.",
+      "zh": "我把闪亮的想法一一收集起来。",
+      "keys": []
+    },
+    {
+      "en": "I connect each word inside my diary,",
+      "zh": "我把每个单词联系起来，写进日记，",
+      "keys": []
+    },
+    {
+      "en": "I write a daily note or two.",
+      "zh": "每天记录一两条内容。",
+      "keys": []
+    },
+    {
+      "en": "I never copy without thinking,",
+      "zh": "我不会不加思考地照抄，",
+      "keys": []
+    },
+    {
+      "en": "I recognize what is old and new.",
+      "zh": "我学会辨认哪些是旧知识，哪些是新知识。",
+      "keys": []
+    },
+    {
+      "en": "My application starts with one small step,",
+      "zh": "我的申请从一个小小的步骤开始，",
+      "keys": []
+    },
+    {
+      "en": "An elementary task can help me work.",
+      "zh": "一项基础任务也能帮助我完成工作。",
+      "keys": []
+    },
+    {
+      "en": "I learn and know by asking why,",
+      "zh": "我通过提出问题来学习和了解，",
+      "keys": []
+    },
+    {
+      "en": "I study with friends; no question should lurk.",
+      "zh": "我和朋友一起学习，不放过任何疑问。",
+      "keys": []
+    },
+    {
+      "en": "Each experience helps me grow,",
+      "zh": "每一次经历都帮助我成长，",
+      "keys": []
+    },
+    {
+      "en": "I make a plan and decision too.",
+      "zh": "我制定计划，也做出决定。",
+      "keys": []
+    },
+    {
+      "en": "I understand more when we work together,",
+      "zh": "和大家一起学习时，我会理解得更多，",
+      "keys": []
+    },
+    {
+      "en": "Then take a rest before we start anew.",
+      "zh": "然后休息一下，再重新开始。",
+      "keys": []
+    },
+    {
+      "en": "I make a list of knowledge to explore,",
+      "zh": "我列出想要探索的知识清单，",
+      "keys": []
+    },
+    {
+      "en": "I focus on the task in front of me.",
+      "zh": "把注意力集中在眼前的任务上。",
+      "keys": []
+    },
+    {
+      "en": "A model helps me master a skill,",
+      "zh": "一个模型帮助我掌握一项技能，",
+      "keys": []
+    },
+    {
+      "en": "I print my work and review it carefully.",
+      "zh": "我打印自己的作品，并认真复习检查。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0.1,
+      "end": 5.42
+    },
+    {
+      "start": 5.42,
+      "end": 9.18
+    },
+    {
+      "start": 9.18,
+      "end": 13.1
+    },
+    {
+      "start": 13.1,
+      "end": 17.58
+    },
+    {
+      "start": 17.58,
+      "end": 22.02
+    },
+    {
+      "start": 22.02,
+      "end": 24.62
+    },
+    {
+      "start": 24.62,
+      "end": 29.26
+    },
+    {
+      "start": 29.26,
+      "end": 33.56
+    },
+    {
+      "start": 33.56,
+      "end": 37.28
+    },
+    {
+      "start": 37.28,
+      "end": 41.62
+    },
+    {
+      "start": 41.62,
+      "end": 45.32
+    },
+    {
+      "start": 45.32,
+      "end": 49.7
+    },
+    {
+      "start": 49.7,
+      "end": 55.1
+    },
+    {
+      "start": 55.1,
+      "end": 58.72
+    },
+    {
+      "start": 58.72,
+      "end": 63.66
+    },
+    {
+      "start": 63.66,
+      "end": 70.48
+    },
+    {
+      "start": 70.48,
+      "end": 75.24
+    },
+    {
+      "start": 75.24,
+      "end": 79.24
+    },
+    {
+      "start": 79.24,
+      "end": 83.4
+    },
+    {
+      "start": 83.4,
+      "end": 87.78
+    },
+    {
+      "start": 87.78,
+      "end": 91.34
+    },
+    {
+      "start": 91.34,
+      "end": 95.24
+    },
+    {
+      "start": 95.24,
+      "end": 99.64
+    },
+    {
+      "start": 99.64,
+      "end": 105.24
+    },
+    {
+      "start": 105.24,
+      "end": 109.32
+    },
+    {
+      "start": 109.32,
+      "end": 112.88
+    },
+    {
+      "start": 112.88,
+      "end": 117.4
+    },
+    {
+      "start": 117.4,
+      "end": 121.4
+    }
+  ]
+}

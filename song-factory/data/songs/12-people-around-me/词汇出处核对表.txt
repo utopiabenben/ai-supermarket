@@ -1,0 +1,73 @@
+﻿SONG 12  People Around Me · 我身边的人 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  people          /ˈpiːpəl/              人们               ← 第 01 行：People around me, near and far,
+02  around          /əˈraʊnd/              在…周围             ← 第 01 行：People around me, near and far,
+03  far             /fɑː(r)/               远方               ← 第 01 行：People around me, near and far,
+04  shines          /ʃaɪnz/                闪耀               ← 第 02 行：Everyone shines just like a star.
+05  like            /laɪk/                 像                ← 第 02 行：Everyone shines just like a star.
+06  star            /stɑː(r)/              星星               ← 第 02 行：Everyone shines just like a star.
+07  smile           /smaɪl/                微笑               ← 第 03 行：Neighbors smile and friends say hi,
+08  neighbors       /ˈneɪbəz/              邻居               ← 第 03 行：Neighbors smile and friends say hi,
+09  friends         /frendz/               朋友               ← 第 03 行：Neighbors smile and friends say hi,
+10  share           /ʃeə(r)/               分享               ← 第 04 行：We share our stories, you and I.
+11  side            /saɪd/                 旁边               ← 第 05 行：Side by side, we laugh and play,
+12  laugh           /lɑːf/                 大笑               ← 第 05 行：Side by side, we laugh and play,
+13  play            /pleɪ/                 玩；玩耍             ← 第 05 行：Side by side, we laugh and play,
+14  helping         /ˈhelpɪŋ/              帮助               ← 第 06 行：Helping each other every day.
+15  other           /ˈʌðə(r)/              彼此               ← 第 06 行：Helping each other every day.
+16  lend            /lend/                 借出               ← 第 07 行：Share a smile, lend a hand,
+17  hand            /hænd/                 手；传递             ← 第 07 行：Share a smile, lend a hand,
+18  friendship      /ˈfrendʃɪp/            友谊               ← 第 08 行：Friendship makes our world so grand.
+19  makes           /meɪks/                使；制作             ← 第 08 行：Friendship makes our world so grand.
+20  world           /wɜːld/                世界               ← 第 08 行：Friendship makes our world so grand.
+21  grand           /ɡrænd/                宏伟的              ← 第 08 行：Friendship makes our world so grand.
+22  neighbor        /ˈneɪbə(r)/            邻居               ← 第 09 行：A friendly neighbor waves hello,
+23  friendly        /ˈfrendli/             友好的              ← 第 09 行：A friendly neighbor waves hello,
+24  waves           /weɪvz/                挥手               ← 第 09 行：A friendly neighbor waves hello,
+25  hello           /həˈləʊ/               )                ← 第 09 行：A friendly neighbor waves hello,
+26  grow            /ɡrəʊ/                 生长；种植；变得         ← 第 10 行：A helping hand can make love grow.
+27  together        /təˈɡeðə(r)/           一起               ← 第 11 行：We work together, we take turns,
+28  work            /wɜːk/                 工作；运转            ← 第 11 行：We work together, we take turns,
+29  turns           /tɜːnz/                轮流               ← 第 11 行：We work together, we take turns,
+30  heart           /hɑːt/                 心；内心             ← 第 12 行：There is so much our heart can learn.
+31  learn           /lɜːn/                 学习；得知            ← 第 12 行：There is so much our heart can learn.
+32  care            /keə(r)/               关心               ← 第 13 行：When someone needs a little care,
+33  someone         /ˈsʌmwɒn/              有人               ← 第 13 行：When someone needs a little care,
+34  needs           /niːdz/                需要               ← 第 13 行：When someone needs a little care,
+35  give            /ɡɪv/                  给予               ← 第 14 行：We give our time and gladly share.
+36  gladly          /ˈɡlædli/              乐意地              ← 第 14 行：We give our time and gladly share.
+37  kind            /kaɪnd/                友善的              ← 第 15 行：A kind word makes a sunny day,
+38  word            /wɜːd/                 话语               ← 第 15 行：A kind word makes a sunny day,
+39  sunny           /ˈsʌni/                晴朗的              ← 第 15 行：A kind word makes a sunny day,
+40  goes            /ɡəʊz/                 行进               ← 第 16 行：A little love goes a long way.
+
+【重点词组 · 17 条，全部为歌词连续原文】
+  People around me           我身边的人              ← 第 01 行：People around me, near and far,
+  near and far               无论远近               ← 第 01 行：People around me, near and far,
+  say hi                     打招呼                ← 第 03 行：Neighbors smile and friends say hi,
+  share our stories          分享我们的故事            ← 第 04 行：We share our stories, you and I.
+  just like a star           像星星一样              ← 第 02 行：Everyone shines just like a star.
+  Neighbors smile            邻居们微笑              ← 第 03 行：Neighbors smile and friends say hi,
+  Side by side               肩并着肩               ← 第 05 行：Side by side, we laugh and play,
+  lend a hand                伸出援手               ← 第 07 行：Share a smile, lend a hand,
+  Helping each other         互相帮助               ← 第 06 行：Helping each other every day.
+  Share a smile              分享微笑               ← 第 07 行：Share a smile, lend a hand,
+  work together              一起合作               ← 第 11 行：We work together, we take turns,
+  take turns                 轮流                 ← 第 11 行：We work together, we take turns,
+  A friendly neighbor        友善的邻居              ← 第 09 行：A friendly neighbor waves hello,
+  give our time              付出时间               ← 第 14 行：We give our time and gladly share.
+  A kind word                一句友善的话             ← 第 15 行：A kind word makes a sunny day,
+  goes a long way            意义深远               ← 第 16 行：A little love goes a long way.
+  a sunny day                晴朗的一天              ← 第 15 行：A kind word makes a sunny day,
+
+【实唱说明】
+  docx 歌词与实唱逐句一致（Whisper 双模型复核）。
+
+【最终复核】单词 40/40、重点词组 17/17 逐字出自歌词；非歌词内容 0 条。
+

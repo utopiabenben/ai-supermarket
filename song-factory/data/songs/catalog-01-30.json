@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "count": 30,
+  "updatedAt": "2026-11-30T08:32:05.599870+00:00",
+  "items": [
+    {
+      "id": "01-my-happy-family",
+      "titleEn": "My Happy Family",
+      "titleZh": "快乐的一家",
+      "badge": "SONG 01",
+      "cover": "/songs/01-my-happy-family/assets/cover.jpg",
+      "audio": "/songs/01-my-happy-family/assets/song.mp3",
+      "page": "/songs/01-my-happy-family/",
+      "lyricCount": 30
+    },
+    {
+      "id": "02-a-busy-day-at-home",
+      "titleEn": "A Busy Day at Home",
+      "titleZh": "忙碌的居家日",
+      "badge": "SONG 02",
+      "cover": "/songs/02-a-busy-day-at-home/assets/cover.png",
+      "audio": "/songs/02-a-busy-day-at-home/assets/song.mp3",
+      "page": "/songs/02-a-busy-day-at-home/",
+      "lyricCount": 43
+    },
+    {
+      "id": "03-a-day-at-school",
+      "titleEn": "A Day at School",
+      "titleZh": "在学校的一天",
+      "badge": "SONG 03",
+      "cover": "/songs/03-a-day-at-school/assets/cover.png",
+      "audio": "/songs/03-a-day-at-school/assets/song.mp3",
+      "page": "/songs/03-a-day-at-school/",
+      "lyricCount": 28
+    },
+    {
+      "id": "04-the-rainbow-food-parade",
+      "titleEn": "The Rainbow Food Parade",
+      "titleZh": "彩虹食物大游行",
+      "badge": "SONG 04",
+      "cover": "/songs/04-the-rainbow-food-parade/assets/cover.png",
+      "audio": "/songs/04-the-rainbow-food-parade/assets/song.mp3",
+      "page": "/songs/04-the-rainbow-food-parade/",
+      "lyricCount": 28
+    },
+    {
+      "id": "05-a-fruit-and-drink-picnic",
+      "titleEn": "A Fruit and Drink Picnic",
+      "titleZh": "水果与饮料野餐",
+      "badge": "SONG 05",
+      "cover": "/songs/05-a-fruit-and-drink-picnic/assets/cover.png",
+      "audio": "/songs/05-a-fruit-and-drink-picnic/assets/song.mp3",
+      "page": "/songs/05-a-fruit-and-drink-picnic/",
+      "lyricCount": 29
+    },
+    {
+      "id": "06-getting-dressed-for-the-day",
+      "titleEn": "Getting Dressed for the Day",
+      "titleZh": "穿衣打扮的一天",
+      "badge": "SONG 06",
+      "cover": "/songs/06-getting-dressed-for-the-day/assets/cover.png",
+      "audio": "/songs/06-getting-dressed-for-the-day/assets/song.mp3",
+      "page": "/songs/06-getting-dressed-for-the-day/",
+      "lyricCount": 25
+    },
+    {
+      "id": "07-shopping-day-at-the-market",
+      "titleEn": "Shopping Day at the Market",
+      "titleZh": "热闹的市场购物日",
+      "badge": "SONG 07",
+      "cover": "/songs/07-shopping-day-at-the-market/assets/cover.jpg",
+      "audio": "/songs/07-shopping-day-at-the-market/assets/song.mp3",
+      "page": "/songs/07-shopping-day-at-the-market/",
+      "lyricCount": 20
+    },
+    {
+      "id": "08-adventure-along-the-way",
+      "titleEn": "Adventure Along the Way",
+      "titleZh": "一路上的旅行大冒险",
+      "badge": "SONG 08",
+      "cover": "/songs/08-adventure-along-the-way/assets/cover.jpg",
+      "audio": "/songs/08-adventure-along-the-way/assets/song.mp3",
+      "page": "/songs/08-adventure-along-the-way/",
+      "lyricCount": 24
+    },
+    {
+      "id": "09-money-matters",
+      "titleEn": "Money Matters",
+      "titleZh": "钱很重要",
+      "badge": "SONG 09",
+      "cover": "/songs/09-money-matters/assets/cover.png",
+      "audio": "/songs/09-money-matters/assets/song.mp3",
+      "page": "/songs/09-money-matters/",
+      "lyricCount": 8
+    },
+    {
+      "id": "10-a-celebration-to-remember",
+      "titleEn": "A Celebration to Remember",
+      "titleZh": "一场难忘的庆祝活动",
+      "badge": "SONG 10",
+      "cover": "/songs/10-a-celebration-to-remember/assets/cover.jpg",
+      "audio": "/songs/10-a-celebration-to-remember/assets/song.mp3",
+      "page": "/songs/10-a-celebration-to-remember/",
+      "lyricCount": 20
+    },
+    {
+      "id": "11-lets-have-fun",
+      "titleEn": "Let's Have Fun!",
+      "titleZh": "快乐娱乐时光",
+      "badge": "SONG 11",
+      "cover": "/songs/11-lets-have-fun/assets/cover.png",
+      "audio": "/songs/11-lets-have-fun/assets/song.mp3",
+      "page": "/songs/11-lets-have-fun/",
+      "lyricCount": 24
+    },
+    {
+      "id": "12-people-around-me",
+      "titleEn": "People Around Me",
+      "titleZh": "我身边的人",
+      "badge": "SONG 12",
+      "cover": "/songs/12-people-around-me/assets/cover.png",
+      "audio": "/songs/12-people-around-me/assets/song.mp3",
+      "page": "/songs/12-people-around-me/",
+      "lyricCount": 20
+    },
+    {
+      "id": "13-when-i-grow-up",
+      "titleEn": "When I Grow Up",
+      "titleZh": "长大以后",
+      "badge": "SONG 13",
+      "cover": "/songs/13-when-i-grow-up/assets/cover.jpg",
+      "audio": "/songs/13-when-i-grow-up/assets/song.mp3",
+      "page": "/songs/13-when-i-grow-up/",
+      "lyricCount": 20
+    },
+    {
+      "id": "14-growing-every-day",
+      "titleEn": "Growing Every Day",
+      "titleZh": "每天都在成长",
+      "badge": "SONG 14",
+      "cover": "/songs/14-growing-every-day/assets/cover.jpg",
+      "audio": "/songs/14-growing-every-day/assets/song.mp3",
+      "page": "/songs/14-growing-every-day/",
+      "lyricCount": 20
+    },
+    {
+      "id": "15-lets-talk-together",
+      "titleEn": "Let's Talk Together",
+      "titleZh": "快乐交际",
+      "badge": "SONG 15",
+      "cover": "/songs/15-lets-talk-together/assets/cover.png",
+      "audio": "/songs/15-lets-talk-together/assets/song.mp3",
+      "page": "/songs/15-lets-talk-together/",
+      "lyricCount": 20
+    },
+    {
+      "id": "16-my-wonderful-city",
+      "titleEn": "My Wonderful City",
+      "titleZh": "美丽的城市",
+      "badge": "SONG 16",
+      "cover": "/songs/16-my-wonderful-city/assets/cover.png",
+      "audio": "/songs/16-my-wonderful-city/assets/song.mp3",
+      "page": "/songs/16-my-wonderful-city/",
+      "lyricCount": 20
+    },
+    {
+      "id": "17-lets-go-somewhere",
+      "titleEn": "Let's Go Somewhere!",
+      "titleZh": "一起去探索吧！",
+      "badge": "SONG 17",
+      "cover": "/songs/17-lets-go-somewhere/assets/cover.png",
+      "audio": "/songs/17-lets-go-somewhere/assets/song.mp3",
+      "page": "/songs/17-lets-go-somewhere/",
+      "lyricCount": 20
+    },
+    {
+      "id": "18-amazing-animals",
+      "titleEn": "Amazing Animals",
+      "titleZh": "奇妙动物世界",
+      "badge": "SONG 18",
+      "cover": "/songs/18-amazing-animals/assets/cover.png",
+      "audio": "/songs/18-amazing-animals/assets/song.mp3",
+      "page": "/songs/18-amazing-animals/",
+      "lyricCount": 20
+    },
+    {
+      "id": "19-my-amazing-body",
+      "titleEn": "My Amazing Body",
+      "titleZh": "神奇的人体",
+      "badge": "SONG 19",
+      "cover": "/songs/19-my-amazing-body/assets/cover.png",
+      "audio": "/songs/19-my-amazing-body/assets/song.mp3",
+      "page": "/songs/19-my-amazing-body/",
+      "lyricCount": 20
+    },
+    {
+      "id": "20-hello-wonderful-world",
+      "titleEn": "Hello, Wonderful World!",
+      "titleZh": "你好，精彩世界",
+      "badge": "SONG 20",
+      "cover": "/songs/20-hello-wonderful-world/assets/cover.png",
+      "audio": "/songs/20-hello-wonderful-world/assets/song.mp3",
+      "page": "/songs/20-hello-wonderful-world/",
+      "lyricCount": 20
+    },
+    {
+      "id": "21-the-wonders-of-nature",
+      "titleEn": "The Wonders of Nature",
+      "titleZh": "大自然的奇妙世界",
+      "badge": "SONG 21",
+      "cover": "/songs/21-the-wonders-of-nature/assets/cover.png",
+      "audio": "/songs/21-the-wonders-of-nature/assets/song.mp3",
+      "page": "/songs/21-the-wonders-of-nature/",
+      "lyricCount": 18
+    },
+    {
+      "id": "22-welcome-to-the-future",
+      "titleEn": "Welcome to the Future",
+      "titleZh": "欢迎来到未来世界",
+      "badge": "SONG 22",
+      "cover": "/songs/22-welcome-to-the-future/assets/cover.png",
+      "audio": "/songs/22-welcome-to-the-future/assets/song.mp3",
+      "page": "/songs/22-welcome-to-the-future/",
+      "lyricCount": 19
+    },
+    {
+      "id": "23-we-are-born-to-play",
+      "titleEn": "We Are Born to Play",
+      "titleZh": "我们天生热爱运动",
+      "badge": "SONG 23",
+      "cover": "/songs/23-we-are-born-to-play/assets/cover.png",
+      "audio": "/songs/23-we-are-born-to-play/assets/song.mp3",
+      "page": "/songs/23-we-are-born-to-play/",
+      "lyricCount": 18
+    },
+    {
+      "id": "24-time-goes-by",
+      "titleEn": "Time Goes By",
+      "titleZh": "时光悄悄向前走",
+      "badge": "SONG 24",
+      "cover": "/songs/24-time-goes-by/assets/cover.png",
+      "audio": "/songs/24-time-goes-by/assets/song.mp3",
+      "page": "/songs/24-time-goes-by/",
+      "lyricCount": 18
+    },
+    {
+      "id": "25-the-magic-of-numbers",
+      "titleEn": "The Magic of Numbers",
+      "titleZh": "数字的魔法",
+      "badge": "SONG 25",
+      "cover": "/songs/25-the-magic-of-numbers/assets/cover.png",
+      "audio": "/songs/25-the-magic-of-numbers/assets/song.mp3",
+      "page": "/songs/25-the-magic-of-numbers/",
+      "lyricCount": 22
+    },
+    {
+      "id": "26-take-care-of-you",
+      "titleEn": "Take Care of You",
+      "titleZh": "照顾好自己",
+      "badge": "SONG 26",
+      "cover": "/songs/26-take-care-of-you/assets/cover.png",
+      "audio": "/songs/26-take-care-of-you/assets/song.mp3",
+      "page": "/songs/26-take-care-of-you/",
+      "lyricCount": 20
+    },
+    {
+      "id": "27-let-your-imagination-fly",
+      "titleEn": "Let Your Imagination Fly",
+      "titleZh": "让想象力飞起来",
+      "badge": "SONG 27",
+      "cover": "/songs/27-let-your-imagination-fly/assets/cover.png",
+      "audio": "/songs/27-let-your-imagination-fly/assets/song.mp3",
+      "page": "/songs/27-let-your-imagination-fly/",
+      "lyricCount": 22
+    },
+    {
+      "id": "28-think-wonder-and-discover",
+      "titleEn": "Think, Wonder and Discover",
+      "titleZh": "思考、好奇与发现",
+      "badge": "SONG 28",
+      "cover": "/songs/28-think-wonder-and-discover/assets/cover.png",
+      "audio": "/songs/28-think-wonder-and-discover/assets/song.mp3",
+      "page": "/songs/28-think-wonder-and-discover/",
+      "lyricCount": 18
+    },
+    {
+      "id": "29-how-things-work",
+      "titleEn": "How Things Work",
+      "titleZh": "万物是怎样运转的",
+      "badge": "SONG 29",
+      "cover": "/songs/29-how-things-work/assets/cover.png",
+      "audio": "/songs/29-how-things-work/assets/song.mp3",
+      "page": "/songs/29-how-things-work/",
+      "lyricCount": 18
+    },
+    {
+      "id": "30-brave-hearts-in-a-storm",
+      "titleEn": "Brave Hearts in a Storm",
+      "titleZh": "风雨中的勇敢之心",
+      "badge": "SONG 30",
+      "cover": "/songs/30-brave-hearts-in-a-storm/assets/cover.png",
+      "audio": "/songs/30-brave-hearts-in-a-storm/assets/song.mp3",
+      "page": "/songs/30-brave-hearts-in-a-storm/",
+      "lyricCount": 18
+    }
+  ]
+}

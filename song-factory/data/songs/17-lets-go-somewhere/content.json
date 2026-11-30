@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "id": "17-lets-go-somewhere",
+    "titleEn": "Let's Go Somewhere!",
+    "titleZh": "一起去探索吧！",
+    "badge": "SONG 17",
+    "titlePage": "Let's Go Somewhere! · 一起去探索吧！",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.363365+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Let's go somewhere, near or far,",
+      "zh": "让我们去某个地方，无论远近，",
+      "keys": []
+    },
+    {
+      "en": "We can travel by bus or car.",
+      "zh": "我们可以乘公交车或汽车出行。",
+      "keys": []
+    },
+    {
+      "en": "Take a train and watch it go,",
+      "zh": "坐上火车，看它向前行驶，",
+      "keys": []
+    },
+    {
+      "en": "Or fly by plane above the snow.",
+      "zh": "或者乘飞机飞越雪地上空。",
+      "keys": []
+    },
+    {
+      "en": "Go, go, let's travel today,",
+      "zh": "出发吧，今天就去旅行，",
+      "keys": []
+    },
+    {
+      "en": "By bike, by ship, or far away.",
+      "zh": "骑自行车、坐轮船，去更远的地方。",
+      "keys": []
+    },
+    {
+      "en": "Follow the road, follow the track,",
+      "zh": "沿着道路，跟着铁轨，",
+      "keys": []
+    },
+    {
+      "en": "The world is waiting, let's explore the map.",
+      "zh": "世界正在等待我们去探索。",
+      "keys": []
+    },
+    {
+      "en": "At the station, people wait,",
+      "zh": "人们在车站等待，",
+      "keys": []
+    },
+    {
+      "en": "A train arrives, we are not late.",
+      "zh": "火车到站了，我们没有迟到。",
+      "keys": []
+    },
+    {
+      "en": "At the airport, planes take flight,",
+      "zh": "在机场，飞机飞向天空，",
+      "keys": []
+    },
+    {
+      "en": "The traffic moves from day to night.",
+      "zh": "交通从白天一直繁忙到夜晚。",
+      "keys": []
+    },
+    {
+      "en": "A driver takes us down the street,",
+      "zh": "司机载着我们穿过街道，",
+      "keys": []
+    },
+    {
+      "en": "A bicycle makes travel sweet.",
+      "zh": "骑自行车让出行变得轻松。",
+      "keys": []
+    },
+    {
+      "en": "A taxi, subway, ferry, too,",
+      "zh": "还有出租车、地铁和渡船，",
+      "keys": []
+    },
+    {
+      "en": "So many ways to travel through.",
+      "zh": "我们可以用许多方式到达目的地。",
+      "keys": []
+    },
+    {
+      "en": "Go, go, let's travel today,",
+      "zh": "出发吧，今天就去旅行，",
+      "keys": []
+    },
+    {
+      "en": "By bike, by ship, or far away.",
+      "zh": "骑自行车、坐轮船，去更远的地方。",
+      "keys": []
+    },
+    {
+      "en": "Take a road or railway line,",
+      "zh": "沿着公路，或搭乘铁路，",
+      "keys": []
+    },
+    {
+      "en": "A journey makes the world shine.",
+      "zh": "每一次旅程都让世界更加精彩。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 8.1,
+      "end": 10.8
+    },
+    {
+      "start": 10.8,
+      "end": 15.24
+    },
+    {
+      "start": 15.24,
+      "end": 17.64
+    },
+    {
+      "start": 17.64,
+      "end": 22.84
+    },
+    {
+      "start": 22.84,
+      "end": 24.34
+    },
+    {
+      "start": 24.34,
+      "end": 32.06
+    },
+    {
+      "start": 32.06,
+      "end": 36.42
+    },
+    {
+      "start": 36.42,
+      "end": 49.8
+    },
+    {
+      "start": 49.8,
+      "end": 52.74
+    },
+    {
+      "start": 52.74,
+      "end": 57.24
+    },
+    {
+      "start": 57.24,
+      "end": 59.86
+    },
+    {
+      "start": 59.86,
+      "end": 66.6
+    },
+    {
+      "start": 66.6,
+      "end": 69.28
+    },
+    {
+      "start": 69.28,
+      "end": 71.58
+    },
+    {
+      "start": 71.58,
+      "end": 76.18
+    },
+    {
+      "start": 76.18,
+      "end": 80.86
+    },
+    {
+      "start": 80.86,
+      "end": 85.88
+    },
+    {
+      "start": 85.88,
+      "end": 90.06
+    },
+    {
+      "start": 90.06,
+      "end": 92.94
+    },
+    {
+      "start": 92.94,
+      "end": 96.94
+    }
+  ]
+}

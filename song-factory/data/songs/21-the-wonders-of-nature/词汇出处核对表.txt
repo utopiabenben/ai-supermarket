@@ -1,0 +1,76 @@
+﻿SONG 21  The Wonders of Nature · 大自然的奇妙世界 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  sky             /skaɪ/                 天空               ← 第 01 行：The sun is shining, the sky is blue,
+02  wind            /wɪnd/                 风                ← 第 02 行：The wind is dancing, the clouds drift through.
+03  dancing         /ˈdɑːnsɪŋ/             起舞               ← 第 02 行：The wind is dancing, the clouds drift through.
+04  clouds          /klaʊdz/               云朵               ← 第 02 行：The wind is dancing, the clouds drift through.
+05  drift           /drɪft/                飘过               ← 第 02 行：The wind is dancing, the clouds drift through.
+06  rain            /reɪn/                 雨；下雨             ← 第 03 行：The rain may fall, the snow may glow,
+07  snow            /snəʊ/                 雪；下雪             ← 第 03 行：The rain may fall, the snow may glow,
+08  glow            /ɡləʊ/                 发光               ← 第 03 行：The rain may fall, the snow may glow,
+09  rainbow         /ˈreɪnbəʊ/             彩虹               ← 第 04 行：A rainbow paints the world below.
+10  paints          /peɪnts/               描绘               ← 第 04 行：A rainbow paints the world below.
+11  world           /wɜːld/                世界               ← 第 04 行：A rainbow paints the world below.
+12  below           /bɪˈləʊ/               下方               ← 第 04 行：A rainbow paints the world below.
+13  sunny           /ˈsʌni/                晴朗的              ← 第 05 行：In sunny fields and forests green,
+14  fields          /fiːldz/               田野               ← 第 05 行：In sunny fields and forests green,
+15  forests         /ˈfɒrɪsts/             森林               ← 第 05 行：In sunny fields and forests green,
+16  nature          /ˈneɪtʃə(r)/           自然；本性            ← 第 06 行：Nature makes the loveliest scene.
+17  loveliest       /ˈlʌvliɪst/            最美的              ← 第 06 行：Nature makes the loveliest scene.
+18  scene           /siːn/                 景致               ← 第 06 行：Nature makes the loveliest scene.
+19  lightning       /ˈlaɪtnɪŋ/             闪电               ← 第 07 行：When thunder rolls and lightning flies,
+20  thunder         /ˈθʌndə(r)/            雷；雷声             ← 第 07 行：When thunder rolls and lightning flies,
+21  rolls           /rəʊlz/                滚过               ← 第 07 行：When thunder rolls and lightning flies,
+22  flies           /flaɪz/                划过               ← 第 07 行：When thunder rolls and lightning flies,
+23  wonder          /ˈwʌndə(r)/            奇妙               ← 第 08 行：We watch the wonder in the skies.
+24  bring           /brɪŋ/                 带来               ← 第 10 行：You bring a thousand songs to me.
+25  thousand        /ˈθaʊzənd/             千百               ← 第 10 行：You bring a thousand songs to me.
+26  songs           /sɒŋz/                 歌                ← 第 10 行：You bring a thousand songs to me.
+27  season          /ˈsiːzn/               季节               ← 第 11 行：Through every season, come what may,
+28  beauty          /ˈbjuːti/              美好               ← 第 12 行：Your beauty brightens every day.
+29  brightens       /ˈbraɪtənz/            照亮               ← 第 12 行：Your beauty brightens every day.
+30  cloudy          /ˈklaʊdi/              多云的              ← 第 13 行：Cloudy mornings, foggy skies,
+31  mornings        /ˈmɔːnɪŋz/             清晨               ← 第 13 行：Cloudy mornings, foggy skies,
+32  foggy           /ˈfɒɡi/                雾蒙蒙的             ← 第 13 行：Cloudy mornings, foggy skies,
+33  weather         /ˈweðə(r)/             天气               ← 第 14 行：The weather changes before our eyes.
+34  changes         /ˈtʃeɪndʒɪz/           变化               ← 第 14 行：The weather changes before our eyes.
+35  before          /bɪˈfɔː(r)/            在…之前             ← 第 14 行：The weather changes before our eyes.
+36  rainy           /ˈreɪni/               多雨的              ← 第 15 行：Rainy days can cool the air,
+37  cool            /kuːl/                 清凉的              ← 第 15 行：Rainy days can cool the air,
+38  atmosphere      /ˈætməsfɪə(r)/         大气；氛围            ← 第 16 行：The atmosphere is everywhere.
+39  freeze          /friːz/                结冰；冻结            ← 第 17 行：When winter comes, the lakes may freeze,
+40  winter          /ˈwɪntə(r)/            冬天               ← 第 17 行：When winter comes, the lakes may freeze,
+
+【重点词组 · 20 条，全部为歌词连续原文】
+  The sun is shining         阳光正在照耀             ← 第 01 行：The sun is shining, the sky is blue,
+  The wind is dancing        微风在起舞              ← 第 02 行：The wind is dancing, the clouds drift through.
+  clouds drift through       白云飘过               ← 第 02 行：The wind is dancing, the clouds drift through.
+  the sky is blue            天空湛蓝               ← 第 01 行：The sun is shining, the sky is blue,
+  the clouds drift through   白云轻轻飘过             ← 第 02 行：The wind is dancing, the clouds drift through.
+  The rain may fall          雨会落下               ← 第 03 行：The rain may fall, the snow may glow,
+  A rainbow paints the world below 彩虹为大地披上色彩          ← 第 04 行：A rainbow paints the world below.
+  Through every season       穿过每一个季节            ← 第 11 行：Through every season, come what may,
+  wild and free              自由自在               ← 第 09 行：Oh, nature, nature, wild and free,
+  a thousand songs           千千万万首歌             ← 第 10 行：You bring a thousand songs to me.
+  brightens every day        照亮每一天              ← 第 12 行：Your beauty brightens every day.
+  In sunny fields            在阳光照耀的田野           ← 第 05 行：In sunny fields and forests green,
+  Nature makes the loveliest scene 大自然展现最美的画面         ← 第 06 行：Nature makes the loveliest scene.
+  When thunder rolls         雷声滚滚               ← 第 07 行：When thunder rolls and lightning flies,
+  the wonder in the skies    天空中的奇妙             ← 第 08 行：We watch the wonder in the skies.
+  The weather changes        天气不断变化             ← 第 14 行：The weather changes before our eyes.
+  Rainy days can cool the air 雨天让空气变清凉           ← 第 15 行：Rainy days can cool the air,
+  The atmosphere is everywhere 大气无处不在             ← 第 16 行：The atmosphere is everywhere.
+  the lakes may freeze       湖面可能结冰             ← 第 17 行：When winter comes, the lakes may freeze,
+  Soft white clouds          柔软的白云              ← 第 18 行：Soft white clouds float through the breeze.
+
+【实唱说明】
+  18 行全部实唱；95–112 秒为间奏，Verse 3/4 从 112 秒继续，时间轴按实唱对齐。
+
+【最终复核】单词 40/40、重点词组 20/20 逐字出自歌词；非歌词内容 0 条。
+

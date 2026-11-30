@@ -1,0 +1,81 @@
+﻿SONG 27  Let Your Imagination Fly · 让想象力飞起来 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  draw            /drɔː/                 画画；拉             ← 第 01 行：Pick up a pencil, draw a line,
+02  pick            /pɪk/                  拿起               ← 第 01 行：Pick up a pencil, draw a line,
+03  pencil          /ˈpensl/               铅笔               ← 第 01 行：Pick up a pencil, draw a line,
+04  picture         /ˈpɪktʃə(r)/           图片；图画            ← 第 02 行：A little picture can shine and shine.
+05  shine           /ʃaɪn/                 照耀；发光            ← 第 02 行：A little picture can shine and shine.
+06  rainbow         /ˈreɪnbəʊ/             彩虹               ← 第 03 行：Paint a rainbow, play a tune,
+07  play            /pleɪ/                 玩；玩耍             ← 第 03 行：Paint a rainbow, play a tune,
+08  tune            /tjuːn/                曲调               ← 第 03 行：Paint a rainbow, play a tune,
+09  dance           /dɑːns/                跳舞               ← 第 04 行：Let your dreams dance with the moon.
+10  moon            /muːn/                 月亮               ← 第 04 行：Let your dreams dance with the moon.
+11  poem            /pəʊɪm/                诗歌               ← 第 05 行：A poem can whisper, a novel can sing,
+12  novel           /ˈnɒvl/                小说               ← 第 05 行：A poem can whisper, a novel can sing,
+13  whisper         /ˈwɪspə(r)/            低语               ← 第 05 行：A poem can whisper, a novel can sing,
+14  sing            /sɪŋ/                  唱歌               ← 第 05 行：A poem can whisper, a novel can sing,
+15  story           /ˈstɔːri/              故事               ← 第 06 行：A story can make your spirit spring.
+16  spirit          /ˈspɪrɪt/              心灵               ← 第 06 行：A story can make your spirit spring.
+17  spring          /sprɪŋ/                雀跃               ← 第 06 行：A story can make your spirit spring.
+18  writer          /ˈraɪtə(r)/            作家               ← 第 07 行：A writer creates with words and art,
+19  creates         /kriˈeɪts/             创作               ← 第 07 行：A writer creates with words and art,
+20  art             /ɑːt/                  艺术               ← 第 07 行：A writer creates with words and art,
+21  song            /sɒŋ/                  歌曲               ← 第 08 行：A song can speak straight to the heart.
+22  straight        /streɪt/               直抵               ← 第 08 行：A song can speak straight to the heart.
+23  heart           /hɑːt/                 心；内心             ← 第 08 行：A song can speak straight to the heart.
+24  colour          /ˈkʌlə(r)/             色彩               ← 第 09 行：With every colour, sound and rhyme,
+25  sound           /saʊnd/                声响               ← 第 09 行：With every colour, sound and rhyme,
+26  photo           /ˈfəʊtəʊ/              照片               ← 第 13 行：A photo keeps a moment bright,
+27  painting        /ˈpeɪntɪŋ/             绘画；油画            ← 第 14 行：A painting fills the room with light.
+28  guitar          /ɡɪˈtɑː(r)/            吉他               ← 第 15 行：A piano, violin, guitar can play,
+29  piano           /pɪˈænəʊ/              钢琴               ← 第 15 行：A piano, violin, guitar can play,
+30  violin          /ˌvaɪəˈlɪn/            小提琴              ← 第 15 行：A piano, violin, guitar can play,
+31  instrument      /ˈɪnstrəmənt/          乐器；仪器            ← 第 16 行：Each instrument has its own way.
+32  word            /wɜːd/                 单词；话语            ← 第 17 行：A symbol, a sentence, a word we write,
+33  symbol          /ˈsɪmbl/               象征；符号            ← 第 17 行：A symbol, a sentence, a word we write,
+34  sentence        /ˈsentəns/             句子               ← 第 17 行：A symbol, a sentence, a word we write,
+35  language        /ˈlæŋɡwɪdʒ/            语言               ← 第 18 行：A language gives our thoughts their flight.
+36  design          /dɪˈzaɪn/              设计；设计方案          ← 第 19 行：A poet writes; an artist can design,
+37  poet            /pəʊɪt/                诗人               ← 第 19 行：A poet writes; an artist can design,
+38  artist          /ˈɑːtɪst/              艺术家；画家           ← 第 19 行：A poet writes; an artist can design,
+39  literature      /ˈlɪtrətʃə(r)/         文学               ← 第 20 行：A novel and literature help stories shine.
+40  background      /ˈbækɡraʊnd/           背景               ← 第 21 行：A background sets the scene just right,
+
+【重点词组 · 25 条，全部为歌词连续原文】
+  Pick up a pencil           拿起铅笔               ← 第 01 行：Pick up a pencil, draw a line,
+  Paint a rainbow            画一道彩虹              ← 第 03 行：Paint a rainbow, play a tune,
+  play a tune                弹奏一支曲子             ← 第 03 行：Paint a rainbow, play a tune,
+  draw a line                画一条线               ← 第 01 行：Pick up a pencil, draw a line,
+  A little picture can shine and shine 小小的画会闪闪发亮          ← 第 02 行：A little picture can shine and shine.
+  Let your dreams dance with the moon 让梦想与月亮共舞           ← 第 04 行：Let your dreams dance with the moon.
+  A poem can whisper         一首诗会低语             ← 第 05 行：A poem can whisper, a novel can sing,
+  a novel can sing           小说会歌唱              ← 第 05 行：A poem can whisper, a novel can sing,
+  A story can make your spirit spring 故事让心灵雀跃            ← 第 06 行：A story can make your spirit spring.
+  A writer creates with words and art 作家用文字与艺术创作         ← 第 07 行：A writer creates with words and art,
+  A song can speak straight to the heart 歌声直抵心底             ← 第 08 行：A song can speak straight to the heart.
+  With every colour, sound and rhyme 用色彩、声音与韵律          ← 第 09 行：With every colour, sound and rhyme,
+  Imagination grows with time 想象力随时间生长           ← 第 10 行：Imagination grows with time.
+  Make something lovely      做点美好的东西            ← 第 11 行：Make something lovely, make it true,
+  The world has room for art from you 世界留有你的作品           ← 第 12 行：The world has room for art from you.
+  A photo keeps a moment bright 照片留住明亮一刻           ← 第 13 行：A photo keeps a moment bright,
+  A painting fills the room with light 画作让房间满是光           ← 第 14 行：A painting fills the room with light.
+  A piano, violin, guitar can play 钢琴、小提琴、吉他都会响       ← 第 15 行：A piano, violin, guitar can play,
+  Each instrument has its own way 每种乐器各有特色           ← 第 16 行：Each instrument has its own way.
+  A symbol, a sentence, a word we write 符号、句子、写下的词         ← 第 17 行：A symbol, a sentence, a word we write,
+  A language gives our thoughts their flight 语言让思想起飞            ← 第 18 行：A language gives our thoughts their flight.
+  A poet writes              诗人写诗               ← 第 19 行：A poet writes; an artist can design,
+  an artist can design       艺术家会设计             ← 第 19 行：A poet writes; an artist can design,
+  A background sets the scene just right 背景把场景铺好            ← 第 21 行：A background sets the scene just right,
+  Our creative world is full of light 创意世界充满光辉           ← 第 22 行：Our creative world is full of light.
+
+【实唱说明】
+  small.en 漏识别 'A language gives our thoughts their flight'，改用 base.en 时间轴；'A writer creates' 按 docx 原词收录。
+
+【最终复核】单词 40/40、重点词组 25/25 逐字出自歌词；非歌词内容 0 条。
+

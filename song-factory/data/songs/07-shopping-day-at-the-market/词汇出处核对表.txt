@@ -1,0 +1,51 @@
+﻿SONG 07  Shopping Day at the Market · 热闹的市场购物日 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 22 词，全部逐字出自歌词】
+01  market          /mˈɑrkʌt/              市场               ← 第 01 行：Let's go shopping at the market today,
+02  shop            /ʃˈɑp/                 商店；购物            ← 第 02 行：We shop at the stores along the way.
+03  stores          /stɔːz/                商店               ← 第 02 行：We shop at the stores along the way.
+04  along           /ʌlˈɔŋ/                沿着；向前            ← 第 02 行：We shop at the stores along the way.
+05  store           /stˈɔr/                商店；储存            ← 第 03 行：Every store has something to show,
+06  visit           /vˈɪzɪt/               参观；拜访            ← 第 04 行：Which one shall we visit? Come on, let's go!
+07  price           /prˈaɪs/               价格；价钱            ← 第 05 行：What's the price? Let's have a look,
+08  expensive       /ɪkspˈɛnsɪv/           昂贵的              ← 第 07 行：That shiny bike is expensive,
+09  cheap           /tʃˈip/                便宜的              ← 第 08 行：But this small ball is cheap and nice.
+10  sell            /sˈɛl/                 卖；出售             ← 第 09 行：People sell their things with care,
+11  buy             /bˈaɪ/                 买                ← 第 10 行：A customer waits to buy a bear.
+12  customer        /kˈʌstʌmɝ/             顾客               ← 第 10 行：A customer waits to buy a bear.
+13  sale            /sˈeɪl/                出售；特价销售          ← 第 11 行：Some things are on sale today,
+14  pay             /pˈeɪ/                 支付；付出            ← 第 12 行：Let's choose wisely before we pay.
+15  cost            /kˈɑst/                花费；成本            ← 第 13 行：How much does this little game cost?
+16  money           /mˈʌni/                钱；金钱             ← 第 14 行：Let's check our money, none is lost.
+17  wallet          /wˈɔlʌt/               钱包               ← 第 15 行：I have my wallet here with me,
+18  spend           /spˈɛnd/               花费；度过            ← 第 16 行：I'll spend my coins responsibly.
+19  coins           /kɔɪnz/                硬币               ← 第 16 行：I'll spend my coins responsibly.
+20  extra           /ˈɛkstrʌ/              额外的              ← 第 17 行：Can we afford this extra treat?
+21  afford          /ʌfˈɔrd/               负担得起             ← 第 17 行：Can we afford this extra treat?
+22  together        /təɡˈɛðɚ/              一起；共同            ← 第 20 行：Shopping together makes us glad!
+
+【重点词组 · 13 条，全部为歌词连续原文】
+  go shopping                去购物                ← 第 01 行：Let's go shopping at the market today,
+  at the market              在市场                ← 第 01 行：Let's go shopping at the market today,
+  along the way              一路上                ← 第 02 行：We shop at the stores along the way.
+  have a look                看一看                ← 第 05 行：What's the price? Let's have a look,
+  What's the price?          价格是多少？             ← 第 05 行：What's the price? Let's have a look,
+  on sale                    特价销售               ← 第 11 行：Some things are on sale today,
+  choose wisely              明智地选择              ← 第 12 行：Let's choose wisely before we pay.
+  check our money            检查我们的钱             ← 第 14 行：Let's check our money, none is lost.
+  my wallet                  我的钱包               ← 第 15 行：I have my wallet here with me,
+  spend my coins             花掉我的硬币             ← 第 16 行：I'll spend my coins responsibly.
+  afford this extra treat    买得起这份额外的点心         ← 第 17 行：Can we afford this extra treat?
+  pay the price              支付价钱               ← 第 19 行：We pay the price and take our bag,
+  take our bag               拿起我们的袋子            ← 第 19 行：We pay the price and take our bag,
+
+【实唱说明】
+  docx 歌词与实唱一致。
+
+【最终复核】单词 22/22、重点词组 13/13 逐字出自歌词；非歌词内容 0 条。
+

@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "id": "06-getting-dressed-for-the-day",
+    "titleEn": "Getting Dressed for the Day",
+    "titleZh": "穿衣打扮的一天",
+    "badge": "SONG 06",
+    "titlePage": "Getting Dressed for the Day · 穿衣打扮的一天",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.170854+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Open the closet, what shall we wear?",
+      "zh": "打开衣柜，我们今天穿什么？",
+      "keys": []
+    },
+    {
+      "en": "A shirt and trousers are waiting there.",
+      "zh": "一件衬衫和一条长裤正在那里等着。",
+      "keys": []
+    },
+    {
+      "en": "A skirt, a blouse, a pretty dress,",
+      "zh": "一条裙子、一件女式衬衫，还有一件漂亮的连衣裙，",
+      "keys": []
+    },
+    {
+      "en": "Choose your clothes and get dressed!",
+      "zh": "选好衣服，穿戴整齐！",
+      "keys": []
+    },
+    {
+      "en": "My uniform is clean and bright,",
+      "zh": "我的校服干净又明亮，",
+      "keys": []
+    },
+    {
+      "en": "My shoes are ready, tied up right.",
+      "zh": "鞋子已经准备好了，鞋带也系得整整齐齐。",
+      "keys": []
+    },
+    {
+      "en": "A sweater keeps me warm today,",
+      "zh": "今天穿上毛衣，感觉暖暖的，",
+      "keys": []
+    },
+    {
+      "en": "My jacket comes along the way.",
+      "zh": "再带上我的夹克出门。",
+      "keys": []
+    },
+    {
+      "en": "Put on your hat before you go,",
+      "zh": "出门前先戴上帽子，",
+      "keys": []
+    },
+    {
+      "en": "A cap can shade you from the sun's warm glow.",
+      "zh": "一顶鸭舌帽可以为你遮挡温暖的阳光。",
+      "keys": []
+    },
+    {
+      "en": "Wrap a scarf around your neck,",
+      "zh": "把围巾围在脖子上，",
+      "keys": []
+    },
+    {
+      "en": "One warm coat is what you get!",
+      "zh": "再穿上一件暖和的大衣！",
+      "keys": []
+    },
+    {
+      "en": "One sock here and one sock there,",
+      "zh": "这里一只袜子，那里还有一只，",
+      "keys": []
+    },
+    {
+      "en": "A stocking keeps one leg warm with care.",
+      "zh": "长筒袜能细心地让腿保持温暖。",
+      "keys": []
+    },
+    {
+      "en": "Put on a glove, then find its pair,",
+      "zh": "戴上一只手套，再找到它的另一只，",
+      "keys": []
+    },
+    {
+      "en": "Winter fashion everywhere!",
+      "zh": "冬日时尚就在我们身边！",
+      "keys": []
+    },
+    {
+      "en": "Slip on each shoe before you go.",
+      "zh": "出门前把每只鞋都穿好。",
+      "keys": []
+    },
+    {
+      "en": "My jeans and T-shirt feel just right,",
+      "zh": "我的牛仔裤和T恤穿起来正合适，",
+      "keys": []
+    },
+    {
+      "en": "A silk blouse shines in the light.",
+      "zh": "丝质女式衬衫在阳光下闪闪发亮。",
+      "keys": []
+    },
+    {
+      "en": "This suit may suit you, too,",
+      "zh": "这套西装也许很适合你，",
+      "keys": []
+    },
+    {
+      "en": "Pick a style that feels like you!",
+      "zh": "挑选一种让自己感觉自在的风格！",
+      "keys": []
+    },
+    {
+      "en": "A pocket holds a note or pin,",
+      "zh": "口袋里可以放一张便条或一枚别针，",
+      "keys": []
+    },
+    {
+      "en": "Pin the badge and tuck it in.",
+      "zh": "别上徽章，再把它整理好。",
+      "keys": []
+    },
+    {
+      "en": "Choose a tie, then make it neat,",
+      "zh": "选一条领带，把它系整齐，",
+      "keys": []
+    },
+    {
+      "en": "Now we're ready, head to the street!",
+      "zh": "现在我们准备好了，出发上街吧！",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 4.64,
+      "end": 10.86
+    },
+    {
+      "start": 10.86,
+      "end": 15.0
+    },
+    {
+      "start": 15.0,
+      "end": 20.0
+    },
+    {
+      "start": 20.0,
+      "end": 25.0
+    },
+    {
+      "start": 25.0,
+      "end": 28.6
+    },
+    {
+      "start": 28.6,
+      "end": 33.6
+    },
+    {
+      "start": 33.6,
+      "end": 38.6
+    },
+    {
+      "start": 38.6,
+      "end": 44.46
+    },
+    {
+      "start": 44.46,
+      "end": 47.64
+    },
+    {
+      "start": 47.64,
+      "end": 52.76
+    },
+    {
+      "start": 52.76,
+      "end": 56.52
+    },
+    {
+      "start": 56.52,
+      "end": 60.44
+    },
+    {
+      "start": 60.44,
+      "end": 63.1
+    },
+    {
+      "start": 63.1,
+      "end": 67.42
+    },
+    {
+      "start": 67.42,
+      "end": 72.42
+    },
+    {
+      "start": 72.42,
+      "end": 76.92
+    },
+    {
+      "start": 76.92,
+      "end": 81.04
+    },
+    {
+      "start": 81.04,
+      "end": 85.54
+    },
+    {
+      "start": 85.54,
+      "end": 90.6
+    },
+    {
+      "start": 90.6,
+      "end": 95.62
+    },
+    {
+      "start": 95.62,
+      "end": 101.04
+    },
+    {
+      "start": 101.04,
+      "end": 104.56
+    },
+    {
+      "start": 104.56,
+      "end": 109.6
+    },
+    {
+      "start": 109.6,
+      "end": 114.24
+    },
+    {
+      "start": 114.24,
+      "end": 118.24
+    }
+  ]
+}

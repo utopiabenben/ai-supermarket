@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "id": "08-adventure-along-the-way",
+    "titleEn": "Adventure Along the Way",
+    "titleZh": "一路上的旅行大冒险",
+    "badge": "SONG 08",
+    "titlePage": "Adventure Along the Way · 一路上的旅行大冒险",
+    "cover": "assets/cover.jpg",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.195819+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Take your passport, pack your luggage tight,",
+      "zh": "带上护照，把行李收拾妥当，",
+      "keys": []
+    },
+    {
+      "en": "Our journey starts in the morning light.",
+      "zh": "我们的旅程在晨光中开始。",
+      "keys": []
+    },
+    {
+      "en": "We travel together, come what may,",
+      "zh": "无论遇到什么，我们都一起旅行，",
+      "keys": []
+    },
+    {
+      "en": "A happy trip is on its way!",
+      "zh": "一场快乐的旅途就要出发！",
+      "keys": []
+    },
+    {
+      "en": "We visit a country far and wide,",
+      "zh": "我们去参观一个辽阔的国家，",
+      "keys": []
+    },
+    {
+      "en": "Across the hills, with friends beside.",
+      "zh": "穿过山丘，朋友们就在身旁。",
+      "keys": []
+    },
+    {
+      "en": "A foreign visitor waves hello,",
+      "zh": "一位外国游客挥手问好，",
+      "keys": []
+    },
+    {
+      "en": "Along the road, we watch things grow.",
+      "zh": "沿着道路，我们看见万物生长。",
+      "keys": []
+    },
+    {
+      "en": "Our guide has a map to show,",
+      "zh": "导游拿出地图给我们看，",
+      "keys": []
+    },
+    {
+      "en": "Every tourist follows where we go.",
+      "zh": "每一位游客都跟着我们的路线前行。",
+      "keys": []
+    },
+    {
+      "en": "A passenger smiles upon the train,",
+      "zh": "火车上的乘客面带微笑，",
+      "keys": []
+    },
+    {
+      "en": "We tour the town and back again.",
+      "zh": "我们游览小镇，再一路返回。",
+      "keys": []
+    },
+    {
+      "en": "What a lovely view, what a lovely sight,",
+      "zh": "多么可爱的景色，多么美丽的风光，",
+      "keys": []
+    },
+    {
+      "en": "The landscape shines in golden light.",
+      "zh": "金色的阳光照亮了整片风景。",
+      "keys": []
+    },
+    {
+      "en": "We walk along the beach so blue,",
+      "zh": "我们沿着蔚蓝的海滩漫步，",
+      "keys": []
+    },
+    {
+      "en": "And explore the world with you!",
+      "zh": "和你一起探索这个世界！",
+      "keys": []
+    },
+    {
+      "en": "We camp in the countryside tonight,",
+      "zh": "今晚我们在乡间露营，",
+      "keys": []
+    },
+    {
+      "en": "Stars above us sparkle bright.",
+      "zh": "头顶的星星闪闪发亮。",
+      "keys": []
+    },
+    {
+      "en": "We climb a hill to greet the day,",
+      "zh": "我们爬上山丘，迎接新的一天，",
+      "keys": []
+    },
+    {
+      "en": "And dream of traveling abroad someday.",
+      "zh": "也梦想着有一天去国外旅行。",
+      "keys": []
+    },
+    {
+      "en": "Every visitor has stories to share,",
+      "zh": "每一位游客都有故事可以分享，",
+      "keys": []
+    },
+    {
+      "en": "Every journey takes us somewhere.",
+      "zh": "每一段旅程都会带我们去往某个地方。",
+      "keys": []
+    },
+    {
+      "en": "From hotel doors to ocean blue,",
+      "zh": "从酒店门口到蔚蓝的海洋，",
+      "keys": []
+    },
+    {
+      "en": "The world is waiting there for you!",
+      "zh": "整个世界都在那里等着你！",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 1.64,
+      "end": 6.02
+    },
+    {
+      "start": 6.02,
+      "end": 10.18
+    },
+    {
+      "start": 10.18,
+      "end": 14.72
+    },
+    {
+      "start": 14.72,
+      "end": 20.36
+    },
+    {
+      "start": 20.36,
+      "end": 24.86
+    },
+    {
+      "start": 24.86,
+      "end": 28.98
+    },
+    {
+      "start": 28.98,
+      "end": 33.18
+    },
+    {
+      "start": 33.18,
+      "end": 37.88
+    },
+    {
+      "start": 37.88,
+      "end": 42.3
+    },
+    {
+      "start": 42.3,
+      "end": 46.82
+    },
+    {
+      "start": 46.82,
+      "end": 51.28
+    },
+    {
+      "start": 51.28,
+      "end": 55.3
+    },
+    {
+      "start": 55.3,
+      "end": 59.84
+    },
+    {
+      "start": 59.84,
+      "end": 64.38
+    },
+    {
+      "start": 64.38,
+      "end": 68.56
+    },
+    {
+      "start": 68.56,
+      "end": 73.28
+    },
+    {
+      "start": 73.28,
+      "end": 77.36
+    },
+    {
+      "start": 77.36,
+      "end": 82.02
+    },
+    {
+      "start": 82.02,
+      "end": 86.26
+    },
+    {
+      "start": 86.26,
+      "end": 90.74
+    },
+    {
+      "start": 90.74,
+      "end": 96.1
+    },
+    {
+      "start": 96.1,
+      "end": 99.58
+    },
+    {
+      "start": 99.58,
+      "end": 104.9
+    },
+    {
+      "start": 104.9,
+      "end": 108.9
+    }
+  ]
+}

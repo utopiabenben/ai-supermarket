@@ -57,8 +57,17 @@ data/songs/<id>/
 
 打开方式：后台链接，或 `http://127.0.0.1:8790/songs/<id>/`。
 
+## 批量导入 songs-01-30
+
+```bash
+python3 scripts/import_songs_01_30.py /path/to/songs-01-30
+```
+
+会写入 `data/songs/<id>/`（index.html + mp3/cover + content.json），并生成 `catalog-01-30.json`。  
+跳过 OPEN-ME / 学习页内嵌包与 m4a，控制仓库体积。
+
 ## 说明
 
-- 跟唱时间轴由 `faster-whisper`（`base.en`）词级对齐生成。
+- 跟唱时间轴由 `faster-whisper`（`base.en`）词级对齐生成；导入包自带歌词时间轴。
 - 伴奏默认用 ffmpeg 简易消中置人声；效果一般，但可批量、免大模型。需要更高消音质量可后续再接 Demucs。
-- 聚合页（50 首目录）暂不做，后台已提供已生成列表入口。
+- 列表 API：`GET /api/songs`、`GET /api/catalog`。

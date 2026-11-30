@@ -1,0 +1,77 @@
+﻿SONG 22  Welcome to the Future · 欢迎来到未来世界 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  robot           /ˈrəʊbɒt/              机器人              ← 第 01 行：A little robot waves hello,
+02  hello           /həˈləʊ/               )                ← 第 01 行：A little robot waves hello,
+03  clever          /ˈklevə(r)/            聪明的              ← 第 02 行：It has a clever mind to show.
+04  mind            /maɪnd/                头脑；想法            ← 第 02 行：It has a clever mind to show.
+05  show            /ʃəʊ/                  演出；节目            ← 第 02 行：It has a clever mind to show.
+06  technology      /tekˈnɒlədʒi/          技术；科技            ← 第 03 行：With new technology we can create,
+07  create          /kriˈeɪt/              创造               ← 第 03 行：With new technology we can create,
+08  world           /wɜːld/                世界               ← 第 04 行：A brighter world, a future great.
+09  future          /ˈfjuːtʃə(r)/          未来；将来            ← 第 04 行：A brighter world, a future great.
+10  rocket          /ˈrɒkɪt/               火箭               ← 第 05 行：Invent a rocket, build a machine,
+11  invent          /ɪˈnvent/              发明；创造            ← 第 05 行：Invent a rocket, build a machine,
+12  build           /bɪld/                 建造，搭建            ← 第 05 行：Invent a rocket, build a machine,
+13  machine         /məˈʃiːn/              机器               ← 第 05 行：Invent a rocket, build a machine,
+14  explore         /ɪkˈsplɔː(r)/          探险；探索            ← 第 06 行：Explore the stars we've never seen.
+15  stars           /stɑːz/                星星               ← 第 06 行：Explore the stars we've never seen.
+16  never           /ˈnevə(r)/             从未               ← 第 06 行：Explore the stars we've never seen.
+17  seen            /siːn/                 见过               ← 第 06 行：Explore the stars we've never seen.
+18  internet        /ˈɪntənet/             互联网              ← 第 07 行：The internet can help us learn,
+19  help            /help/                 帮助               ← 第 07 行：The internet can help us learn,
+20  learn           /lɜːn/                 学习；得知            ← 第 07 行：The internet can help us learn,
+21  information     /ˌɪnfəˈmeɪʃn/          信息               ← 第 08 行：New information makes ideas turn.
+22  turn            /tɜːn/                 转动               ← 第 08 行：New information makes ideas turn.
+23  dreamers        /ˈdriːməz/             梦想家              ← 第 09 行：We are the dreamers, bold and true,
+24  bold            /bəʊld/                勇敢的              ← 第 09 行：We are the dreamers, bold and true,
+25  think           /θɪŋk/                 思考；认为            ← 第 11 行：Think of a question, find a way,
+26  spaceship       /ˈspeɪsʃɪp/            宇宙飞船             ← 第 13 行：A spaceship travels far away,
+27  travels         /ˈtrævlz/              飞向               ← 第 13 行：A spaceship travels far away,
+28  inventor        /ɪnˈventə(r)/          发明家              ← 第 14 行：An inventor works from night to day.
+29  night           /naɪt/                 夜晚               ← 第 14 行：An inventor works from night to day.
+30  invention       /ɪnˈvenʃn/             发明；创造            ← 第 15 行：A new invention may change our lives,
+31  change          /tʃeɪndʒ/              改变               ← 第 15 行：A new invention may change our lives,
+32  website         /ˈwebsaɪt/             网站               ← 第 16 行：A website helps ideas arrive.
+33  arrive          /əˈraɪv/               到来               ← 第 16 行：A website helps ideas arrive.
+34  network         /ˈnetwɜːk/             网络               ← 第 17 行：Our network links us near and far,
+35  links           /lɪŋks/                连接               ← 第 17 行：Our network links us near and far,
+36  near            /nɪə(r)/               近处               ← 第 17 行：Our network links us near and far,
+37  science         /ˈsaɪəns/              科学               ← 第 18 行：Science and chemicals help us learn,
+38  chemicals       /ˈkemɪklz/             化学制品             ← 第 18 行：Science and chemicals help us learn,
+39  development     /dɪˈveləpmənt/         发展               ← 第 19 行：Development gives the world its turn
+40  gives           /ɡɪvz/                 给予               ← 第 19 行：Development gives the world its turn
+
+【重点词组 · 21 条，全部为歌词连续原文】
+  new technology             新科技                ← 第 03 行：With new technology we can create,
+  A little robot waves hello 小机器人挥手问好           ← 第 01 行：A little robot waves hello,
+  It has a clever mind       它有聪明的头脑            ← 第 02 行：It has a clever mind to show.
+  we can create              我们能够创造             ← 第 03 行：With new technology we can create,
+  A brighter world           更明亮的世界             ← 第 04 行：A brighter world, a future great.
+  Invent a rocket            发明火箭               ← 第 05 行：Invent a rocket, build a machine,
+  Explore the stars          探索星空               ← 第 06 行：Explore the stars we've never seen.
+  build a machine            制造机器               ← 第 05 行：Invent a rocket, build a machine,
+  we've never seen           我们从未见过             ← 第 06 行：Explore the stars we've never seen.
+  The internet can help us learn 互联网帮我们学习           ← 第 07 行：The internet can help us learn,
+  New information            新信息                ← 第 08 行：New information makes ideas turn.
+  find a way                 找到方法               ← 第 11 行：Think of a question, find a way,
+  We are the dreamers        我们是梦想家             ← 第 09 行：We are the dreamers, bold and true,
+  bold and true              勇敢而真诚              ← 第 09 行：We are the dreamers, bold and true,
+  The future starts with me and you 未来从你我开始            ← 第 10 行：The future starts with me and you.
+  Think of a question        想出一个问题             ← 第 11 行：Think of a question, find a way,
+  A spaceship travels far away 宇宙飞船驶向远方           ← 第 13 行：A spaceship travels far away,
+  An inventor works from night to day 发明家日夜工作            ← 第 14 行：An inventor works from night to day.
+  A new invention            一项新发明              ← 第 15 行：A new invention may change our lives,
+  Our network links us near and far 网络把远近的人连起来         ← 第 17 行：Our network links us near and far,
+  Development gives the world its turn 发展让世界不断向前          ← 第 19 行：Development gives the world its turn
+
+【实唱说明】
+  Chorus 三行被 small.en 漏识别，base.en 双模型复核确认完整演唱，时间轴采用 base.en。
+
+【最终复核】单词 40/40、重点词组 21/21 逐字出自歌词；非歌词内容 0 条。
+

@@ -6,7 +6,10 @@ export type SongFactoryItem = {
   titleZh?: string
   badge?: string
   url: string
+  coverUrl?: string
+  audioUrl?: string
   createdAt?: string
+  sourcePack?: string
 }
 
 export type SongFactoryHealth = {

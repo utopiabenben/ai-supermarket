@@ -1,0 +1,88 @@
+﻿SONG 01  My Happy Family · 快乐的一家 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 42 词，全部逐字出自歌词】
+01  family          /ˈfæməli/              家庭               ← 第 01 行：My family is happy, come and see,
+02  happy           /ˈhæpi/                快乐的              ← 第 01 行：My family is happy, come and see,
+03  come            /kʌm/                  来                ← 第 01 行：My family is happy, come and see,
+04  see             /siː/                  看见               ← 第 01 行：My family is happy, come and see,
+05  mother          /ˈmʌðə(r)/             母亲               ← 第 02 行：My mother and father take care of me.
+06  father          /ˈfɑːðə(r)/            父亲               ← 第 02 行：My mother and father take care of me.
+07  care            /keə(r)/               照顾               ← 第 02 行：My mother and father take care of me.
+08  mum             /mʌm/                  妈妈               ← 第 03 行：My mum says hello, my dad says hi,
+09  hello           /həˈləʊ/               你好               ← 第 03 行：My mum says hello, my dad says hi,
+10  dad             /dæd/                  爸爸               ← 第 03 行：My mum says hello, my dad says hi,
+11  hi              /haɪ/                  嗨（打招呼）           ← 第 03 行：My mum says hello, my dad says hi,
+12  sister          /ˈsɪstə(r)/            姐妹               ← 第 04 行：My sister and brother wave to the sky.
+13  brother         /ˈbrʌðə(r)/            兄弟               ← 第 04 行：My sister and brother wave to the sky.
+14  wave            /weɪv/                 挥手               ← 第 04 行：My sister and brother wave to the sky.
+15  sky             /skaɪ/                 天空               ← 第 04 行：My sister and brother wave to the sky.
+16  along           /əˈlɒŋ/                一起前来             ← 第 05 行：Come along, come along, gather near,
+17  gather          /ˈɡæðə(r)/             聚在一起             ← 第 05 行：Come along, come along, gather near,
+18  near            /nɪə(r)/               靠近               ← 第 05 行：Come along, come along, gather near,
+19  place           /pleɪs/                地方               ← 第 06 行：There's a place for everyone right here.
+20  everyone        /ˈevriwʌn/             每个人              ← 第 06 行：There's a place for everyone right here.
+21  laugh           /lɑːf/                 笑                ← 第 07 行：Laugh together, sing together all day long,
+22  together        /təˈɡeðə(r)/           一起               ← 第 07 行：Laugh together, sing together all day long,
+23  sing            /sɪŋ/                  唱歌               ← 第 07 行：Laugh together, sing together all day long,
+24  day             /deɪ/                  一天；白天            ← 第 07 行：Laugh together, sing together all day long,
+25  little          /ˈlɪtl/                小的               ← 第 08 行：Family makes a happy little song.
+26  song            /sɒŋ/                  歌曲               ← 第 08 行：Family makes a happy little song.
+27  grandpa         /ˈɡrænpɑː/             爷爷               ← 第 09 行：My grandpa tells stories, my grandma sings,
+28  stories         /ˈstɔːriz/             故事               ← 第 09 行：My grandpa tells stories, my grandma sings,
+29  grandma         /ˈɡrænmɑː/             奶奶               ← 第 09 行：My grandpa tells stories, my grandma sings,
+30  grandfather     /ˈɡrænfɑːðə(r)/        祖父               ← 第 10 行：My grandfather smiles at the wonderful things.
+31  wonderful       /ˈwʌndəfl/             美妙的              ← 第 10 行：My grandfather smiles at the wonderful things.
+32  grandmother     /ˈɡrænmʌðə(r)/         祖母               ← 第 11 行：My grandmother dances, my uncle says,
+33  uncle           /ˈʌŋkl/                叔叔               ← 第 11 行：My grandmother dances, my uncle says,
+34  fun             /fʌn/                  乐趣               ← 第 12 行：Let's have some fun on our family days!
+35  table           /ˈteɪbl/               餐桌               ← 第 17 行：We set the table, pass the peas,
+36  peas            /piːz/                 豌豆               ← 第 17 行：We set the table, pass the peas,
+37  jokes           /dʒəʊks/               笑话               ← 第 18 行：Tell our favorite jokes with ease,
+38  cousins         /ˈkʌznz/               堂表兄弟姐妹           ← 第 19 行：Cousins come and join the game,
+39  visit           /ˈvɪzɪt/               拜访               ← 第 20 行：Every visit feels the same.
+40  welcome         /ˈwelkəm/              受欢迎的             ← 第 22 行：Every hand is welcome in the circle wide.
+41  hearts          /hɑːts/                心里               ← 第 24 行：You're in our hearts on family day.
+42  love            /lʌv/                  爱                ← 第 30 行：There's love for you and love for me.
+
+【重点词组 · 30 条，全部为歌词连续原文】
+  come and see               快来看看               ← 第 01 行：My family is happy, come and see,
+  take care of me            照顾我                ← 第 02 行：My mother and father take care of me.
+  says hello                 说你好、打招呼            ← 第 03 行：My mum says hello, my dad says hi,
+  says hi                    说嗨、打招呼             ← 第 03 行：My mum says hello, my dad says hi,
+  wave to the sky            向天空挥手              ← 第 04 行：My sister and brother wave to the sky.
+  sister and brother         兄弟姐妹               ← 第 04 行：My sister and brother wave to the sky.
+  Come along                 快来吧                ← 第 05 行：Come along, come along, gather near,
+  gather near                聚到身边               ← 第 05 行：Come along, come along, gather near,
+  a place for everyone       每个人都有位置            ← 第 06 行：There's a place for everyone right here.
+  right here                 就在这里               ← 第 06 行：There's a place for everyone right here.
+  Laugh together             一起笑                ← 第 07 行：Laugh together, sing together all day long,
+  sing together              一起唱                ← 第 07 行：Laugh together, sing together all day long,
+  all day long               一整天                ← 第 07 行：Laugh together, sing together all day long,
+  a happy little song        一首快乐的小歌            ← 第 08 行：Family makes a happy little song.
+  tells stories              讲故事                ← 第 09 行：My grandpa tells stories, my grandma sings,
+  grandma sings              奶奶唱歌               ← 第 09 行：My grandpa tells stories, my grandma sings,
+  smiles at                  对……微笑              ← 第 10 行：My grandfather smiles at the wonderful things.
+  the wonderful things       美好的事物              ← 第 10 行：My grandfather smiles at the wonderful things.
+  have some fun              玩得开心               ← 第 12 行：Let's have some fun on our family days!
+  family days                家庭相聚的日子            ← 第 12 行：Let's have some fun on our family days!
+  set the table              摆好餐桌               ← 第 17 行：We set the table, pass the peas,
+  pass the peas              递豌豆                ← 第 17 行：We set the table, pass the peas,
+  favorite jokes             最爱的笑话              ← 第 18 行：Tell our favorite jokes with ease,
+  with ease                  轻松自如               ← 第 18 行：Tell our favorite jokes with ease,
+  join the game              加入游戏               ← 第 19 行：Cousins come and join the game,
+  side by side               肩并肩                ← 第 21 行：Big ones, little ones side by side,
+  near or far away           无论远近               ← 第 23 行：If you're near or far away,
+  in our hearts              在我们心里              ← 第 24 行：You're in our hearts on family day.
+  love for you               给你的爱               ← 第 30 行：There's love for you and love for me.
+  love for me                给我的爱               ← 第 30 行：There's love for you and love for me.
+
+【实唱说明】
+  用户确认过的母版，页面与全部附属内容原样保留。
+
+【最终复核】单词 42/42、重点词组 30/30 逐字出自歌词；非歌词内容 0 条。
+

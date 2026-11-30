@@ -1,0 +1,80 @@
+﻿SONG 26  Take Care of You · 照顾好自己 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  healthy         /ˈhelθi/               健康的              ← 第 01 行：A healthy day begins with care,
+02  begins          /bɪˈɡɪnz/              开始               ← 第 01 行：A healthy day begins with care,
+03  care            /keə(r)/               关心               ← 第 01 行：A healthy day begins with care,
+04  food            /fuːd/                 食物               ← 第 02 行：Good food and water everywhere.
+05  breath          /breθ/                 呼吸；气息            ← 第 03 行：Take a breath and rest a while,
+06  rest            /rest/                 休息；剩余部分          ← 第 03 行：Take a breath and rest a while,
+07  heart           /hɑːt/                 心；内心             ← 第 04 行：A happy heart can bring a smile.
+08  bring           /brɪŋ/                 带来               ← 第 04 行：A happy heart can bring a smile.
+09  smile           /smaɪl/                微笑               ← 第 04 行：A happy heart can bring a smile.
+10  illness         /ˈɪlnəs/               疾病               ← 第 05 行：If illness comes and you feel weak,
+11  weak            /wiːk/                 虚弱               ← 第 05 行：If illness comes and you feel weak,
+12  tell            /tel/                  告诉；分辨            ← 第 06 行：Tell someone and help you seek.
+13  help            /help/                 帮助               ← 第 06 行：Tell someone and help you seek.
+14  seek            /siːk/                 求助               ← 第 06 行：Tell someone and help you seek.
+15  hospital        /ˈhɒspɪtl/             医院               ← 第 07 行：At the clinic or hospital door,
+16  clinic          /ˈklɪnɪk/              诊所               ← 第 07 行：At the clinic or hospital door,
+17  door            /dɔː(r)/               门口               ← 第 07 行：At the clinic or hospital door,
+18  doctor          /ˈdɒktə(r)/            医生；博士            ← 第 08 行：A doctor checks and helps once more.
+19  checks          /tʃeks/                检查               ← 第 08 行：A doctor checks and helps once more.
+20  once            /wɒns/                 再一次              ← 第 08 行：A doctor checks and helps once more.
+21  medicine        /ˈmedsn/               药；医学             ← 第 09 行：Take medicine as advised,
+22  advised         /ədˈvaɪzd/             遵医嘱              ← 第 09 行：Take medicine as advised,
+23  body            /ˈbɒdi/                身体               ← 第 10 行：Keep your body strong and wise.
+24  strong          /strɒŋ/                强壮的；坚固的          ← 第 10 行：Keep your body strong and wise.
+25  wise            /waɪz/                 明智               ← 第 10 行：Keep your body strong and wise.
+26  recover         /rɪˈkʌvə(r)/           康复               ← 第 11 行：Rest, recover, start anew,
+27  start           /stɑːt/                启动               ← 第 11 行：Rest, recover, start anew,
+28  anew            /əˈnjuː/               重新               ← 第 11 行：Rest, recover, start anew,
+29  taking          /ˈteɪkɪŋ/              照顾               ← 第 12 行：Taking care begins with you.
+30  health          /helθ/                 健康               ← 第 13 行：Health is precious, every day,
+31  precious        /ˈpreʃəs/              宝贵的；珍贵的          ← 第 13 行：Health is precious, every day,
+32  patient         /ˈpeɪʃnt/              病人；患者            ← 第 14 行：A patient may need help along the way.
+33  along           /əˈlɒŋ/                沿着；向前            ← 第 14 行：A patient may need help along the way.
+34  examine         /ɪɡˈzæmɪn/             检查；考试            ← 第 15 行：A medical team will examine,
+35  medical         /ˈmedɪkl/              医学的；医疗的          ← 第 15 行：A medical team will examine,
+36  operation       /ˌɒpəˈreɪʃn/           手术；操作            ← 第 16 行：An operation may help them regain.
+37  regain          /rɪˈɡeɪn/              重获               ← 第 16 行：An operation may help them regain.
+38  pill            /pɪl/                  药片；药丸            ← 第 17 行：A pill is not a toy to play,
+39  toy             /tɔɪ/                  玩具               ← 第 17 行：A pill is not a toy to play,
+40  fit             /fɪt/                  健康的；合适的          ← 第 19 行：Stay fit with care and rest,
+
+【重点词组 · 24 条，全部为歌词连续原文】
+  A healthy day              健康的一天              ← 第 01 行：A healthy day begins with care,
+  Take a breath              深呼吸                ← 第 03 行：Take a breath and rest a while,
+  rest a while               休息一会儿              ← 第 03 行：Take a breath and rest a while,
+  begins with care           从细心照顾开始            ← 第 01 行：A healthy day begins with care,
+  Good food and water everywhere 处处都有好食物和水          ← 第 02 行：Good food and water everywhere.
+  A happy heart can bring a smile 快乐的心带来笑容           ← 第 04 行：A happy heart can bring a smile.
+  Take medicine              服药                 ← 第 09 行：Take medicine as advised,
+  as advised                 按医嘱                ← 第 09 行：Take medicine as advised,
+  Keep your body strong and wise 让身体强壮又健康           ← 第 10 行：Keep your body strong and wise.
+  Rest, recover, start anew  休息、康复、重新开始         ← 第 11 行：Rest, recover, start anew,
+  Taking care begins with you 照顾好自己从你开始          ← 第 12 行：Taking care begins with you.
+  If illness comes           如果生病了              ← 第 05 行：If illness comes and you feel weak,
+  you feel weak              你觉得没力气             ← 第 05 行：If illness comes and you feel weak,
+  Tell someone               告诉大人               ← 第 06 行：Tell someone and help you seek.
+  At the clinic or hospital door 在诊所或医院门口           ← 第 07 行：At the clinic or hospital door,
+  A doctor checks            医生做检查              ← 第 08 行：A doctor checks and helps once more.
+  Health is precious         健康很珍贵              ← 第 13 行：Health is precious, every day,
+  A patient may need help    病人可能需要帮助           ← 第 14 行：A patient may need help along the way.
+  A medical team will examine 医疗团队会仔细检查          ← 第 15 行：A medical team will examine,
+  An operation may help them regain 手术可能帮他们恢复          ← 第 16 行：An operation may help them regain.
+  A pill is not a toy to play 药片不是玩具             ← 第 17 行：A pill is not a toy to play,
+  Ask an adult               问问大人               ← 第 18 行：Ask an adult what is safe each day.
+  Stay fit with care and rest 照顾好自己、好好休息         ← 第 19 行：Stay fit with care and rest,
+  A healthy life is truly best 健康的生活最珍贵           ← 第 20 行：A healthy life is truly best.
+
+【实唱说明】
+  音频由用户补发的 21-30(1).zip 提供；20 行全部实唱，双模型逐行匹配一致。
+
+【最终复核】单词 40/40、重点词组 24/24 逐字出自歌词；非歌词内容 0 条。
+

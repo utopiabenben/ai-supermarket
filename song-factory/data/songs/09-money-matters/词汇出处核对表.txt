@@ -1,0 +1,44 @@
+﻿SONG 09  Money Matters · 钱很重要 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 17 词，全部逐字出自歌词】
+01  bank            /bˈæŋk/                银行               ← 第 01 行：I keep my money in the bank,
+02  money           /mˈʌni/                钱；金钱             ← 第 01 行：I keep my money in the bank,
+03  budget          /bˈʌdʒɪt/              预算               ← 第 02 行：I make a budget, neat and clear.
+04  clear           /klˈɪr/                清晰的              ← 第 02 行：I make a budget, neat and clear.
+05  cent            /sˈɛnt/                分（货币单位）          ← 第 03 行：I save each cent, I count each penny,
+06  penny           /pˈɛni/                便士；美分            ← 第 03 行：I save each cent, I count each penny,
+07  save            /seɪv/                 储蓄               ← 第 03 行：I save each cent, I count each penny,
+08  care            /keə(r)/               细心               ← 第 04 行：A little care can take me far.
+09  lend            /lˈɛnd/                借出               ← 第 05 行：Can you lend a hand, my friend?
+10  friend          /frˈɛnd/               朋友               ← 第 05 行：Can you lend a hand, my friend?
+11  deal            /dˈil/                 交易；处理            ← 第 06 行：We make a deal and plan the day.
+12  plan            /plˈæn/                计划；方案            ← 第 06 行：We make a deal and plan the day.
+13  gold            /ɡˈoʊld/               黄金               ← 第 07 行：I work to gain a little gold,
+14  gain            /ɡˈeɪn/                获得；挣得            ← 第 07 行：I work to gain a little gold,
+15  work            /wˈɝk/                 工作；运转            ← 第 07 行：I work to gain a little gold,
+16  choices         /ˈtʃɔɪsɪz/             选择               ← 第 08 行：Good choices help along the way.
+17  along           /ʌlˈɔŋ/                沿着；向前            ← 第 08 行：Good choices help along the way.
+
+【重点词组 · 11 条，全部为歌词连续原文】
+  keep my money in the bank  把钱存进银行             ← 第 01 行：I keep my money in the bank,
+  make a budget              制定预算               ← 第 02 行：I make a budget, neat and clear.
+  save each cent             存下每一分              ← 第 03 行：I save each cent, I count each penny,
+  count each penny           数好每一便士             ← 第 03 行：I save each cent, I count each penny,
+  keep my money              把钱存好               ← 第 01 行：I keep my money in the bank,
+  in the bank                在银行里               ← 第 01 行：I keep my money in the bank,
+  lend a hand                帮一把；伸出援手           ← 第 05 行：Can you lend a hand, my friend?
+  make a deal                达成交易               ← 第 06 行：We make a deal and plan the day.
+  gain a little gold         获得一点黄金             ← 第 07 行：I work to gain a little gold,
+  Good choices               明智的选择              ← 第 08 行：Good choices help along the way.
+  along the way              一路上                ← 第 08 行：Good choices help along the way.
+
+【实唱说明】
+  提供的音频仅 35.3 秒，只演唱前 8 句；docx 后 8 句未收录在本音频中，页面按实唱收录。
+
+【最终复核】单词 17/17、重点词组 11/11 逐字出自歌词；非歌词内容 0 条。
+

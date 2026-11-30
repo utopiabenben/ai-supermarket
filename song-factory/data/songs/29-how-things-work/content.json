@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "id": "29-how-things-work",
+    "titleEn": "How Things Work",
+    "titleZh": "万物是怎样运转的",
+    "badge": "SONG 29",
+    "titlePage": "How Things Work · 万物是怎样运转的",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.581235+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Look at a wheel, watch it turn,",
+      "zh": "看看轮子，观察它转动，",
+      "keys": []
+    },
+    {
+      "en": "There are so many things to learn.",
+      "zh": "有许多知识值得我们探寻。",
+      "keys": []
+    },
+    {
+      "en": "A little engine starts to glow,",
+      "zh": "小小的发动机开始发出力量，",
+      "keys": []
+    },
+    {
+      "en": "Electricity helps it go.",
+      "zh": "电能帮助它运转。",
+      "keys": []
+    },
+    {
+      "en": "A battery gives energy,",
+      "zh": "电池提供能量，",
+      "keys": []
+    },
+    {
+      "en": "A motor moves so steadily.",
+      "zh": "马达稳定地转动。",
+      "keys": []
+    },
+    {
+      "en": "Some things are metal, some are wood,",
+      "zh": "有些东西由金属制成，有些由木头打造，",
+      "keys": []
+    },
+    {
+      "en": "Some things are soft, and some are strong.",
+      "zh": "有些柔软，有些坚固。",
+      "keys": []
+    },
+    {
+      "en": "We fix, repair, and build once more,",
+      "zh": "我们修理、修补，再次创造，",
+      "keys": []
+    },
+    {
+      "en": "And learn what every part is for.",
+      "zh": "了解每一个零件的用途与奥妙。",
+      "keys": []
+    },
+    {
+      "en": "From simple tools to machines that shine,",
+      "zh": "从简单工具到闪亮的机器，",
+      "keys": []
+    },
+    {
+      "en": "How things work is a world divine.",
+      "zh": "万物运转自有奇妙的道理。",
+      "keys": []
+    },
+    {
+      "en": "Plastic, stone, and liquid flow,",
+      "zh": "塑料、石头与流动的液体，",
+      "keys": []
+    },
+    {
+      "en": "A stick can help a wheel roll slow.",
+      "zh": "一根棍子也能帮助轮子滚动。",
+      "keys": []
+    },
+    {
+      "en": "Check the weight of every part,",
+      "zh": "检查每个零件的重量，",
+      "keys": []
+    },
+    {
+      "en": "An object may be strong or soft.",
+      "zh": "一个物体可能坚固，也可能柔软。",
+      "keys": []
+    },
+    {
+      "en": "An automatic machine can start,",
+      "zh": "自动机器可以启动，",
+      "keys": []
+    },
+    {
+      "en": "And make its work a clever art.",
+      "zh": "让工作变得巧妙又高效。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 8.26,
+      "end": 11.58
+    },
+    {
+      "start": 11.58,
+      "end": 14.12
+    },
+    {
+      "start": 14.12,
+      "end": 16.64
+    },
+    {
+      "start": 16.64,
+      "end": 19.74
+    },
+    {
+      "start": 19.74,
+      "end": 22.0
+    },
+    {
+      "start": 22.0,
+      "end": 24.32
+    },
+    {
+      "start": 24.32,
+      "end": 27.04
+    },
+    {
+      "start": 27.04,
+      "end": 29.76
+    },
+    {
+      "start": 29.76,
+      "end": 34.48
+    },
+    {
+      "start": 34.48,
+      "end": 38.9
+    },
+    {
+      "start": 38.9,
+      "end": 43.68
+    },
+    {
+      "start": 43.68,
+      "end": 47.94
+    },
+    {
+      "start": 47.94,
+      "end": 54.24
+    },
+    {
+      "start": 54.24,
+      "end": 59.12
+    },
+    {
+      "start": 59.12,
+      "end": 63.24
+    },
+    {
+      "start": 63.24,
+      "end": 67.96
+    },
+    {
+      "start": 67.96,
+      "end": 72.86
+    },
+    {
+      "start": 72.86,
+      "end": 76.86
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+﻿SONG 03  A Day at School · 在学校的一天 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  easy            /ˈizi/                 容易的              ← 第 01 行：I like my lessons; learning is easy,
+02  course          /kˈɔrs/                课程；过程            ← 第 02 行：I choose a course that feels just right.
+03  control         /kəntrˈoʊl/            控制               ← 第 03 行：I control my time and create a plan,
+04  create          /kriˈeɪt/              创造               ← 第 03 行：I control my time and create a plan,
+05  plan            /plˈæn/                计划；方案            ← 第 03 行：I control my time and create a plan,
+06  record          /rəkˈɔrd/              记录；唱片；录制         ← 第 04 行：I record new things with all my might.
+07  continue        /kəntˈɪnju/            继续               ← 第 05 行：I continue on; I develop each day,
+08  develop         /dɪvˈɛləp/             发展；培养            ← 第 05 行：I continue on; I develop each day,
+09  encourage       /ɛnkˈɝɪdʒ/             鼓励               ← 第 06 行：My teachers encourage me to try.
+10  effect          /ɪfˈɛkt/               影响；效果            ← 第 07 行：Good reading has a lovely effect,
+11  underline       /ˈʌndɚlˌaɪn/           强调；划线            ← 第 08 行：I underline new words as they pass by.
+12  creative        /kriˈeɪtɪv/            创造性的；有创造力的       ← 第 09 行：A creative mind can easily see,
+13  easily          /ˈizəli/               容易地              ← 第 09 行：A creative mind can easily see,
+14  discover        /dɪskˈʌvɚ/             发现               ← 第 10 行：New things to discover in the world.
+15  remind          /rimˈaɪnd/             提醒；使记起           ← 第 11 行：Pictures remind me what I have learned,
+16  collect         /kəlˈɛkt/              收集；采集            ← 第 12 行：I collect bright ideas, like flags unfurled.
+17  connect         /kənˈɛkt/              连接               ← 第 13 行：I connect each word inside my diary,
+18  diary           /dˈaɪɚi/               日记               ← 第 13 行：I connect each word inside my diary,
+19  daily           /dˈeɪli/               每日的；每天           ← 第 14 行：I write a daily note or two.
+20  copy            /kˈɑpi/                复制；抄写；副本         ← 第 15 行：I never copy without thinking,
+21  recognize       /rˈɛkəɡnˌaɪz/          认出；识别            ← 第 16 行：I recognize what is old and new.
+22  application     /ˌæpləkˈeɪʃən/         申请               ← 第 17 行：My application starts with one small step,
+23  elementary      /ˌɛləmˈɛntri/          初级的；基本的          ← 第 18 行：An elementary task can help me work.
+24  work            /wˈɝk/                 工作；运转            ← 第 18 行：An elementary task can help me work.
+25  learn           /lˈɝn/                 学习；得知            ← 第 19 行：I learn and know by asking why,
+26  know            /nˈoʊ/                 知道；认识；了解         ← 第 19 行：I learn and know by asking why,
+27  study           /stˈʌdi/               学习；书房            ← 第 20 行：I study with friends; no question should lurk.
+28  experience      /ɪkspˈɪriəns/          经验；经历            ← 第 21 行：Each experience helps me grow,
+29  decision        /dɪsˈɪʒən/             决定               ← 第 22 行：I make a plan and decision too.
+30  understand      /ˌʌndɚstˈænd/          懂得；明白；理解         ← 第 23 行：I understand more when we work together,
+31  together        /təɡˈɛðɚ/              一起；共同            ← 第 23 行：I understand more when we work together,
+32  rest            /rˈɛst/                休息；剩余部分          ← 第 24 行：Then take a rest before we start anew.
+33  list            /lˈɪst/                清单；列表；列举         ← 第 25 行：I make a list of knowledge to explore,
+34  knowledge       /nˈɑlədʒ/              知识               ← 第 25 行：I make a list of knowledge to explore,
+35  focus           /fˈoʊkəs/              集中于；焦点           ← 第 26 行：I focus on the task in front of me.
+36  model           /mˈɑdəl/               模型；模范；模特         ← 第 27 行：A model helps me master a skill,
+37  master          /mˈæstɚ/               精通；掌握            ← 第 27 行：A model helps me master a skill,
+38  print           /prˈɪnt/               打印；印刷            ← 第 28 行：I print my work and review it carefully.
+39  review          /rˌivjˈu/              复习；评论            ← 第 28 行：I print my work and review it carefully.
+40  carefully       /kˈɛrfəli/             仔细地              ← 第 28 行：I print my work and review it carefully.
+
+【重点词组 · 28 条，全部为歌词连续原文】
+  like my lessons            喜欢我的课程             ← 第 01 行：I like my lessons; learning is easy,
+  learning is easy           学习很容易              ← 第 01 行：I like my lessons; learning is easy,
+  choose a course            选择一门课程             ← 第 02 行：I choose a course that feels just right.
+  control my time            管理我的时间             ← 第 03 行：I control my time and create a plan,
+  create a plan              制定计划               ← 第 03 行：I control my time and create a plan,
+  record new things          记录新事物              ← 第 04 行：I record new things with all my might.
+  continue on                继续向前               ← 第 05 行：I continue on; I develop each day,
+  develop each day           每天进步               ← 第 05 行：I continue on; I develop each day,
+  encourage me to try        鼓励我尝试              ← 第 06 行：My teachers encourage me to try.
+  underline new words        划出新单词              ← 第 08 行：I underline new words as they pass by.
+  A creative mind            有创造力的头脑            ← 第 09 行：A creative mind can easily see,
+  remind me                  提醒我；使我想起           ← 第 11 行：Pictures remind me what I have learned,
+  collect bright ideas       收集闪亮的想法            ← 第 12 行：I collect bright ideas, like flags unfurled.
+  connect each word          把每个单词联系起来          ← 第 13 行：I connect each word inside my diary,
+  inside my diary            在我的日记里             ← 第 13 行：I connect each word inside my diary,
+  a daily note               每日记录               ← 第 14 行：I write a daily note or two.
+  without thinking           不加思考地              ← 第 15 行：I never copy without thinking,
+  one small step             一小步                ← 第 17 行：My application starts with one small step,
+  An elementary task         一项基础任务             ← 第 18 行：An elementary task can help me work.
+  study with friends         和朋友一起学习            ← 第 20 行：I study with friends; no question should lurk.
+  Each experience            每一次经历              ← 第 21 行：Each experience helps me grow,
+  work together              一起合作               ← 第 23 行：I understand more when we work together,
+  take a rest                休息一下               ← 第 24 行：Then take a rest before we start anew.
+  make a list                列一份清单              ← 第 25 行：I make a list of knowledge to explore,
+  focus on the task          专注于任务              ← 第 26 行：I focus on the task in front of me.
+  master a skill             掌握一项技能             ← 第 27 行：A model helps me master a skill,
+  print my work              打印我的作品             ← 第 28 行：I print my work and review it carefully.
+  review it carefully        认真复习检查             ← 第 28 行：I print my work and review it carefully.
+
+【实唱说明】
+  docx 歌词与实唱一致。
+
+【最终复核】单词 40/40、重点词组 28/28 逐字出自歌词；非歌词内容 0 条。
+

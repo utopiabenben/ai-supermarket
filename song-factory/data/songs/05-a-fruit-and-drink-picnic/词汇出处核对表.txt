@@ -1,0 +1,76 @@
+﻿SONG 05  A Fruit and Drink Picnic · 水果与饮料野餐 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  grape           /ɡrˈeɪp/               葡萄               ← 第 01 行：An apple, a pear, a grape so sweet,
+02  pear            /pˈɛr/                 梨                ← 第 01 行：An apple, a pear, a grape so sweet,
+03  apple           /ˈæpəl/                苹果               ← 第 01 行：An apple, a pear, a grape so sweet,
+04  strawberry      /strˈɔbˌɛri/           草莓               ← 第 02 行：A strawberry makes a lovely treat.
+05  melon           /mˈɛlən/               甜瓜               ← 第 03 行：Banana, lemon, melon too,
+06  banana          /bənˈænə/              香蕉               ← 第 03 行：Banana, lemon, melon too,
+07  lemon           /lˈɛmən/               柠檬               ← 第 03 行：Banana, lemon, melon too,
+08  watermelon      /wˈɔtɚmˌɛlən/          西瓜               ← 第 04 行：Watermelon and pineapple—for me and you!
+09  pineapple       /pˈaɪnˌæpəl/           菠萝               ← 第 04 行：Watermelon and pineapple—for me and you!
+10  fruit           /frˈut/                水果               ← 第 05 行：Pick some fruit and wash it well,
+11  bakery          /bˈeɪkɚi/              面包店              ← 第 06 行：At the bakery, there's a happy smell.
+12  juice           /dʒˈus/                果汁               ← 第 07 行：Spread some jam, pour out the juice,
+13  jam             /dʒˈæm/                果酱               ← 第 07 行：Spread some jam, pour out the juice,
+14  tea             /tˈi/                  茶                ← 第 09 行：Would you like tea, warm in a cup?
+15  milk            /mˈɪlk/                牛奶               ← 第 10 行：Fresh milk is here, so drink it up.
+16  drink           /drˈɪŋk/               喝；饮料             ← 第 10 行：Fresh milk is here, so drink it up.
+17  menu            /mˈɛnju/               菜单               ← 第 11 行：Coffee is listed upon the menu,
+18  coffee          /kˈɑfi/                咖啡               ← 第 11 行：Coffee is listed upon the menu,
+19  eat             /ˈit/                  吃                ← 第 13 行：When we're hungry, it's time to eat,
+20  hungry          /hˈʌŋɡri/              饥饿的              ← 第 13 行：When we're hungry, it's time to eat,
+21  meal            /mˈil/                 一餐；饭             ← 第 14 行：We share a meal and take our seat.
+22  lunch           /lˈʌntʃ/               午餐               ← 第 15 行：At lunch we smile and pass the plate,
+23  snack           /snˈæk/                小吃；零食            ← 第 16 行：A little snack can help us wait.
+24  oil             /ˈɔɪl/                 油                ← 第 17 行：Add a little oil, a pinch of salt,
+25  salt            /sˈɔlt/                盐                ← 第 17 行：Add a little oil, a pinch of salt,
+26  soup            /sˈup/                 汤                ← 第 18 行：Mix the soup—that's not so hard.
+27  mix             /mˈɪks/                混合；搅拌            ← 第 18 行：Mix the soup—that's not so hard.
+28  pepper          /pˈɛpɚ/                胡椒粉；甜椒           ← 第 19 行：Pepper gives a special taste,
+29  fried           /frˈaɪd/               油煎的              ← 第 20 行：Heat the pan; make a fried egg with care.
+30  heat            /hˈit/                 热；加热             ← 第 20 行：Heat the pan; make a fried egg with care.
+31  onion           /ˈʌnjən/               洋葱               ← 第 21 行：An onion sizzles in the pan,
+32  roast           /rˈoʊst/               烧烤；烘焙            ← 第 22 行：Roast the seafood, if we can.
+33  seafood         /sˈifˌud/              海鲜               ← 第 22 行：Roast the seafood, if we can.
+34  sauce           /sˈɔs/                 酱汁               ← 第 23 行：Choose a sauce and make it right,
+35  dinner          /dˈɪnɚ/                晚餐               ← 第 24 行：Our dinner smells so good tonight!
+36  thirsty         /θˈɝsti/               口渴的              ← 第 25 行：If you're thirsty, drink some water,
+37  boil            /bˈɔɪl/                煮沸               ← 第 26 行：Boil it first, then share with others.
+38  supper          /sˈʌpɚ/                晚餐               ← 第 27 行：A yummy supper, warm and bright,
+39  satisfy         /sˈætəsfˌaɪ/           使满意              ← 第 28 行：Good food can satisfy us tonight!
+40  diet            /dˈaɪət/               饮食               ← 第 29 行：Choose a balanced diet every day.
+
+【重点词组 · 20 条，全部为歌词连续原文】
+  a pear                     一个梨                ← 第 01 行：An apple, a pear, a grape so sweet,
+  a grape so sweet           一串甜甜的葡萄            ← 第 01 行：An apple, a pear, a grape so sweet,
+  a lovely treat             美味的小点心             ← 第 02 行：A strawberry makes a lovely treat.
+  Pick some fruit            挑选一些水果             ← 第 05 行：Pick some fruit and wash it well,
+  wash it well               把它洗干净              ← 第 05 行：Pick some fruit and wash it well,
+  At the bakery              在面包店               ← 第 06 行：At the bakery, there's a happy smell.
+  Spread some jam            抹上一些果酱             ← 第 07 行：Spread some jam, pour out the juice,
+  pour out the juice         倒出果汁               ← 第 07 行：Spread some jam, pour out the juice,
+  warm in a cup              装在杯子里，温热的          ← 第 09 行：Would you like tea, warm in a cup?
+  listed upon the menu       列在菜单上              ← 第 11 行：Coffee is listed upon the menu,
+  share a meal               分享一餐               ← 第 14 行：We share a meal and take our seat.
+  pass the plate             传递餐盘               ← 第 15 行：At lunch we smile and pass the plate,
+  A little snack             一点小零食              ← 第 16 行：A little snack can help us wait.
+  a pinch of salt            一小撮盐               ← 第 17 行：Add a little oil, a pinch of salt,
+  Mix the soup               搅拌汤                ← 第 18 行：Mix the soup—that's not so hard.
+  Heat the pan               加热平底锅              ← 第 20 行：Heat the pan; make a fried egg with care.
+  Roast the seafood          烤海鲜                ← 第 22 行：Roast the seafood, if we can.
+  Choose a sauce             选择一种酱汁             ← 第 23 行：Choose a sauce and make it right,
+  Boil it first              先把它煮沸              ← 第 26 行：Boil it first, then share with others.
+  a balanced diet            均衡的饮食              ← 第 29 行：Choose a balanced diet every day.
+
+【实唱说明】
+  docx 歌词与实唱一致。
+
+【最终复核】单词 40/40、重点词组 20/20 逐字出自歌词；非歌词内容 0 条。
+

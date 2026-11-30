@@ -50,6 +50,13 @@ def unique_slug(base: str) -> str:
     return f"{slug}-{uuid.uuid4().hex[:6]}"
 
 
+def _badge_sort_key(badge: str | None) -> tuple:
+    if not badge:
+        return (9999, "")
+    m = re.search(r"(\d+)", badge)
+    return (int(m.group(1)) if m else 9999, badge)
+
+
 def list_songs() -> list[dict]:
     items = []
     for p in sorted(SONGS.iterdir()):
@@ -61,6 +68,8 @@ def list_songs() -> list[dict]:
         try:
             data = json.loads(meta_path.read_text(encoding="utf-8"))
             meta = data.get("meta") or {}
+            cover = meta.get("cover") or "assets/cover.png"
+            song = meta.get("song") or "assets/song.mp3"
             items.append(
                 {
                     "id": meta.get("id") or p.name,
@@ -68,12 +77,15 @@ def list_songs() -> list[dict]:
                     "titleZh": meta.get("titleZh"),
                     "badge": meta.get("badge"),
                     "url": f"/songs/{p.name}/",
+                    "coverUrl": f"/songs/{p.name}/{cover}",
+                    "audioUrl": f"/songs/{p.name}/{song}",
                     "createdAt": meta.get("createdAt"),
+                    "sourcePack": meta.get("sourcePack"),
                 }
             )
         except Exception:
             continue
-    items.sort(key=lambda x: x.get("createdAt") or "", reverse=True)
+    items.sort(key=lambda x: (_badge_sort_key(x.get("badge")), x.get("id") or ""))
     return items
 
 
@@ -118,6 +130,19 @@ def health():
 @app.get("/api/songs")
 def api_list_songs():
     return jsonify({"items": list_songs()})
+
+
+@app.get("/api/catalog")
+def api_catalog():
+    """Prefer static catalog-01-30.json; fall back to live list_songs()."""
+    path = SONGS / "catalog-01-30.json"
+    if path.exists():
+        try:
+            return jsonify(json.loads(path.read_text(encoding="utf-8")))
+        except Exception:
+            pass
+    items = list_songs()
+    return jsonify({"version": 1, "count": len(items), "items": items})
 
 
 @app.post("/api/songs")

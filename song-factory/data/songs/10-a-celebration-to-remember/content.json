@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "id": "10-a-celebration-to-remember",
+    "titleEn": "A Celebration to Remember",
+    "titleZh": "一场难忘的庆祝活动",
+    "badge": "SONG 10",
+    "titlePage": "A Celebration to Remember · 一场难忘的庆祝活动",
+    "cover": "assets/cover.jpg",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.222599+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "My friend, come join the party,",
+      "zh": "朋友，来参加这场聚会吧，",
+      "keys": []
+    },
+    {
+      "en": "We welcome everyone today.",
+      "zh": "今天我们欢迎每一个人。",
+      "keys": []
+    },
+    {
+      "en": "I invite you; your invitation says, \"Come and sing,\"",
+      "zh": "我邀请你来一起唱歌，你的邀请函上写着：“来唱歌吧！”",
+      "keys": []
+    },
+    {
+      "en": "A happy crowd is on its way.",
+      "zh": "快乐的人群正向这里走来。",
+      "keys": []
+    },
+    {
+      "en": "Our friendly voices fill the hall,",
+      "zh": "友好的歌声充满大厅，",
+      "keys": []
+    },
+    {
+      "en": "Friendship makes the day shine bright.",
+      "zh": "友谊让这一天闪闪发亮。",
+      "keys": []
+    },
+    {
+      "en": "Some friends are absent, that's okay,",
+      "zh": "有些朋友今天缺席了，也没关系，",
+      "keys": []
+    },
+    {
+      "en": "We'll send them smiles and warm delight.",
+      "zh": "我们送去微笑和温暖的祝福。",
+      "keys": []
+    },
+    {
+      "en": "We arrange the flowers by the door,",
+      "zh": "我们把鲜花摆放在门边，",
+      "keys": []
+    },
+    {
+      "en": "A balloon dances in the air.",
+      "zh": "一只气球在空中跳舞。",
+      "keys": []
+    },
+    {
+      "en": "The programme starts; we cheer out loud,",
+      "zh": "节目开始了，我们大声欢呼，",
+      "keys": []
+    },
+    {
+      "en": "The room is noisy everywhere.",
+      "zh": "整个房间热闹又喧哗。",
+      "keys": []
+    },
+    {
+      "en": "We celebrate; one firework lights the night,",
+      "zh": "我们燃放烟花来庆祝，点亮夜空，",
+      "keys": []
+    },
+    {
+      "en": "A congratulation for each friend, hooray!",
+      "zh": "为每一位朋友送上祝贺，万岁！",
+      "keys": []
+    },
+    {
+      "en": "A present makes the moment sweet,",
+      "zh": "一份礼物让这一刻更加甜蜜，",
+      "keys": []
+    },
+    {
+      "en": "This unforgettable day will stay.",
+      "zh": "这难忘的一天将留在记忆里。",
+      "keys": []
+    },
+    {
+      "en": "At the Olympic games we cheer,",
+      "zh": "在奥林匹克运动会上，我们欢呼，",
+      "keys": []
+    },
+    {
+      "en": "We join together, side by side.",
+      "zh": "我们肩并肩，一起加入其中。",
+      "keys": []
+    },
+    {
+      "en": "We participate with happy hearts,",
+      "zh": "我们带着快乐的心参与活动，",
+      "keys": []
+    },
+    {
+      "en": "And let our friendship be our guide.",
+      "zh": "让友谊成为我们的指引。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 8.14,
+      "end": 12.02
+    },
+    {
+      "start": 12.02,
+      "end": 17.26
+    },
+    {
+      "start": 17.26,
+      "end": 22.04
+    },
+    {
+      "start": 22.04,
+      "end": 25.7
+    },
+    {
+      "start": 25.7,
+      "end": 30.28
+    },
+    {
+      "start": 30.28,
+      "end": 35.25
+    },
+    {
+      "start": 35.25,
+      "end": 39.7
+    },
+    {
+      "start": 39.7,
+      "end": 44.69
+    },
+    {
+      "start": 44.69,
+      "end": 48.36
+    },
+    {
+      "start": 48.36,
+      "end": 53.22
+    },
+    {
+      "start": 53.22,
+      "end": 58.07
+    },
+    {
+      "start": 58.07,
+      "end": 61.74
+    },
+    {
+      "start": 61.74,
+      "end": 66.34
+    },
+    {
+      "start": 66.34,
+      "end": 71.1
+    },
+    {
+      "start": 71.1,
+      "end": 75.46
+    },
+    {
+      "start": 75.46,
+      "end": 97.96
+    },
+    {
+      "start": 97.96,
+      "end": 103.62
+    },
+    {
+      "start": 103.62,
+      "end": 107.64
+    },
+    {
+      "start": 107.64,
+      "end": 112.5
+    },
+    {
+      "start": 112.5,
+      "end": 116.5
+    }
+  ]
+}

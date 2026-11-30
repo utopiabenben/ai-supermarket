@@ -1,0 +1,58 @@
+﻿SONG 08  Adventure Along the Way · 一路上的旅行大冒险 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 27 词，全部逐字出自歌词】
+01  passport        /pˈæspˌɔrt/            护照               ← 第 01 行：Take your passport, pack your luggage tight,
+02  luggage         /lˈʌɡʌdʒ/              行李               ← 第 01 行：Take your passport, pack your luggage tight,
+03  journey         /dʒˈɝni/               旅行；行程            ← 第 02 行：Our journey starts in the morning light.
+04  travel          /trˈævʌl/              旅行               ← 第 03 行：We travel together, come what may,
+05  together        /təɡˈɛðɚ/              一起；共同            ← 第 03 行：We travel together, come what may,
+06  trip            /trˈɪp/                短途旅行             ← 第 04 行：A happy trip is on its way!
+07  visit           /vˈɪzɪt/               参观；拜访            ← 第 05 行：We visit a country far and wide,
+08  country         /kˈʌntri/              国家；乡村            ← 第 05 行：We visit a country far and wide,
+09  across          /ʌkrˈɔs/               穿过；在对面           ← 第 06 行：Across the hills, with friends beside.
+10  visitor         /vˈɪzɪtɝ/              访问者；参观者          ← 第 07 行：A foreign visitor waves hello,
+11  foreign         /fˈɔrʌn/               外国的              ← 第 07 行：A foreign visitor waves hello,
+12  along           /ʌlˈɔŋ/                沿着；向前            ← 第 08 行：Along the road, we watch things grow.
+13  guide           /ɡˈaɪd/                导游；指南            ← 第 09 行：Our guide has a map to show,
+14  map             /mˈæp/                 地图               ← 第 09 行：Our guide has a map to show,
+15  tourist         /tˈʊrʌst/              旅行者；观光者          ← 第 10 行：Every tourist follows where we go.
+16  passenger       /pˈæsʌndʒɝ/            乘客               ← 第 11 行：A passenger smiles upon the train,
+17  tour            /tˈʊr/                 旅行；游览            ← 第 12 行：We tour the town and back again.
+18  sight           /sˈaɪt/                视力；风景；看见         ← 第 13 行：What a lovely view, what a lovely sight,
+19  view            /vjˈu/                 景色；看法            ← 第 13 行：What a lovely view, what a lovely sight,
+20  landscape       /lˈændskˌeɪp/          风景；景色            ← 第 14 行：The landscape shines in golden light.
+21  beach           /bˈitʃ/                海滨；海滩            ← 第 15 行：We walk along the beach so blue,
+22  explore         /ɪksplˈɔr/             探险；探索            ← 第 16 行：And explore the world with you!
+23  countryside     /kˈʌntrisˌaɪd/         乡下；农村            ← 第 17 行：We camp in the countryside tonight,
+24  camp            /kˈæmp/                营地；露营            ← 第 17 行：We camp in the countryside tonight,
+25  climb           /klˈaɪm/               攀爬               ← 第 19 行：We climb a hill to greet the day,
+26  abroad          /ʌbrˈɔd/               在国外；到国外          ← 第 20 行：And dream of traveling abroad someday.
+27  hotel           /hoʊtˈɛl/              宾馆；酒店            ← 第 23 行：From hotel doors to ocean blue,
+
+【重点词组 · 15 条，全部为歌词连续原文】
+  pack your luggage          收拾行李               ← 第 01 行：Take your passport, pack your luggage tight,
+  Our journey starts         我们的旅程开始了           ← 第 02 行：Our journey starts in the morning light.
+  travel together            一起旅行               ← 第 03 行：We travel together, come what may,
+  A happy trip               一段快乐的旅行            ← 第 04 行：A happy trip is on its way!
+  visit a country            参观一个国家             ← 第 05 行：We visit a country far and wide,
+  Across the hills           穿过山丘               ← 第 06 行：Across the hills, with friends beside.
+  A foreign visitor          一位外国游客             ← 第 07 行：A foreign visitor waves hello,
+  Along the road             沿着道路               ← 第 08 行：Along the road, we watch things grow.
+  upon the train             在火车上               ← 第 11 行：A passenger smiles upon the train,
+  a lovely view              美丽的景色              ← 第 13 行：What a lovely view, what a lovely sight,
+  walk along the beach       沿着海滩漫步             ← 第 15 行：We walk along the beach so blue,
+  explore the world          探索世界               ← 第 16 行：And explore the world with you!
+  camp in the countryside    在乡间露营              ← 第 17 行：We camp in the countryside tonight,
+  traveling abroad           到国外旅行              ← 第 20 行：And dream of traveling abroad someday.
+  stories to share           可以分享的故事            ← 第 21 行：Every visitor has stories to share,
+
+【实唱说明】
+  docx 歌词与实唱一致。
+
+【最终复核】单词 27/27、重点词组 15/15 逐字出自歌词；非歌词内容 0 条。
+

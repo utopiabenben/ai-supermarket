@@ -1,0 +1,72 @@
+﻿SONG 14  Growing Every Day · 每天都在成长 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 38 词，全部逐字出自歌词】
+01  growing         /ɡrəʊɪŋ/               成长               ← 第 01 行：I am growing every day,
+02  new             /njuː/                 新的               ← 第 02 行：I learn new things along the way.
+03  learn           /lɜːn/                 学习；得知            ← 第 02 行：I learn new things along the way.
+04  along           /əˈlɒŋ/                沿着；向前            ← 第 02 行：I learn new things along the way.
+05  sometimes       /ˈsʌmtaɪmz/            有时               ← 第 03 行：Sometimes I fall, sometimes I try,
+06  fall            /fɔːl/                 跌倒               ← 第 03 行：Sometimes I fall, sometimes I try,
+07  try             /traɪ/                 尝试               ← 第 03 行：Sometimes I fall, sometimes I try,
+08  keep            /kiːp/                 守住               ← 第 04 行：I keep my dreams up in the sky.
+09  dreams          /driːmz/               梦想               ← 第 04 行：I keep my dreams up in the sky.
+10  grow            /ɡrəʊ/                 生长；种植；变得         ← 第 05 行：Step by step, I learn and grow,
+11  step            /step/                 一步               ← 第 05 行：Step by step, I learn and grow,
+12  know            /nəʊ/                  知道；认识；了解         ← 第 06 行：There is so much I can know.
+13  stronger        /ˈstrɒŋɡə(r)/          更强壮的             ← 第 07 行：A little stronger every day,
+14  find            /faɪnd/                找到               ← 第 08 行：I find my own and happy way.
+15  own             /əʊn/                  自己的              ← 第 08 行：I find my own and happy way.
+16  challenge       /ˈtʃælɪndʒ/            挑战(性)            ← 第 09 行：A challenge helps me become strong,
+17  helps           /helps/                帮助               ← 第 09 行：A challenge helps me become strong,
+18  become          /bɪˈkʌm/               成为               ← 第 09 行：A challenge helps me become strong,
+19  strong          /strɒŋ/                强壮的              ← 第 09 行：A challenge helps me become strong,
+20  mistakes        /mɪˈsteɪks/            错误               ← 第 10 行：I may make mistakes, but I move along.
+21  move            /muːv/                 前进               ← 第 10 行：I may make mistakes, but I move along.
+22  respect         /rɪˈspekt/             &                ← 第 11 行：I respect the people who help me,
+23  people          /ˈpiːpəl/              人们               ← 第 11 行：I respect the people who help me,
+24  help            /help/                 帮助               ← 第 11 行：I respect the people who help me,
+25  build           /bɪld/                 建造，搭建            ← 第 12 行：And build the person I want to be.
+26  person          /ˈpɜːsn/               人                ← 第 12 行：And build the person I want to be.
+27  want            /wɒnt/                 想要               ← 第 12 行：And build the person I want to be.
+28  childhood       /ˈtʃaɪldhʊd/           幼年时              ← 第 13 行：Childhood memories help me see,
+29  memories        /ˈmeməˌriz/            回忆               ← 第 13 行：Childhood memories help me see,
+30  hope            /həʊp/                 &n.希望 I hope you will get better soon.（2 ← 第 14 行：The hope and dreams inside of me.
+31  inside          /ˌɪnˈsaɪd/             在…里面             ← 第 14 行：The hope and dreams inside of me.
+32  young           /jʌŋ/                  年轻的              ← 第 15 行：I am young, with time to grow,
+33  brighter        /ˈbraɪtə(r)/           更明亮的             ← 第 16 行：A brighter future starts to show.
+34  future          /ˈfjuːtʃə(r)/          未来               ← 第 16 行：A brighter future starts to show.
+35  starts          /stɑːts/               开始               ← 第 16 行：A brighter future starts to show.
+36  show            /ʃəʊ/                  演出；节目            ← 第 16 行：A brighter future starts to show.
+37  courage         /ˈkʌrɪdʒ/              勇气               ← 第 19 行：With hope and courage every day,
+38  special         /ˈspeʃl/               特别的              ← 第 20 行：I grow in my own special way.
+
+【重点词组 · 18 条，全部为歌词连续原文】
+  learn new things           学习新事物              ← 第 02 行：I learn new things along the way.
+  growing every day          每天都在成长             ← 第 01 行：I am growing every day,
+  along the way              一路上                ← 第 02 行：I learn new things along the way.
+  Sometimes I fall           有时我会跌倒             ← 第 03 行：Sometimes I fall, sometimes I try,
+  keep my dreams             守住梦想               ← 第 04 行：I keep my dreams up in the sky.
+  Step by step               一步一步               ← 第 05 行：Step by step, I learn and grow,
+  I learn and grow           我学习、成长             ← 第 05 行：Step by step, I learn and grow,
+  A little stronger          更强一点               ← 第 07 行：A little stronger every day,
+  move along                 继续向前               ← 第 10 行：I may make mistakes, but I move along.
+  become strong              变得坚强               ← 第 09 行：A challenge helps me become strong,
+  A challenge helps me       挑战帮助我              ← 第 09 行：A challenge helps me become strong,
+  I may make mistakes        我也会犯错              ← 第 10 行：I may make mistakes, but I move along.
+  I respect the people       我尊重他人              ← 第 11 行：I respect the people who help me,
+  A brighter future          更光明的未来             ← 第 16 行：A brighter future starts to show.
+  Childhood memories         童年回忆               ← 第 13 行：Childhood memories help me see,
+  with time to grow          有时间成长              ← 第 15 行：I am young, with time to grow,
+  With hope and courage      带着希望与勇气            ← 第 19 行：With hope and courage every day,
+  in my own special way      用我独特的方式            ← 第 20 行：I grow in my own special way.
+
+【实唱说明】
+  docx 歌词与实唱逐句一致（Whisper 双模型复核）。
+
+【最终复核】单词 38/38、重点词组 18/18 逐字出自歌词；非歌词内容 0 条。
+

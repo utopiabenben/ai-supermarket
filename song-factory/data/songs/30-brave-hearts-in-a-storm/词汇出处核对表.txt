@@ -1,0 +1,78 @@
+﻿SONG 30  Brave Hearts in a Storm · 风雨中的勇敢之心 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  storm           /stɔːm/                暴风雨              ← 第 01 行：A storm is coming, the wind blows strong,
+02  wind            /wɪnd/                 风                ← 第 01 行：A storm is coming, the wind blows strong,
+03  blows           /bləʊz/                吹                ← 第 01 行：A storm is coming, the wind blows strong,
+04  strong          /strɒŋ/                强壮的；坚固的          ← 第 01 行：A storm is coming, the wind blows strong,
+05  rain            /reɪn/                 雨；下雨             ← 第 02 行：The rain falls hard all day long.
+06  falls           /fɔːlz/                落下               ← 第 02 行：The rain falls hard all day long.
+07  safe            /seɪf/                 安全的              ← 第 03 行：We stay together, safe and calm,
+08  calm            /kɑːm/                 镇静的；使平静          ← 第 03 行：We stay together, safe and calm,
+09  stay            /steɪ/                 保持               ← 第 03 行：We stay together, safe and calm,
+10  together        /təˈɡeðə(r)/           一起；共同            ← 第 03 行：We stay together, safe and calm,
+11  hand            /hænd/                 手；传递             ← 第 04 行：A helping hand can bring a balm.
+12  bring           /brɪŋ/                 带来               ← 第 04 行：A helping hand can bring a balm.
+13  balm            /bɑːm/                 抚慰               ← 第 04 行：A helping hand can bring a balm.
+14  danger          /ˈdeɪndʒə(r)/          危险               ← 第 05 行：If danger comes, we find a way,
+15  save            /seɪv/                 拯救；节约            ← 第 06 行：Prevent more harm and save the day.
+16  prevent         /prɪˈvent/             阻止；防止            ← 第 06 行：Prevent more harm and save the day.
+17  harm            /hɑːm/                 伤害；损害            ← 第 06 行：Prevent more harm and save the day.
+18  fire            /faɪə(r)/              火；火灾             ← 第 07 行：A flood may rise, a fire may start,
+19  flood           /flʌd/                 洪水；淹没            ← 第 07 行：A flood may rise, a fire may start,
+20  start           /stɑːt/                启动               ← 第 07 行：A flood may rise, a fire may start,
+21  courage         /ˈkʌrɪdʒ/              勇气               ← 第 08 行：But courage lives inside the heart.
+22  heart           /hɑːt/                 心；内心             ← 第 08 行：But courage lives inside the heart.
+23  brave           /breɪv/                勇敢的              ← 第 09 行：We help each other, brave and kind,
+24  help            /help/                 帮助               ← 第 09 行：We help each other, brave and kind,
+25  kind            /kaɪnd/                友善的              ← 第 09 行：We help each other, brave and kind,
+26  ever            /ˈevə(r)/              任何时候             ← 第 10 行：No one is ever left behind.
+27  left            /left/                 被落下              ← 第 10 行：No one is ever left behind.
+28  behind          /bɪˈhaɪnd/             落在后面             ← 第 10 行：No one is ever left behind.
+29  stand           /stænd/                挺立               ← 第 11 行：Through every storm, we stand as one,
+30  hope            /həʊp/                 &n.希望 I hope you will get better soon.（2 ← 第 12 行：With hope and care, the work gets done.
+31  care            /keə(r)/               关心               ← 第 12 行：With hope and care, the work gets done.
+32  work            /wɜːk/                 工作；运转            ← 第 12 行：With hope and care, the work gets done.
+33  gets            /ɡets/                 得以               ← 第 12 行：With hope and care, the work gets done.
+34  survive         /səˈvaɪv/              生存；存活            ← 第 13 行：When danger comes, we help survive,
+35  damage          /ˈdæmɪdʒ/              损害；破坏            ← 第 14 行：We stop the damage and keep hope alive.
+36  destroy         /dɪˈstrɔɪ/             破坏；毁坏            ← 第 15 行：A disaster may destroy a home,
+37  disaster        /dɪˈzɑːstə(r)/         灾难               ← 第 15 行：A disaster may destroy a home,
+38  helpful         /ˈhelpfl/              有帮助的             ← 第 16 行：But helpful hands rebuild what's gone.
+39  safety          /ˈseɪfti/              安全               ← 第 17 行：Safety matters, near and far,
+40  disappear       /ˌdɪsəˈpiə(r)/         消失               ← 第 18 行：No one should disappear from where we are.
+
+【重点词组 · 22 条，全部为歌词连续原文】
+  A storm is coming          暴风雨即将来临            ← 第 01 行：A storm is coming, the wind blows strong,
+  the wind blows strong      狂风呼啸               ← 第 01 行：A storm is coming, the wind blows strong,
+  The rain falls hard all day long 大雨整日不停             ← 第 02 行：The rain falls hard all day long.
+  We stay together, safe and calm 我们守在一起，安全又平静       ← 第 03 行：We stay together, safe and calm,
+  A helping hand can bring a balm 援手带来安慰             ← 第 04 行：A helping hand can bring a balm.
+  find a way                 找到办法               ← 第 05 行：If danger comes, we find a way,
+  Prevent more harm          防止更多伤害             ← 第 06 行：Prevent more harm and save the day.
+  save the day               化险为夷               ← 第 06 行：Prevent more harm and save the day.
+  If danger comes            如果危险来临             ← 第 05 行：If danger comes, we find a way,
+  A flood may rise, a fire may start 洪水可能上涨，火灾可能发生      ← 第 07 行：A flood may rise, a fire may start,
+  But courage lives inside the heart 勇气住在心里             ← 第 08 行：But courage lives inside the heart.
+  help each other            互相帮助               ← 第 09 行：We help each other, brave and kind,
+  We help each other, brave and kind 我们勇敢善良、彼此帮助        ← 第 09 行：We help each other, brave and kind,
+  No one is ever left behind 不让任何人掉队            ← 第 10 行：No one is ever left behind.
+  Through every storm, we stand as one 风雨中我们并肩            ← 第 11 行：Through every storm, we stand as one,
+  With hope and care, the work gets done 带着希望与关怀把事做成        ← 第 12 行：With hope and care, the work gets done.
+  we help survive            我们帮大家平安            ← 第 13 行：When danger comes, we help survive,
+  We stop the damage and keep hope alive 阻止损害，守住希望          ← 第 14 行：We stop the damage and keep hope alive.
+  A disaster may destroy a home 灾难可能毁了家园           ← 第 15 行：A disaster may destroy a home,
+  But helpful hands rebuild what's gone 热心的手重建失去的          ← 第 16 行：But helpful hands rebuild what's gone.
+  Safety matters, near and far 安全最重要，无论远近         ← 第 17 行：Safety matters, near and far,
+  No one should disappear from where we are 谁都不该被遗忘            ← 第 18 行：No one should disappear from where we are.
+
+【实唱说明】
+  18 行全部实唱；53–69 秒为间奏，Verse 3 从 69 秒继续。
+
+【最终复核】单词 40/40、重点词组 22/22 逐字出自歌词；非歌词内容 0 条。
+

@@ -124,12 +124,16 @@ export async function loginWithWeChat(): Promise<{
     })
   })
 
-  const bff = bffBase()
-  if (bff) {
+  const endpoints = [
+    bffBase() ? `${bffBase()}/auth/wechat` : '',
+    `${apiBase()}/auth/wechat`,
+  ].filter(Boolean)
+
+  for (const url of endpoints) {
     try {
       const exchanged = await new Promise<PlatformLoginResult>((resolve, reject) => {
         uni.request({
-          url: `${bff}/auth/wechat`,
+          url,
           method: 'POST',
           header: { 'content-type': 'application/json' },
           data: { code: jsCode, tenantSlug: tenantSlug() },
@@ -155,7 +159,7 @@ export async function loginWithWeChat(): Promise<{
       })
       return { mode: 'wechat', jsCode, result: exchanged }
     } catch {
-      // fall through to password for local/dev
+      // try next endpoint
     }
   }
 

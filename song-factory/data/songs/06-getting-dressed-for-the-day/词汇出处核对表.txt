@@ -1,0 +1,55 @@
+﻿SONG 06  Getting Dressed for the Day · 穿衣打扮的一天 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 26 词，全部逐字出自歌词】
+01  shirt           /ʃˈɝt/                 衬衫               ← 第 02 行：A shirt and trousers are waiting there.
+02  trousers        /trˈaʊzɝz/             长裤               ← 第 02 行：A shirt and trousers are waiting there.
+03  blouse          /blˈaʊs/               女式衬衫             ← 第 03 行：A skirt, a blouse, a pretty dress,
+04  skirt           /skˈɝt/                女裙               ← 第 03 行：A skirt, a blouse, a pretty dress,
+05  dress           /drˈɛs/                连衣裙；穿衣服          ← 第 03 行：A skirt, a blouse, a pretty dress,
+06  clothes         /klˈoʊðz/              衣服               ← 第 04 行：Choose your clothes and get dressed!
+07  uniform         /jˈunʌfˌɔrm/           制服               ← 第 05 行：My uniform is clean and bright,
+08  clean           /klˈin/                干净、打扫            ← 第 05 行：My uniform is clean and bright,
+09  sweater         /swˈɛtɝ/               毛衣               ← 第 07 行：A sweater keeps me warm today,
+10  jacket          /dʒˈækʌt/              夹克衫              ← 第 08 行：My jacket comes along the way.
+11  along           /ʌlˈɔŋ/                沿着；向前            ← 第 08 行：My jacket comes along the way.
+12  hat             /hˈæt/                 有檐帽子             ← 第 09 行：Put on your hat before you go,
+13  cap             /kˈæp/                 鸭舌帽；瓶盖           ← 第 10 行：A cap can shade you from the sun's warm glow.
+14  scarf           /skˈɑrf/               围巾；领巾            ← 第 11 行：Wrap a scarf around your neck,
+15  coat            /kˈoʊt/                外套；大衣            ← 第 12 行：One warm coat is what you get!
+16  sock            /sˈɑk/                 短袜               ← 第 13 行：One sock here and one sock there,
+17  stocking        /stˈɑkɪŋ/              长筒袜              ← 第 14 行：A stocking keeps one leg warm with care.
+18  glove           /ɡlˈʌv/                手套               ← 第 15 行：Put on a glove, then find its pair,
+19  fashion         /fˈæʃʌn/               时尚；流行            ← 第 16 行：Winter fashion everywhere!
+20  shoe            /ʃˈu/                  鞋子               ← 第 17 行：Slip on each shoe before you go.
+21  jeans           /dʒˈinz/               牛仔裤              ← 第 18 行：My jeans and T-shirt feel just right,
+22  silk            /sˈɪlk/                丝绸               ← 第 19 行：A silk blouse shines in the light.
+23  suit            /sˈut/                 适合；一套衣服          ← 第 20 行：This suit may suit you, too,
+24  pin             /pˈɪn/                 别针；别住            ← 第 22 行：A pocket holds a note or pin,
+25  pocket          /pˈɑkʌt/               口袋               ← 第 22 行：A pocket holds a note or pin,
+26  tie             /tˈaɪ/                 领带；系             ← 第 24 行：Choose a tie, then make it neat,
+
+【重点词组 · 13 条，全部为歌词连续原文】
+  Open the closet            打开衣柜               ← 第 01 行：Open the closet, what shall we wear?
+  what shall we wear?        我们该穿什么？            ← 第 01 行：Open the closet, what shall we wear?
+  a pretty dress             一件漂亮的连衣裙           ← 第 03 行：A skirt, a blouse, a pretty dress,
+  get dressed                穿好衣服               ← 第 04 行：Choose your clothes and get dressed!
+  Put on your hat            戴上你的帽子             ← 第 09 行：Put on your hat before you go,
+  Wrap a scarf around your neck 把围巾围在脖子上           ← 第 11 行：Wrap a scarf around your neck,
+  One sock here and one sock there 这里一只袜子，那里一只袜子      ← 第 13 行：One sock here and one sock there,
+  find its pair              找到它的另一只            ← 第 15 行：Put on a glove, then find its pair,
+  Winter fashion             冬日时尚               ← 第 16 行：Winter fashion everywhere!
+  feel just right            感觉正合适              ← 第 18 行：My jeans and T-shirt feel just right,
+  Pick a style               选择一种风格             ← 第 21 行：Pick a style that feels like you!
+  A pocket holds             口袋里装着              ← 第 22 行：A pocket holds a note or pin,
+  make it neat               把它整理整齐             ← 第 24 行：Choose a tie, then make it neat,
+
+【实唱说明】
+  docx 歌词与实唱一致。
+
+【最终复核】单词 26/26、重点词组 13/13 逐字出自歌词；非歌词内容 0 条。
+

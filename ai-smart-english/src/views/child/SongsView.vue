@@ -31,19 +31,33 @@ onMounted(async () => {
         <br />
         请先启动歌曲工厂服务（<code>song-factory/./start.sh</code>），家长端也可进入「歌曲工厂」管理。
       </p>
-      <div v-else class="song-grid">
-        <button
-          v-for="it in items"
-          :key="it.id"
-          type="button"
-          class="song-card"
-          @click="router.push(`/child/songs/${it.id}`)"
-        >
-          <strong>{{ it.titleEn || it.id }}</strong>
-          <span>{{ it.titleZh || '点击开始跟唱' }}</span>
-        </button>
-        <p v-if="!items.length" class="tiny-note">还没有歌曲，让家长在「歌曲工厂」新建吧。</p>
-      </div>
+      <template v-else>
+        <p class="tiny-note" style="margin-bottom: 12px">
+          共 {{ items.length }} 首（含 songs-01-30 上架曲目）
+        </p>
+        <div class="song-grid">
+          <button
+            v-for="it in items"
+            :key="it.id"
+            type="button"
+            class="song-card"
+            @click="router.push(`/child/songs/${it.id}`)"
+          >
+            <img
+              v-if="it.coverUrl"
+              class="cover"
+              :src="`/sf${it.coverUrl}`"
+              :alt="it.titleEn || it.id"
+            />
+            <div class="meta">
+              <em v-if="it.badge">{{ it.badge }}</em>
+              <strong>{{ it.titleEn || it.id }}</strong>
+              <span>{{ it.titleZh || '点击开始跟唱' }}</span>
+            </div>
+          </button>
+          <p v-if="!items.length" class="tiny-note">还没有歌曲，让家长在「歌曲工厂」新建吧。</p>
+        </div>
+      </template>
     </section>
   </AppShell>
 </template>
@@ -59,13 +73,32 @@ onMounted(async () => {
   border: 1px solid #e6edf8;
   background: linear-gradient(180deg, #fff, #f7faff);
   border-radius: 16px;
-  padding: 16px;
+  padding: 12px;
   cursor: pointer;
   display: grid;
-  gap: 6px;
+  grid-template-columns: 72px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+.song-card .cover {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #eef3fb;
+}
+.song-card .meta {
+  display: grid;
+  gap: 4px;
+}
+.song-card em {
+  font-style: normal;
+  font-size: 11px;
+  color: #3478f6;
+  font-weight: 600;
 }
 .song-card strong {
-  font-size: 16px;
+  font-size: 15px;
   color: #1f2a44;
 }
 .song-card span {

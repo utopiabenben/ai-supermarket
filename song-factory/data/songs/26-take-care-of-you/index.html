@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Take Care of You · 照顾好自己</title>
+<style>
+  :root{
+    --blue:#1B96D5; --yellow:#FCC80D; --red:#DF3A26;
+    --ink:#2B3138; --muted:#7A848D; --line:#EDE3D3;
+    --cream:#FFFBF3; --card:#FFFFFF;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:36px 18px 72px;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    line-height:1.7;
+  }
+  .wrap{max-width:920px;margin:0 auto}
+  header.top{text-align:center;margin-bottom:26px}
+  .badge{
+    display:inline-block;background:var(--yellow);color:#5A4400;
+    font-size:13px;font-weight:700;letter-spacing:.08em;
+    padding:5px 14px;border-radius:999px;margin-bottom:14px;
+  }
+  h1{margin:0;font-size:38px;line-height:1.25;letter-spacing:-.5px}
+  h1 span{color:var(--blue)}
+  .sub{margin:8px 0 0;font-size:19px;color:var(--red);font-weight:600}
+  .tagline{margin:6px 0 0;font-size:14px;color:var(--muted)}
+
+  .hero{
+    position:relative;margin:0 0 14px;border-radius:22px;overflow:hidden;
+    box-shadow:0 14px 40px rgba(90,70,40,.14);background:#F6E9D6;
+  }
+  .hero img{display:block;width:100%;height:auto}
+  .hero::after{
+    content:"";position:absolute;left:0;right:0;bottom:0;height:110px;
+    background:linear-gradient(to top,rgba(60,45,30,.28),transparent);pointer-events:none;
+  }
+  .audio-meta{
+    position:absolute;right:96px;bottom:26px;z-index:2;
+    background:rgba(255,255,255,.94);border-radius:999px;
+    padding:8px 16px;box-shadow:0 4px 14px rgba(0,0,0,.14);
+    display:flex;align-items:center;gap:10px;font-size:13px;color:#3A4148;
+  }
+  .audio-meta .tt{font-weight:700;white-space:nowrap}
+  .audio-meta .tm{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .audio-btn{
+    position:absolute;right:20px;bottom:20px;z-index:3;
+    width:64px;height:64px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--red);color:#fff;
+    box-shadow:0 8px 22px rgba(223,58,38,.42);
+    display:flex;align-items:center;justify-content:center;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+  .audio-btn:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 12px 28px rgba(223,58,38,.5)}
+  .audio-btn:active{transform:scale(.96)}
+  .audio-btn:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+  .audio-btn svg{width:26px;height:26px;fill:currentColor}
+  .audio-btn .ico-pause{display:none}
+  .audio-btn.playing .ico-play{display:none}
+  .audio-btn.playing .ico-pause{display:block}
+  .audio-btn.playing{background:var(--blue);box-shadow:0 8px 22px rgba(27,150,213,.42)}
+  .progress{position:absolute;left:0;bottom:0;height:5px;width:100%;background:rgba(255,255,255,.35);z-index:4}
+  .progress i{display:block;height:100%;width:0;background:var(--yellow);transition:width .2s linear}
+
+  section{
+    background:var(--card);border:1px solid var(--line);border-radius:20px;
+    padding:26px 30px;margin-bottom:20px;box-shadow:0 5px 18px rgba(90,70,40,.05);
+  }
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin:0 0 18px}
+  .sec-head .num{
+    background:var(--blue);color:#fff;font-size:13px;font-weight:700;
+    border-radius:9px;padding:3px 10px;white-space:nowrap;
+  }
+  .sec-head h2{margin:0;font-size:23px}
+  .sec-head .cn{color:var(--muted);font-size:15px}
+  .lyrics{display:grid;grid-template-columns:1fr 1fr;gap:6px 26px}
+  .line{padding:7px 0;border-bottom:1px dashed #F1EDE6}
+  .line:last-child,.line:nth-last-child(2){border-bottom:none}
+  .en{font-size:16px;font-weight:500;color:#24303B}
+  .en .w{color:var(--red);font-weight:700}
+  .zh{font-size:14px;color:#6B747C;margin-top:1px}
+  .gist{
+    margin-top:16px;background:#FFF8E6;border-left:4px solid var(--yellow);
+    border-radius:0 10px 10px 0;padding:10px 14px;font-size:14px;color:#6B5A2E;
+  }
+  .gist b{color:#8A6A00}
+
+  .phrases{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px}
+  .ph{
+    display:flex;align-items:baseline;gap:10px;padding:9px 12px;
+    background:#F7FBFE;border-radius:10px;border:1px solid #E6F1F9;
+  }
+  .ph .p-en{font-weight:700;color:var(--blue);font-size:15px;min-width:0}
+  .ph .p-zh{color:#5C666F;font-size:14px;margin-left:auto;white-space:nowrap}
+  .ph-group{grid-column:1/-1;font-size:13px;font-weight:700;color:var(--red);
+    letter-spacing:.05em;margin-top:10px;padding-left:2px}
+  .ph-group:first-child{margin-top:0}
+
+  details.bank{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 26px}
+  details.bank summary{cursor:pointer;font-size:17px;font-weight:700;color:var(--blue);outline:none}
+  .bank-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px 14px;margin-top:16px}
+  .bank-grid div{font-size:13.5px;padding:5px 8px;background:#FAF7F1;border-radius:8px}
+  .bank-grid b{color:var(--ink);font-weight:600}
+  .bank-grid span{color:var(--muted)}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:26px}
+
+  @media(max-width:680px){
+    body{padding:22px 12px 48px}
+    h1{font-size:28px}
+    .lyrics,.phrases{grid-template-columns:1fr}
+    .ph-group{grid-column:1}
+    .bank-grid{grid-template-columns:repeat(2,1fr)}
+    section{padding:20px 18px}
+    .audio-meta{right:88px;bottom:22px;padding:6px 10px;font-size:12px}
+    .audio-btn{width:56px;height:56px;right:16px;bottom:16px}
+    .lyric-bar{padding:12px 14px;margin-bottom:16px}
+    .lo-en{font-size:17px}
+    .lo-zh{font-size:12.5px}
+    .read-btn{height:34px;padding:0 12px;font-size:12px}
+    .bank-grid{grid-template-columns:repeat(2,1fr)}
+  }
+
+  /* 配图下方的逐句字幕条：不遮挡图片 */
+  .lyric-bar{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:14px 20px 16px;margin:0 0 22px;box-shadow:0 5px 18px rgba(90,70,40,.06);
+  }
+  .lb-top{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:7px}
+  .lo-mode{background:var(--yellow);color:#5A4400;border-radius:999px;padding:2px 9px;font-weight:700}
+  .lo-idx{margin-right:auto;font-variant-numeric:tabular-nums}
+  .lo-en{font-size:21px;font-weight:700;color:#24303B;line-height:1.35}
+  .lo-zh{font-size:14px;color:#6B747C;margin-top:2px}
+  .lo-track{height:4px;background:#EFE9DF;border-radius:99px;margin-top:11px;overflow:hidden}
+  .lo-track i{display:block;height:100%;width:0;background:var(--red);border-radius:99px;transition:width .25s linear}
+  .cal{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+  .cal b{color:var(--blue);font-weight:700;font-variant-numeric:tabular-nums;min-width:72px;text-align:center}
+  .cal-btn{
+    width:24px;height:24px;border:1px solid var(--line);background:#FAF7F1;color:var(--ink);
+    border-radius:8px;cursor:pointer;font-size:15px;line-height:1;padding:0;font-weight:700;
+  }
+  .cal-btn:hover{background:#FFF1CC;border-color:var(--yellow)}
+  .cal-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+  .read-btn{
+    border:none;border-radius:999px;height:34px;padding:0 14px;font-size:13px;font-weight:700;
+    cursor:pointer;background:var(--blue);color:#fff;
+    display:inline-flex;align-items:center;gap:7px;box-shadow:0 5px 14px rgba(27,150,213,.28);
+    transition:filter .18s ease, background .18s ease;
+  }
+  .read-btn:hover{filter:brightness(1.07)}
+  .read-btn:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+  .read-btn svg{width:16px;height:16px;fill:currentColor}
+  .read-btn.active{background:var(--red);box-shadow:0 5px 14px rgba(223,58,38,.34)}
+  .line{cursor:pointer;transition:background .18s ease}
+  .line:hover{background:#FFF8E6}
+  .line.cur{background:#FFF3D6;border-radius:10px;box-shadow:inset 3px 0 0 var(--red)}
+  .line.cur .en{color:var(--red)}
+  .bank-grid{grid-template-columns:repeat(3,1fr)}
+  .bank-grid div{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+  .bank-grid i{font-style:normal;color:var(--blue);font-size:12.5px}
+  @media print{
+    body{background:#fff}
+    .audio-meta,.audio-btn,.read-btn,.cal,.progress{display:none}
+    section,details.bank{box-shadow:none;break-inside:avoid}
+    details.bank{display:block}
+    details.bank .bank-grid{display:grid}
+  }
+  /* ===== 歌曲填空（UK-FILL-CSS:START） ===== */
+  .fill-head{flex-wrap:wrap}
+  .fill-phrases{grid-template-columns:1fr;gap:6px}
+  .fill-phrases .ph{align-items:flex-start;padding:8px 12px}
+  .fill-phrases .p-en{flex:1 1 56%;white-space:normal;line-height:2;color:var(--blue)}
+  .fill-phrases .p-zh{flex:0 1 40%;white-space:normal;margin-left:12px;text-align:right;line-height:1.75}
+  .blank{color:var(--blue);margin:0 3px;white-space:nowrap}
+  .print-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+  .print-area{display:none}
+  @media(max-width:680px){
+    .fill-phrases .p-zh{flex-basis:100%;text-align:left;margin-left:0}
+  }
+  @media print{
+    @page{margin:16mm 14mm}
+    body.printing{background:#fff;padding:0}
+    body.printing .wrap{display:none}
+    body.printing .print-area{display:block;color:#111;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif}
+    .pr-head{text-align:center;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid #222}
+    .pr-title{font-size:22px;font-weight:700}
+    .pr-sub{font-size:12px;color:#444;margin-top:4px}
+    .pr-meta{font-size:13px;margin-top:12px;text-align:left}
+    .pr-line{padding:7px 0;border-bottom:1px dashed #CCC;break-inside:avoid}
+    .pr-en{font-size:15px;font-weight:600;line-height:1.95}
+    .pr-zh{font-size:12.5px;color:#333;margin-top:2px}
+    .pr-line .blank{color:#111}
+  }
+  /* ===== 歌曲填空（UK-FILL-CSS:END） ===== */
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="badge">SONG 26</div>
+    <h1>Take Care of <span>You</span></h1>
+    <p class="sub">照顾好自己</p>
+    <p class="tagline">听一听 · 读一读 · 一起唱</p>
+  </header>
+
+  <figure class="hero">
+    <img src="assets/cover.png" alt="一大家人在洒满阳光的客厅里开心团聚、挥手欢笑">
+    <div class="audio-meta">
+      <span class="tt">听歌曲</span>
+      <span class="tm" id="timeLabel">0:00 / 1:57</span>
+    </div>
+    <button class="audio-btn" id="playBtn" aria-label="播放歌曲" title="播放 / 暂停歌曲">
+      <svg class="ico-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.1-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24"><path d="M7 4.5h3.4v15H7zm6.6 0H17v15h-3.4z"/></svg>
+    </button>
+    <div class="progress"><i id="progressBar"></i></div>
+    <audio id="song" preload="metadata" src="assets/song.mp3"></audio>
+  </figure>
+
+  <div class="lyric-bar" id="lyricBar">
+    <div class="lb-top">
+      <span class="lo-mode" id="loMode">跟曲字幕</span>
+      <span>当前歌词</span>
+      <span class="lo-idx" id="loIdx">1 / 20</span>
+      <button class="read-btn" id="readBtn" aria-label="逐句自动朗读歌词" title="自动依次朗读每一句英文歌词">
+        <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2-3.7v7.4a4.5 4.5 0 0 0 2-3.7z"/></svg>
+        <span class="rb-text">逐句朗读</span>
+      </button>
+    </div>
+    <div class="lo-en" id="loEn">A healthy day begins with care,</div>
+    <div class="lo-zh" id="loZh">健康的一天从关爱开始，</div>
+    <div class="lo-track"><i id="loTrack"></i></div>
+  </div>
+
+  <section>
+<div class="sec-head"><span class="num">Verse 1</span><h2>A Healthy Day</h2><span class="cn">健康的一天</span></div>
+<div class="lyrics">
+<div class="line"><div class="en">&nbsp;A <span class="w">healthy</span> day <span class="w">begins</span> with <span class="w">care</span>,</div><div class="zh">&nbsp;健康的一天从关爱开始，</div></div>
+<div class="line"><div class="en">&nbsp;Good <span class="w">food</span> and water everywhere.</div><div class="zh">&nbsp;身边有好食物，也要喝足水。</div></div>
+<div class="line"><div class="en">&nbsp;Take a <span class="w">breath</span> and <span class="w">rest</span> a while,</div><div class="zh">&nbsp;深呼吸，再休息一会儿，</div></div>
+<div class="line"><div class="en">&nbsp;A happy <span class="w">heart</span> can <span class="w">bring</span> a <span class="w">smile</span>.</div><div class="zh">&nbsp;快乐的心会带来笑容。</div></div>
+</div>
+</section>
+<section>
+<div class="sec-head"><span class="num">Verse 2</span><h2>When Illness Comes</h2><span class="cn">生病的时候</span></div>
+<div class="lyrics">
+<div class="line"><div class="en">&nbsp;If <span class="w">illness</span> comes and you feel <span class="w">weak</span>,</div><div class="zh">&nbsp;如果疾病来临，让你感到虚弱，</div></div>
+<div class="line"><div class="en">&nbsp;<span class="w">Tell</span> someone and <span class="w">help</span> you <span class="w">seek</span>.</div><div class="zh">&nbsp;告诉身边的人，一起寻找帮助。</div></div>
+<div class="line"><div class="en">&nbsp;At the <span class="w">clinic</span> or <span class="w">hospital</span> <span class="w">door</span>,</div><div class="zh">&nbsp;走进诊所或医院的大门，</div></div>
+<div class="line"><div class="en">&nbsp;A <span class="w">doctor</span> <span class="w">checks</span> and helps <span class="w">once</span> more.</div><div class="zh">&nbsp;医生检查身体，再次给予帮助。</div></div>
+</div>
+</section>
+<section>
+<div class="sec-head"><span class="num">Chorus</span><h2>Taking Care Begins with You</h2><span class="cn">从照顾自己开始</span></div>
+<div class="lyrics">
+<div class="line"><div class="en">&nbsp;Take <span class="w">medicine</span> as <span class="w">advised</span>,</div><div class="zh">&nbsp;按照建议服用药物，</div></div>
+<div class="line"><div class="en">&nbsp;Keep your <span class="w">body</span> <span class="w">strong</span> and <span class="w">wise</span>.</div><div class="zh">&nbsp;让身体保持健康与活力。</div></div>
+<div class="line"><div class="en">&nbsp;<span class="w">Rest</span>, <span class="w">recover</span>, <span class="w">start</span> <span class="w">anew</span>,</div><div class="zh">&nbsp;休息、恢复，再重新出发，</div></div>
+<div class="line"><div class="en">&nbsp;<span class="w">Taking</span> <span class="w">care</span> <span class="w">begins</span> with you.</div><div class="zh">&nbsp;照顾好自己，从你开始做起。</div></div>
+</div>
+</section>
+<section>
+<div class="sec-head"><span class="num">Verse 3</span><h2>Doctors and Check-ups</h2><span class="cn">医生与检查</span></div>
+<div class="lyrics">
+<div class="line"><div class="en">&nbsp;<span class="w">Health</span> is <span class="w">precious</span>, every day,</div><div class="zh">&nbsp;健康珍贵，每一天都要珍惜，</div></div>
+<div class="line"><div class="en">&nbsp;A <span class="w">patient</span> may need <span class="w">help</span> <span class="w">along</span> the way.</div><div class="zh">&nbsp;病人可能需要一路上的照料。</div></div>
+<div class="line"><div class="en">&nbsp;A <span class="w">medical</span> team will <span class="w">examine</span>,</div><div class="zh">&nbsp;医疗团队会进行检查，</div></div>
+<div class="line"><div class="en">&nbsp;An <span class="w">operation</span> may <span class="w">help</span> them <span class="w">regain</span>.</div><div class="zh">&nbsp;手术也许帮助他们恢复健康。</div></div>
+</div>
+</section>
+<section>
+<div class="sec-head"><span class="num">Verse 4</span><h2>Medicine Safety</h2><span class="cn">安全用药</span></div>
+<div class="lyrics">
+<div class="line"><div class="en">&nbsp;A <span class="w">pill</span> is not a <span class="w">toy</span> to play,</div><div class="zh">&nbsp;药片不是玩具，不能随意玩耍，</div></div>
+<div class="line"><div class="en">&nbsp;Ask an adult what is safe each day.</div><div class="zh">&nbsp;每天都要询问大人怎样才安全。</div></div>
+<div class="line"><div class="en">&nbsp;Stay <span class="w">fit</span> with <span class="w">care</span> and <span class="w">rest</span>,</div><div class="zh">&nbsp;认真照顾自己，保持健康，</div></div>
+<div class="line"><div class="en">&nbsp;A <span class="w">healthy</span> life is truly best.</div><div class="zh">&nbsp;健康的生活才是最好的礼物。</div></div>
+</div>
+</section>
+<details class="bank" open>
+    <summary>本首词汇 · Word Bank（40 词 · 全部出自本首歌词 · 英式音标 · 点击可发音）</summary>
+    <div class="bank-grid" id="bank"></div>
+  </details>
+
+  <section>
+    <div class="sec-head"><span class="num">Phrases</span><h2>重点词组</h2><span class="cn">中英对照 · 点击可发音</span></div>
+    <div class="phrases" id="phrases"></div>
+  </section>
+    <!-- UK-FILL:START -->
+  <section id="fillSection">
+    <div class="sec-head fill-head"><span class="num">Fill in</span><h2>歌曲填空</h2><span class="cn">空缺处均为「本首词汇」里的单词 · 点击每行可听原句</span></div>
+    <div class="phrases fill-phrases" id="fillLyrics"></div>
+    <div class="print-actions">
+      <button class="read-btn" id="printFillBtn" type="button" title="打印带空格的填空练习纸">打印填空歌词</button>
+      <button class="read-btn" id="printLyricsBtn" type="button" title="打印完整中英对照歌词">打印完整歌词</button>
+    </div>
+  </section>
+  <!-- UK-FILL:END -->
+<footer>红色加粗为歌词中的目标词 · 右下角播放歌曲，左下角逐句朗读 · 点击任意歌词行可跳到该句；逐句朗读开启后点歌词只朗读，再点一次按钮退出</footer>
+</div>
+
+<!-- UK-FILL-PRINT:START -->
+<div id="printArea" class="print-area"></div>
+<!-- UK-FILL-PRINT:END -->
+<script>
+const phraseGroups = [
+  ["Verse 1 · 健康的一天", [
+    ["A healthy day","健康的一天"],
+    ["Take a breath","深呼吸"],
+    ["rest a while","休息一会儿"],
+    ["begins with care","从细心照顾开始"],
+    ["Good food and water everywhere","处处都有好食物和水"],
+    ["A happy heart can bring a smile","快乐的心带来笑容"]
+  ]],
+  ["Chorus · 从照顾自己开始", [
+    ["Take medicine","服药"],
+    ["as advised","按医嘱"],
+    ["Keep your body strong and wise","让身体强壮又健康"],
+    ["Rest, recover, start anew","休息、康复、重新开始"],
+    ["Taking care begins with you","照顾好自己从你开始"]
+  ]],
+  ["Verse 2 · 生病的时候", [
+    ["If illness comes","如果生病了"],
+    ["you feel weak","你觉得没力气"],
+    ["Tell someone","告诉大人"],
+    ["At the clinic or hospital door","在诊所或医院门口"],
+    ["A doctor checks","医生做检查"]
+  ]],
+  ["Verse 3 · 医生与检查", [
+    ["Health is precious","健康很珍贵"],
+    ["A patient may need help","病人可能需要帮助"],
+    ["A medical team will examine","医疗团队会仔细检查"],
+    ["An operation may help them regain","手术可能帮他们恢复"]
+  ]],
+  ["Verse 4 · 安全用药", [
+    ["A pill is not a toy to play","药片不是玩具"],
+    ["Ask an adult","问问大人"],
+    ["Stay fit with care and rest","照顾好自己、好好休息"],
+    ["A healthy life is truly best","健康的生活最珍贵"]
+  ]]
+];;
+const bank = [
+  ["healthy", "/ˈhelθi/", "健康的"],
+  ["begins", "/bɪˈɡɪnz/", "开始"],
+  ["care", "/keə(r)/", "关心"],
+  ["food", "/fuːd/", "食物"],
+  ["breath", "/breθ/", "呼吸；气息"],
+  ["rest", "/rest/", "休息；剩余部分"],
+  ["heart", "/hɑːt/", "心；内心"],
+  ["bring", "/brɪŋ/", "带来"],
+  ["smile", "/smaɪl/", "微笑"],
+  ["illness", "/ˈɪlnəs/", "疾病"],
+  ["weak", "/wiːk/", "虚弱"],
+  ["tell", "/tel/", "告诉；分辨"],
+  ["help", "/help/", "帮助"],
+  ["seek", "/siːk/", "求助"],
+  ["hospital", "/ˈhɒspɪtl/", "医院"],
+  ["clinic", "/ˈklɪnɪk/", "诊所"],
+  ["door", "/dɔː(r)/", "门口"],
+  ["doctor", "/ˈdɒktə(r)/", "医生；博士"],
+  ["checks", "/tʃeks/", "检查"],
+  ["once", "/wɒns/", "再一次"],
+  ["medicine", "/ˈmedsn/", "药；医学"],
+  ["advised", "/ədˈvaɪzd/", "遵医嘱"],
+  ["body", "/ˈbɒdi/", "身体"],
+  ["strong", "/strɒŋ/", "强壮的；坚固的"],
+  ["wise", "/waɪz/", "明智"],
+  ["recover", "/rɪˈkʌvə(r)/", "康复"],
+  ["start", "/stɑːt/", "启动"],
+  ["anew", "/əˈnjuː/", "重新"],
+  ["taking", "/ˈteɪkɪŋ/", "照顾"],
+  ["health", "/helθ/", "健康"],
+  ["precious", "/ˈpreʃəs/", "宝贵的；珍贵的"],
+  ["patient", "/ˈpeɪʃnt/", "病人；患者"],
+  ["along", "/əˈlɒŋ/", "沿着；向前"],
+  ["examine", "/ɪɡˈzæmɪn/", "检查；考试"],
+  ["medical", "/ˈmedɪkl/", "医学的；医疗的"],
+  ["operation", "/ˌɒpəˈreɪʃn/", "手术；操作"],
+  ["regain", "/rɪˈɡeɪn/", "重获"],
+  ["pill", "/pɪl/", "药片；药丸"],
+  ["toy", "/tɔɪ/", "玩具"],
+  ["fit", "/fɪt/", "健康的；合适的"]
+];
+
+const LYRICS = [...document.querySelectorAll('.line')].map(el => ({
+  en: el.querySelector('.en').textContent.replace(/^[\s\u00a0\u3000]+/, '').trim(),
+  zh: el.querySelector('.zh').textContent.replace(/^[\s\u00a0\u3000]+/, '').trim(),
+  el
+}));
+const GROUP_SIZES = [4, 4, 4, 4, 4];   // 各段句数（实唱分段，保留备用）   // 七段各自句数（实唱分段，保留备用）
+// 歌词区已按实际演唱完整摘录；时间轴见下方 SUNG_TL（Whisper 词级实测）
+const INTRO = 0.6, OUTRO = 1.5, GAP = 0.25;
+// 时间轴已按实唱词级结果对齐，校准功能已移除
+let TL = null, rafId = null;
+// 每句起始秒数：由 Whisper 词级对齐实测得到，唱到哪句才凸显哪句
+const SUNG_TL = [9.74, 13.06, 19.82, 22.7, 28.96, 32.38, 38.36, 42.4, 47.54, 52.2, 58.38, 63.26, 66.92, 71.36, 76.44, 81.1, 87.38, 92.34, 97.36, 102.1];
+function timeline(){
+  if (TL) return TL;
+  TL = SUNG_TL.slice();
+  return TL;
+}
+
+// 点读：单词表、重点词组、歌词里的目标词，点一下就用英语语音读出来
+// 声音仲裁：点任何内容都以「最新点击」为准——先暂停歌曲、停掉旧 TTS 与逐句朗读链，
+// 只让这一次点击的声音发出来。stopRead() 内部的 cancelVoice() 会 readGen++ 作废旧回调。
+function say(text){
+  if (!('speechSynthesis' in window) || !text) return;
+  audio.pause();                    // ① 歌曲先停，避免和单词发音同时响
+  stopRead();                       // ② 停掉上一条 TTS / 整条逐句朗读链并复位按钮
+  const u = new SpeechSynthesisUtterance(String(text).replace(/\s*\/\s*/g, ', '));
+  u.lang = 'en-GB'; u.rate = 0.9; u.pitch = 1.03;
+  const v = (speechSynthesis.getVoices().find(v => /^en[-_]GB/i.test(v.lang)) || speechSynthesis.getVoices().find(v => /^en/i.test(v.lang)));
+  if (v) u.voice = v;
+  try { speechSynthesis.speak(u); } catch (e) {}
+}
+// 歌词里红色加粗的目标词也支持点读：点红词只发音，不触发整行跳转
+document.querySelectorAll('.line .w').forEach(sp => {
+  sp.style.cursor = 'pointer';
+  sp.title = '点击朗读：' + sp.textContent.trim();
+  sp.addEventListener('click', e => {
+    e.stopPropagation();
+    say(sp.textContent.trim());
+  });
+});
+
+const phBox = document.getElementById('phrases');
+phraseGroups.forEach(([title, list]) => {
+  const hd = document.createElement('div');
+  hd.className = 'ph-group'; hd.textContent = title; phBox.appendChild(hd);
+  list.forEach(([en, zh]) => {
+    const d = document.createElement('div');
+    d.className = 'ph';
+    d.innerHTML = '<span class="p-en"></span><span class="p-zh"></span>';
+    d.querySelector('.p-en').textContent = en;
+    d.querySelector('.p-zh').textContent = zh;
+    d.title = '点击朗读：' + en;
+    d.style.cursor = 'pointer';
+    d.addEventListener('click', () => say(en));
+    phBox.appendChild(d);
+  });
+});
+const bankBox = document.getElementById('bank');
+bank.forEach(([en, ipa, zh], i) => {
+  const d = document.createElement('div');
+  d.innerHTML = '<b></b><i></i><span></span>';
+  d.querySelector('b').textContent = (i + 1) + '. ' + en;
+  d.querySelector('i').textContent = ipa;
+  d.querySelector('span').textContent = zh;
+  d.title = '点击朗读：' + en;
+  d.style.cursor = 'pointer';
+  d.addEventListener('click', () => say(en));
+  bankBox.appendChild(d);
+});
+
+const audio = document.getElementById('song');
+const btn = document.getElementById('playBtn');
+const readBtn = document.getElementById('readBtn');
+const timeLabel = document.getElementById('timeLabel');
+const bar = document.getElementById('progressBar');
+const loEn = document.getElementById('loEn');
+const loZh = document.getElementById('loZh');
+const loIdx = document.getElementById('loIdx');
+const loMode = document.getElementById('loMode');
+const loTrack = document.getElementById('loTrack');
+let triedWav = false, mode = 'idle', cur = -1, reading = false, fbTimer = null, readIdx = 0;
+/* ===== STICKY-READ-MODE:START =====
+   逐句朗读是粘性模式：点一次按钮后一直保持，直到再次点该按钮、
+   或明确点「播放歌曲」才退出。期间点任意歌词行都只逐句朗读，
+   朗读链读完 / 点单词发音 / 歌曲暂停结束都不会偷偷退出模式。
+   ===== STICKY-READ-MODE:END ===== */
+let readMode = false;
+
+const fmt = s => {
+  if (!isFinite(s) || s < 0) s = 0;
+  return Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+};
+function refresh(){
+  const d = (isFinite(audio.duration) && audio.duration > 0) ? audio.duration : 117;
+  timeLabel.textContent = fmt(audio.currentTime) + ' / ' + fmt(d);
+  bar.style.width = (audio.currentTime / d * 100) + '%';
+}
+function syncLine(){
+  if (mode !== 'song') return;
+  const tl = timeline();
+  if (audio.currentTime < tl[0]) {
+    LYRICS.forEach(x => x.el.classList.remove('cur'));
+    cur = -1;
+    return;
+  }
+  let i = tl.length - 1;
+  while (i > 0 && tl[i] > audio.currentTime) i--;
+  showLine(i, true);
+}
+function tick(){
+  if (audio.paused || mode !== 'song') { rafId = null; return; }
+  refresh(); syncLine();
+  rafId = requestAnimationFrame(tick);
+}
+function showLine(i, mark){
+  i = Math.max(0, Math.min(LYRICS.length - 1, i));
+  if (i === cur) return;
+  cur = i;
+  const L = LYRICS[i];
+  loEn.textContent = L.en;
+  loZh.textContent = L.zh;
+  loIdx.textContent = (i + 1) + ' / ' + LYRICS.length;
+  loTrack.style.width = ((i + 1) / LYRICS.length * 100) + '%';
+  LYRICS.forEach((x, k) => x.el.classList.toggle('cur', !!mark && k === i));
+}
+let readGen = 0;   // 朗读链代号：每次重新起读 +1，作废旧回调
+function cancelVoice(){
+  readGen++;
+  reading = false;
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  clearTimeout(fbTimer);
+  syncReadBtn();
+}
+// 按钮文案只由粘性模式决定：模式开着就一直显示「停止朗读」，
+// 即使当前这句读完、或点单词发音打断了朗读链，也不会偷偷复位。
+function syncReadBtn(){
+  readBtn.classList.toggle('active', readMode);
+  readBtn.querySelector('.rb-text').textContent = readMode ? '停止朗读' : '逐句朗读';
+}
+// 朗读链自然读完：只停发声，不退出模式（之后点歌词仍然逐句朗读）
+function finishReadChain(){
+  cancelVoice();
+  mode = 'idle';
+  loMode.textContent = '跟曲字幕';
+}
+function stopRead(){
+  cancelVoice();
+  loMode.textContent = '跟曲字幕';
+  mode = audio.paused ? 'idle' : 'song';
+}
+function speak(i, gen){
+  if (!reading || gen !== readGen) return;
+  if (i >= LYRICS.length) { finishReadChain(); return; }
+  readIdx = i;
+  showLine(i, true);
+  const advance = () => {
+    if (!reading || gen !== readGen) return;
+    fbTimer = setTimeout(() => speak(i + 1, gen), 320);
+  };
+  if ('speechSynthesis' in window) {
+    const u = new SpeechSynthesisUtterance(LYRICS[i].en);
+    u.lang = 'en-GB'; u.rate = 0.88; u.pitch = 1.03;
+    const v = (speechSynthesis.getVoices().find(v => /^en[-_]GB/i.test(v.lang)) || speechSynthesis.getVoices().find(v => /^en/i.test(v.lang)));
+    if (v) u.voice = v;
+    let done = false, safety = null;
+    const next = () => {
+      if (done) return;
+      done = true; clearTimeout(safety);
+      advance();
+    };
+    u.onend = next;
+    u.onerror = next;
+    // 某些环境语音合成不触发回调，用兜底计时器保证仍能自动推进到下一句
+    safety = setTimeout(next, Math.max(4500, LYRICS[i].en.length * 130));
+    try { speechSynthesis.speak(u); } catch (e) { next(); }
+  } else {
+    // 浏览器不支持语音合成时，仍按句长自动逐句推进字幕
+    fbTimer = setTimeout(() => speak(i + 1, gen), Math.max(2200, LYRICS[i].en.length * 70));
+  }
+}
+function startRead(from){
+  readMode = true;   // 进入并锁定逐句朗读模式
+  audio.pause();
+  cancelVoice();
+  mode = 'read'; reading = true;
+  const gen = readGen;
+  readBtn.classList.add('active');
+  readBtn.querySelector('.rb-text').textContent = '停止朗读';
+  loMode.textContent = '跟曲字幕';
+  cur = -1;                 // 强制刷新，保证从任意一句起读时该句立即凸显
+  showLine(from, true);
+  speak(from, gen);
+}
+
+audio.addEventListener('error', () => {
+  if (!triedWav) { triedWav = true; audio.src = 'assets/song.m4a'; audio.load(); }
+});
+audio.addEventListener('loadedmetadata', () => { TL = null; refresh(); });
+audio.addEventListener('timeupdate', () => { refresh(); syncLine(); });
+audio.addEventListener('play', () => {
+  btn.classList.add('playing');
+  if (readMode) { audio.pause(); return; }   // 模式开着时绝不让歌曲抢占
+  if (reading) cancelVoice();
+  mode = 'song'; loMode.textContent = '跟曲字幕';
+  if (rafId === null) rafId = requestAnimationFrame(tick);
+});
+audio.addEventListener('pause', () => {
+  btn.classList.remove('playing');
+  if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; }
+});
+audio.addEventListener('ended', () => {
+  btn.classList.remove('playing'); audio.currentTime = 0; refresh();
+  mode = 'idle'; loMode.textContent = '跟曲字幕'; showLine(0, false);
+  if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; }
+});
+btn.addEventListener('click', () => {
+  readMode = false; syncReadBtn();   // 明确点播放歌曲＝退出逐句朗读模式
+  if (audio.paused) {
+    stopRead();                   // 点播放歌曲：停掉单词发音 / 逐句朗读，只让歌曲响
+    const p = audio.play();
+    if (p && p.catch) p.catch(() => {});
+  } else audio.pause();
+});
+readBtn.addEventListener('click', () => {
+  if (readMode) { readMode = false; stopRead(); }   // 再点一次＝退出模式
+  else startRead(0);                                // startRead 内会置 readMode = true
+});
+LYRICS.forEach((L, i) => L.el.addEventListener('click', () => {
+  if (readMode) { startRead(i); return; }   // 任何一次点击都只朗读，绝不跳去放歌
+  const wasReading = (mode === 'read' || reading);
+  if (wasReading) { startRead(i); return; }  // 朗读中：从该句重新起读（startRead 会停歌 + 停旧 TTS）
+  stopRead();                     // 点歌词行＝点歌曲：先停掉正在响的单词发音 / 朗读链
+  cur = -1;                       // 点击当前句时也要重新凸显
+  showLine(i, true);
+  audio.currentTime = Math.max(0, timeline()[i]);
+  if (audio.paused) { const p = audio.play(); if (p && p.catch) p.catch(() => {}); }
+}));
+if ('speechSynthesis' in window) speechSynthesis.getVoices();
+
+showLine(0, false);
+refresh();
+/* ===== 歌曲填空（UK-FILL-JS:START） ===== */
+(function(){
+  if ('speechSynthesis' in window) { try { speechSynthesis.getVoices(); } catch(e){} }
+  const wordSet = new Set(bank.map(([w]) => String(w).toLowerCase()));
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  /* ===== FILL-UNDERSCORE:START =====
+     空白处用下划线字符（__________）表示，不使用 border-bottom 画的线段，
+     避免横线出现在文字行的中间高度；打印练习纸同样使用下划线字符。 */
+  function blanked(en){
+    let out = '', last = 0, m, re = /[A-Za-z]+/g;
+    while ((m = re.exec(en)) !== null) {
+      out += esc(en.slice(last, m.index));
+      out += wordSet.has(m[0].toLowerCase()) ? '<span class="blank">__________</span>' : esc(m[0]);
+      last = m.index + m[0].length;
+    }
+    return out + esc(en.slice(last));
+  }
+  /* ===== FILL-UNDERSCORE:END ===== */
+  const box = document.getElementById('fillLyrics');
+  LYRICS.forEach((L, i) => {
+    const d = document.createElement('div');
+    d.className = 'ph';
+    d.innerHTML = '<span class="p-en"></span><span class="p-zh"></span>';
+    d.querySelector('.p-en').innerHTML = (i + 1) + '. ' + blanked(L.en);
+    d.querySelector('.p-zh').textContent = L.zh;
+    d.title = '点击朗读原句：' + L.en;
+    d.style.cursor = 'pointer';
+    d.addEventListener('click', () => say(L.en));
+    box.appendChild(d);
+  });
+  const area = document.getElementById('printArea');
+  function printHtml(kind){
+    const isFill = kind === 'fill';
+    const h1 = document.querySelector('h1');
+    const sub = document.querySelector('.sub');
+    const title = esc((h1 ? h1.textContent : '').trim())
+      + (sub ? ' · ' + esc(sub.textContent.trim()) : '');
+    const head = '<div class="pr-head"><div class="pr-title">' + title + '</div>'
+      + '<div class="pr-sub">' + (isFill ? '歌曲填空 · 听歌，把空缺的单词写在横线上' : '完整歌词 · Full Lyrics') + '</div>'
+      + (isFill ? '<div class="pr-meta">姓名：____________________　　日期：____________________</div>' : '')
+      + '</div><div class="pr-body">';
+    const rows = LYRICS.map((L, i) =>
+      '<div class="pr-line"><div class="pr-en">' + (i + 1) + '. ' + (isFill ? blanked(L.en) : esc(L.en)) + '</div>'
+      + '<div class="pr-zh">' + esc(L.zh) + '</div></div>').join('');
+    return head + rows + '</div>';
+  }
+  function printDoc(kind){
+    /* ===== PRINT-SCROLL:START =====
+       打印预览会按 @media print 重排文档，Chrome 在「完成打印」或「取消打印」后
+       常把页面停在别处。这里记住点击按钮前的滚动位置并在多个时机写回，
+       保证回到点击前的界面；打印内容、清理时机与其它交互完全不变。 */
+    const savedY = window.pageYOffset || document.documentElement.scrollTop || 0;
+    const restoreScroll = () => { try { window.scrollTo(0, savedY); } catch(e) {} };
+    const onAfterPrint = () => { restoreScroll(); requestAnimationFrame(restoreScroll); };
+    window.addEventListener('afterprint', onAfterPrint, { once: true });
+    /* ===== PRINT-SCROLL:END ===== */
+    area.innerHTML = printHtml(kind);
+    document.body.classList.add('printing');
+    try { window.print(); } catch(e) {}
+    restoreScroll();                 // 对话框关闭、print() 返回后立刻复位
+    setTimeout(() => {
+      window.removeEventListener('afterprint', onAfterPrint);
+      document.body.classList.remove('printing');
+      area.innerHTML = '';
+      restoreScroll();
+      requestAnimationFrame(restoreScroll);
+    }, 400);
+    setTimeout(restoreScroll, 600);  // 布局完全稳定后再校正一次
+  }
+  document.getElementById('printFillBtn').addEventListener('click', () => printDoc('fill'));
+  document.getElementById('printLyricsBtn').addEventListener('click', () => printDoc('lyrics'));
+})();
+/* ===== 歌曲填空（UK-FILL-JS:END） ===== */
+</script>
+</body>
+</html>

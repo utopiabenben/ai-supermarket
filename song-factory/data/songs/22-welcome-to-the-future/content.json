@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "id": "22-welcome-to-the-future",
+    "titleEn": "Welcome to the Future",
+    "titleZh": "欢迎来到未来世界",
+    "badge": "SONG 22",
+    "titlePage": "Welcome to the Future · 欢迎来到未来世界",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.455932+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "A little robot waves hello,",
+      "zh": "小机器人挥手说你好，",
+      "keys": []
+    },
+    {
+      "en": "It has a clever mind to show.",
+      "zh": "它有聪明的头脑值得我们瞧。",
+      "keys": []
+    },
+    {
+      "en": "With new technology we can create,",
+      "zh": "有了新科技，我们能够创造，",
+      "keys": []
+    },
+    {
+      "en": "A brighter world, a future great.",
+      "zh": "一个更明亮、更美好的未来。",
+      "keys": []
+    },
+    {
+      "en": "Invent a rocket, build a machine,",
+      "zh": "发明火箭，制造机器，",
+      "keys": []
+    },
+    {
+      "en": "Explore the stars we've never seen.",
+      "zh": "探索那些从未见过的星系。",
+      "keys": []
+    },
+    {
+      "en": "The internet can help us learn,",
+      "zh": "互联网帮助我们学习，",
+      "keys": []
+    },
+    {
+      "en": "New information makes ideas turn.",
+      "zh": "新信息让想法不断更新。",
+      "keys": []
+    },
+    {
+      "en": "We are the dreamers, bold and true,",
+      "zh": "我们是勇敢而真诚的梦想家，",
+      "keys": []
+    },
+    {
+      "en": "The future starts with me and you.",
+      "zh": "未来从你我开始出发。",
+      "keys": []
+    },
+    {
+      "en": "Think of a question, find a way,",
+      "zh": "提出问题，寻找方法，",
+      "keys": []
+    },
+    {
+      "en": "We can invent a brighter day.",
+      "zh": "我们能创造更美好的明天。",
+      "keys": []
+    },
+    {
+      "en": "A spaceship travels far away,",
+      "zh": "宇宙飞船驶向遥远的地方，",
+      "keys": []
+    },
+    {
+      "en": "An inventor works from night to day.",
+      "zh": "发明家从早到晚努力创造。",
+      "keys": []
+    },
+    {
+      "en": "A new invention may change our lives,",
+      "zh": "一项新发明也许改变生活，",
+      "keys": []
+    },
+    {
+      "en": "A website helps ideas arrive.",
+      "zh": "网站让新想法来到我们身旁。",
+      "keys": []
+    },
+    {
+      "en": "Our network links us near and far,",
+      "zh": "网络把远近的人们连接，",
+      "keys": []
+    },
+    {
+      "en": "Science and chemicals help us learn,",
+      "zh": "科学与化学帮助我们学习，",
+      "keys": []
+    },
+    {
+      "en": "Development gives the world its turn",
+      "zh": "发展让世界不断向前。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 11.32,
+      "end": 14.28
+    },
+    {
+      "start": 14.28,
+      "end": 18.98
+    },
+    {
+      "start": 18.98,
+      "end": 22.5
+    },
+    {
+      "start": 22.5,
+      "end": 26.14
+    },
+    {
+      "start": 26.14,
+      "end": 30.12
+    },
+    {
+      "start": 30.12,
+      "end": 33.6
+    },
+    {
+      "start": 33.6,
+      "end": 37.18
+    },
+    {
+      "start": 37.18,
+      "end": 40.52
+    },
+    {
+      "start": 40.52,
+      "end": 47.8
+    },
+    {
+      "start": 47.8,
+      "end": 54.64
+    },
+    {
+      "start": 54.64,
+      "end": 60.9
+    },
+    {
+      "start": 60.9,
+      "end": 69.12
+    },
+    {
+      "start": 69.12,
+      "end": 73.7
+    },
+    {
+      "start": 73.7,
+      "end": 76.24
+    },
+    {
+      "start": 76.24,
+      "end": 79.7
+    },
+    {
+      "start": 79.7,
+      "end": 82.64
+    },
+    {
+      "start": 82.64,
+      "end": 87.18
+    },
+    {
+      "start": 87.18,
+      "end": 91.7
+    },
+    {
+      "start": 91.7,
+      "end": 95.7
+    }
+  ]
+}

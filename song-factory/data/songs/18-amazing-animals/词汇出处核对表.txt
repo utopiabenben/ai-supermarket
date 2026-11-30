@@ -1,0 +1,78 @@
+﻿SONG 18  Amazing Animals · 奇妙动物世界 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  animals         /ˈænɪməlz/             动物               ← 第 01 行：Animals live on land and sea,
+02  live            /lɪv/                  居住               ← 第 01 行：Animals live on land and sea,
+03  land            /lænd/                 陆地；土地            ← 第 01 行：Animals live on land and sea,
+04  sea             /siː/                  海洋               ← 第 01 行：Animals live on land and sea,
+05  forest          /ˈfɒrɪst/              森林               ← 第 02 行：In the forest, wild and free.
+06  wild            /waɪld/                野生的              ← 第 02 行：In the forest, wild and free.
+07  free            /friː/                 自由的              ← 第 02 行：In the forest, wild and free.
+08  lion            /ˈlaɪən/               狮子               ← 第 03 行：A lion roars, a bird can fly,
+09  bird            /bɜːd/                 鸟                ← 第 03 行：A lion roars, a bird can fly,
+10  roars           /rɔːz/                 吼叫               ← 第 03 行：A lion roars, a bird can fly,
+11  fly             /flaɪ/                 飞翔               ← 第 03 行：A lion roars, a bird can fly,
+12  whale           /weɪl/                 鲸                ← 第 04 行：A whale swims deep beneath the sky.
+13  swims           /swɪmz/                游动               ← 第 04 行：A whale swims deep beneath the sky.
+14  deep            /diːp/                 深深地              ← 第 04 行：A whale swims deep beneath the sky.
+15  beneath         /bɪˈniːθ/              在…下方             ← 第 04 行：A whale swims deep beneath the sky.
+16  amazing         /əˈmeɪzɪŋ/             了不起的             ← 第 05 行：Amazing animals, big and small,
+17  small           /smɔːl/                小小的              ← 第 05 行：Amazing animals, big and small,
+18  care            /keə(r)/               关心               ← 第 06 行：We love and care for one and all.
+19  wings           /wɪŋz/                 翅膀               ← 第 07 行：Wings and tails, paws and feet,
+20  tails           /teɪlz/                尾巴               ← 第 07 行：Wings and tails, paws and feet,
+21  paws            /pɔːz/                 爪子               ← 第 07 行：Wings and tails, paws and feet,
+22  feet            /fiːt/                 双脚               ← 第 07 行：Wings and tails, paws and feet,
+23  animal          /ˈænɪməl/              动物               ← 第 08 行：The animal world is full of things to meet.
+24  world           /wɜːld/                世界               ← 第 08 行：The animal world is full of things to meet.
+25  full            /fʊl/                  充满的              ← 第 08 行：The animal world is full of things to meet.
+26  meet            /miːt/                 遇见；会面            ← 第 08 行：The animal world is full of things to meet.
+27  elephant        /ˈelɪfənt/             大象               ← 第 09 行：An elephant walks with a gentle pace,
+28  walks           /wɔːks/                行走               ← 第 09 行：An elephant walks with a gentle pace,
+29  gentle          /ˈdʒentl/              温和的              ← 第 09 行：An elephant walks with a gentle pace,
+30  pace            /peɪs/                 步伐               ← 第 09 行：An elephant walks with a gentle pace,
+31  monkey          /ˈmʌŋki/               猴子               ← 第 10 行：A monkey swings from place to place.
+32  swings          /swɪŋz/                荡来荡去             ← 第 10 行：A monkey swings from place to place.
+33  tiger           /ˈtaɪɡə(r)/            老虎               ← 第 11 行：A tiger moves with golden eyes,
+34  moves           /muːvz/                移动               ← 第 11 行：A tiger moves with golden eyes,
+35  golden          /ˈɡəʊldən/             金色的              ← 第 11 行：A tiger moves with golden eyes,
+36  eyes            /aɪz/                  眼睛               ← 第 11 行：A tiger moves with golden eyes,
+37  penguin         /ˈpeŋɡwɪn/             企鹅               ← 第 12 行：A penguin waddles where the cold wind lies.
+38  butterfly       /ˈbʌtəflaɪ/            蝴蝶               ← 第 13 行：A butterfly dances in the sun,
+39  bee             /biː/                  . 蜜蜂             ← 第 14 行：A bee works hard, its day is fun.
+40  panda           /ˈpændə/               熊猫               ← 第 15 行：A panda eats bamboo so green,
+
+【重点词组 · 22 条，全部为歌词连续原文】
+  live on land               生活在陆地上             ← 第 01 行：Animals live on land and sea,
+  In the forest              在森林里               ← 第 02 行：In the forest, wild and free.
+  land and sea               陆地与海洋              ← 第 01 行：Animals live on land and sea,
+  wild and free              野性又自由              ← 第 02 行：In the forest, wild and free.
+  A lion roars               狮子吼叫               ← 第 03 行：A lion roars, a bird can fly,
+  a bird can fly             鸟儿会飞               ← 第 03 行：A lion roars, a bird can fly,
+  swims deep                 深深地游               ← 第 04 行：A whale swims deep beneath the sky.
+  a gentle pace              温和的步伐              ← 第 09 行：An elephant walks with a gentle pace,
+  with a gentle pace         步履温和               ← 第 09 行：An elephant walks with a gentle pace,
+  from place to place        从一处到另一处            ← 第 10 行：A monkey swings from place to place.
+  with golden eyes           金色眼睛               ← 第 11 行：A tiger moves with golden eyes,
+  A penguin waddles          企鹅摇摆地走             ← 第 12 行：A penguin waddles where the cold wind lies.
+  keep their homes safe      保护它们的家园            ← 第 16 行：Let's keep their homes safe and clean.
+  dances in the sun          在阳光下起舞             ← 第 13 行：A butterfly dances in the sun,
+  works hard                 辛勤工作               ← 第 14 行：A bee works hard, its day is fun.
+  eats bamboo                吃竹子                ← 第 15 行：A panda eats bamboo so green,
+  safe and clean             安全又干净              ← 第 16 行：Let's keep their homes safe and clean.
+  big and small              大大小小               ← 第 05 行：Amazing animals, big and small,
+  care for one and all       关爱每一个              ← 第 06 行：We love and care for one and all.
+  Wings and tails            翅膀与尾巴              ← 第 07 行：Wings and tails, paws and feet,
+  paws and feet              爪子与脚               ← 第 07 行：Wings and tails, paws and feet,
+  protect the animals        保护动物               ← 第 20 行：Let's protect the animals with care.
+
+【实唱说明】
+  Whisper 把 'A lion roars' 听成 'Lying moors'；按 docx 原词收录。
+
+【最终复核】单词 40/40、重点词组 22/22 逐字出自歌词；非歌词内容 0 条。
+

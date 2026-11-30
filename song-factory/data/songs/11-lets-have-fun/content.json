@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "id": "11-lets-have-fun",
+    "titleEn": "Let's Have Fun!",
+    "titleZh": "快乐娱乐时光",
+    "badge": "SONG 11",
+    "titlePage": "Let's Have Fun! · 快乐娱乐时光",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.243037+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Let's play a game, let's have some fun,",
+      "zh": "让我们玩游戏，一起快乐吧，",
+      "keys": []
+    },
+    {
+      "en": "Fly a kite beneath the sun.",
+      "zh": "在阳光下放飞风筝。",
+      "keys": []
+    },
+    {
+      "en": "Play some chess, watch a funny show,",
+      "zh": "下下棋，看一场有趣的节目，",
+      "keys": []
+    },
+    {
+      "en": "So many things for us to know.",
+      "zh": "还有好多新鲜事等我们去发现。",
+      "keys": []
+    },
+    {
+      "en": "Fun, fun, what a wonderful day,",
+      "zh": "快乐，快乐，多么美好的一天，",
+      "keys": []
+    },
+    {
+      "en": "Sing and dance, let's laugh and play.",
+      "zh": "唱歌、跳舞，让我们欢笑和玩耍。",
+      "keys": []
+    },
+    {
+      "en": "Watch a movie, enjoy the show,",
+      "zh": "看一场电影，欣赏一场表演，",
+      "keys": []
+    },
+    {
+      "en": "Life is beautiful wherever we go.",
+      "zh": "无论走到哪里，生活都如此美好。",
+      "keys": []
+    },
+    {
+      "en": "I have a hobby, I love to read,",
+      "zh": "我有自己的爱好，我喜欢阅读，",
+      "keys": []
+    },
+    {
+      "en": "A magazine is all I need.",
+      "zh": "一本杂志就能让我满足。",
+      "keys": []
+    },
+    {
+      "en": "My favourite cartoon makes me smile,",
+      "zh": "我最喜欢的卡通片让我微笑，",
+      "keys": []
+    },
+    {
+      "en": "I can watch it for a little while.",
+      "zh": "我可以看上一小会儿。",
+      "keys": []
+    },
+    {
+      "en": "Buy a ticket, come to the theatre,",
+      "zh": "买一张票，走进剧院，",
+      "keys": []
+    },
+    {
+      "en": "A famous actor is playing a role.",
+      "zh": "一位著名演员正在扮演角色。",
+      "keys": []
+    },
+    {
+      "en": "A popular band will perform tonight,",
+      "zh": "一个受欢迎的乐队今晚将登台演出，",
+      "keys": []
+    },
+    {
+      "en": "The audience cheers with all their might.",
+      "zh": "观众们热情地欢呼喝彩。",
+      "keys": []
+    },
+    {
+      "en": "A concert starts, the music plays,",
+      "zh": "音乐会开始了，音乐响起来，",
+      "keys": []
+    },
+    {
+      "en": "A host comes out and leads the way.",
+      "zh": "主持人走上舞台，引领大家。",
+      "keys": []
+    },
+    {
+      "en": "On the stage, we sing along,",
+      "zh": "我们在舞台上一起歌唱，",
+      "keys": []
+    },
+    {
+      "en": "Every performance becomes a song.",
+      "zh": "每一次表演都变成一首歌。",
+      "keys": []
+    },
+    {
+      "en": "Fun, fun, what a wonderful day,",
+      "zh": "快乐，快乐，多么美好的一天，",
+      "keys": []
+    },
+    {
+      "en": "Sing and dance, let's laugh and play.",
+      "zh": "唱歌、跳舞，让我们欢笑和玩耍。",
+      "keys": []
+    },
+    {
+      "en": "Movies, music, games and art,",
+      "zh": "电影、音乐、游戏和艺术，",
+      "keys": []
+    },
+    {
+      "en": "Happiness lives inside our heart!",
+      "zh": "幸福就住在我们的心里！",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 9.14,
+      "end": 13.56
+    },
+    {
+      "start": 13.56,
+      "end": 19.23
+    },
+    {
+      "start": 19.23,
+      "end": 22.96
+    },
+    {
+      "start": 22.96,
+      "end": 28.89
+    },
+    {
+      "start": 28.89,
+      "end": 33.57
+    },
+    {
+      "start": 33.57,
+      "end": 38.35
+    },
+    {
+      "start": 38.35,
+      "end": 43.03
+    },
+    {
+      "start": 43.03,
+      "end": 47.19
+    },
+    {
+      "start": 47.19,
+      "end": 52.53
+    },
+    {
+      "start": 52.53,
+      "end": 56.07
+    },
+    {
+      "start": 56.07,
+      "end": 61.05
+    },
+    {
+      "start": 61.05,
+      "end": 84.61
+    },
+    {
+      "start": 84.61,
+      "end": 90.07
+    },
+    {
+      "start": 90.07,
+      "end": 95.42
+    },
+    {
+      "start": 95.42,
+      "end": 99.73
+    },
+    {
+      "start": 99.73,
+      "end": 106.73
+    },
+    {
+      "start": 106.73,
+      "end": 110.29
+    },
+    {
+      "start": 110.29,
+      "end": 115.31
+    },
+    {
+      "start": 115.31,
+      "end": 119.89
+    },
+    {
+      "start": 119.89,
+      "end": 124.91
+    },
+    {
+      "start": 124.91,
+      "end": 128.63
+    },
+    {
+      "start": 128.63,
+      "end": 133.17
+    },
+    {
+      "start": 133.17,
+      "end": 138.65
+    },
+    {
+      "start": 138.65,
+      "end": 142.65
+    }
+  ]
+}

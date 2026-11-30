@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "id": "18-amazing-animals",
+    "titleEn": "Amazing Animals",
+    "titleZh": "奇妙动物世界",
+    "badge": "SONG 18",
+    "titlePage": "Amazing Animals · 奇妙动物世界",
+    "cover": "assets/cover.png",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.382333+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "Animals live on land and sea,",
+      "zh": "动物生活在陆地和海洋，",
+      "keys": []
+    },
+    {
+      "en": "In the forest, wild and free.",
+      "zh": "在森林里自由自在地生活。",
+      "keys": []
+    },
+    {
+      "en": "A lion roars, a bird can fly,",
+      "zh": "狮子发出吼声，小鸟展翅飞翔，",
+      "keys": []
+    },
+    {
+      "en": "A whale swims deep beneath the sky.",
+      "zh": "鲸鱼在天空下的深海中游动。",
+      "keys": []
+    },
+    {
+      "en": "Amazing animals, big and small,",
+      "zh": "奇妙的动物，有大有小，",
+      "keys": []
+    },
+    {
+      "en": "We love and care for one and all.",
+      "zh": "我们喜爱并关心每一个生命。",
+      "keys": []
+    },
+    {
+      "en": "Wings and tails, paws and feet,",
+      "zh": "翅膀和尾巴，爪子和脚，",
+      "keys": []
+    },
+    {
+      "en": "The animal world is full of things to meet.",
+      "zh": "动物世界充满了等待我们发现的惊喜。",
+      "keys": []
+    },
+    {
+      "en": "An elephant walks with a gentle pace,",
+      "zh": "大象迈着温和的步伐行走，",
+      "keys": []
+    },
+    {
+      "en": "A monkey swings from place to place.",
+      "zh": "猴子从一处荡到另一处。",
+      "keys": []
+    },
+    {
+      "en": "A tiger moves with golden eyes,",
+      "zh": "老虎有着金色的眼睛，",
+      "keys": []
+    },
+    {
+      "en": "A penguin waddles where the cold wind lies.",
+      "zh": "企鹅在寒冷的风中摇摇摆摆地走。",
+      "keys": []
+    },
+    {
+      "en": "A butterfly dances in the sun,",
+      "zh": "蝴蝶在阳光下翩翩起舞，",
+      "keys": []
+    },
+    {
+      "en": "A bee works hard, its day is fun.",
+      "zh": "蜜蜂勤劳地工作，度过快乐的一天。",
+      "keys": []
+    },
+    {
+      "en": "A panda eats bamboo so green,",
+      "zh": "熊猫吃着绿油油的竹子，",
+      "keys": []
+    },
+    {
+      "en": "Let's keep their homes safe and clean.",
+      "zh": "让我们保护它们安全、干净的家园。",
+      "keys": []
+    },
+    {
+      "en": "Amazing animals, big and small,",
+      "zh": "奇妙的动物，有大有小，",
+      "keys": []
+    },
+    {
+      "en": "We love and care for one and all.",
+      "zh": "我们喜爱并关心每一个生命。",
+      "keys": []
+    },
+    {
+      "en": "On land, in water, everywhere,",
+      "zh": "无论在陆地、水中还是任何地方，",
+      "keys": []
+    },
+    {
+      "en": "Let's protect the animals with care.",
+      "zh": "让我们用心保护动物。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 7.82,
+      "end": 13.9
+    },
+    {
+      "start": 13.9,
+      "end": 22.94
+    },
+    {
+      "start": 22.94,
+      "end": 24.52
+    },
+    {
+      "start": 24.52,
+      "end": 30.04
+    },
+    {
+      "start": 30.04,
+      "end": 33.72
+    },
+    {
+      "start": 33.72,
+      "end": 38.72
+    },
+    {
+      "start": 38.72,
+      "end": 43.48
+    },
+    {
+      "start": 43.48,
+      "end": 47.98
+    },
+    {
+      "start": 47.98,
+      "end": 51.8
+    },
+    {
+      "start": 51.8,
+      "end": 54.2
+    },
+    {
+      "start": 54.2,
+      "end": 56.5
+    },
+    {
+      "start": 56.5,
+      "end": 59.02
+    },
+    {
+      "start": 59.02,
+      "end": 61.36
+    },
+    {
+      "start": 61.36,
+      "end": 63.76
+    },
+    {
+      "start": 63.76,
+      "end": 66.1
+    },
+    {
+      "start": 66.1,
+      "end": 68.78
+    },
+    {
+      "start": 68.78,
+      "end": 72.46
+    },
+    {
+      "start": 72.46,
+      "end": 76.96
+    },
+    {
+      "start": 76.96,
+      "end": 82.96
+    },
+    {
+      "start": 82.96,
+      "end": 86.96
+    }
+  ]
+}

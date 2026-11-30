@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "id": "01-my-happy-family",
+    "titleEn": "My Happy Family",
+    "titleZh": "快乐的一家",
+    "badge": "SONG 01",
+    "titlePage": "My Happy Family · 快乐的一家",
+    "cover": "assets/cover.jpg",
+    "song": "assets/song.mp3",
+    "sourcePack": "songs-01-30",
+    "createdAt": "2026-11-30T08:32:05.077343+00:00"
+  },
+  "lyrics": [
+    {
+      "en": "My family is happy, come and see,",
+      "zh": "我的家很快乐，快来看看吧，",
+      "keys": []
+    },
+    {
+      "en": "My mother and father take care of me.",
+      "zh": "爸爸妈妈把我照顾得好好的。",
+      "keys": []
+    },
+    {
+      "en": "My mum says hello, my dad says hi,",
+      "zh": "妈妈说「你好」，爸爸说「嗨」，",
+      "keys": []
+    },
+    {
+      "en": "My sister and brother wave to the sky.",
+      "zh": "兄弟姐妹朝着天空挥挥手。",
+      "keys": []
+    },
+    {
+      "en": "Come along, come along, gather near,",
+      "zh": "来吧来吧，大家聚过来，",
+      "keys": []
+    },
+    {
+      "en": "There's a place for everyone right here.",
+      "zh": "这里人人都有位置。",
+      "keys": []
+    },
+    {
+      "en": "Laugh together, sing together all day long,",
+      "zh": "整天一起笑、一起唱，",
+      "keys": []
+    },
+    {
+      "en": "Family makes a happy little song.",
+      "zh": "家庭奏出快乐的小曲。",
+      "keys": []
+    },
+    {
+      "en": "My grandpa tells stories, my grandma sings,",
+      "zh": "爷爷讲故事，奶奶唱着歌，",
+      "keys": []
+    },
+    {
+      "en": "My grandfather smiles at the wonderful things.",
+      "zh": "祖父对着这些美好的事微笑。",
+      "keys": []
+    },
+    {
+      "en": "My grandmother dances, my uncle says,",
+      "zh": "祖母跳起舞，叔叔开口说，",
+      "keys": []
+    },
+    {
+      "en": "Let's have some fun on our family days!",
+      "zh": "家庭相聚的日子，一起玩个痛快！",
+      "keys": []
+    },
+    {
+      "en": "Come along, come along, gather near,",
+      "zh": "来吧来吧，大家聚过来，",
+      "keys": []
+    },
+    {
+      "en": "There's a place for everyone right here.",
+      "zh": "这里人人都有位置。",
+      "keys": []
+    },
+    {
+      "en": "Laugh together, sing together all day long,",
+      "zh": "整天一起笑、一起唱，",
+      "keys": []
+    },
+    {
+      "en": "Family makes a happy little song.",
+      "zh": "家庭奏出快乐的小曲。",
+      "keys": []
+    },
+    {
+      "en": "We set the table, pass the peas,",
+      "zh": "我们摆好桌子，把豌豆传一传，",
+      "keys": []
+    },
+    {
+      "en": "Tell our favorite jokes with ease,",
+      "zh": "轻松讲起最爱的笑话，",
+      "keys": []
+    },
+    {
+      "en": "Cousins come and join the game,",
+      "zh": "表亲们也来加入游戏，",
+      "keys": []
+    },
+    {
+      "en": "Every visit feels the same.",
+      "zh": "每次相聚感觉都一样好。",
+      "keys": []
+    },
+    {
+      "en": "Big ones, little ones side by side,",
+      "zh": "大的小的肩并肩，",
+      "keys": []
+    },
+    {
+      "en": "Every hand is welcome in the circle wide.",
+      "zh": "圆圈里欢迎每一双手。",
+      "keys": []
+    },
+    {
+      "en": "If you're near or far away,",
+      "zh": "无论你在近处还是远方，",
+      "keys": []
+    },
+    {
+      "en": "You're in our hearts on family day.",
+      "zh": "家庭日你都在我们心里。",
+      "keys": []
+    },
+    {
+      "en": "Come along, come along, gather near,",
+      "zh": "来吧来吧，大家聚过来，",
+      "keys": []
+    },
+    {
+      "en": "There's a place for everyone right here.",
+      "zh": "这里人人都有位置。",
+      "keys": []
+    },
+    {
+      "en": "Laugh together, sing together all day long,",
+      "zh": "整天一起笑、一起唱，",
+      "keys": []
+    },
+    {
+      "en": "Family makes a happy little song.",
+      "zh": "家庭奏出快乐的小曲。",
+      "keys": []
+    },
+    {
+      "en": "My family is happy, come and see,",
+      "zh": "我的家很快乐，快来看看吧，",
+      "keys": []
+    },
+    {
+      "en": "There's love for you and love for me.",
+      "zh": "有给你的爱，也有给我的爱。",
+      "keys": []
+    }
+  ],
+  "timeline": [
+    {
+      "start": 8.04,
+      "end": 13.68
+    },
+    {
+      "start": 13.68,
+      "end": 18.42
+    },
+    {
+      "start": 18.42,
+      "end": 23.34
+    },
+    {
+      "start": 23.34,
+      "end": 28.0
+    },
+    {
+      "start": 28.0,
+      "end": 32.92
+    },
+    {
+      "start": 32.92,
+      "end": 37.69
+    },
+    {
+      "start": 37.69,
+      "end": 42.52
+    },
+    {
+      "start": 42.52,
+      "end": 47.57
+    },
+    {
+      "start": 47.57,
+      "end": 51.88
+    },
+    {
+      "start": 51.88,
+      "end": 56.56
+    },
+    {
+      "start": 56.56,
+      "end": 61.34
+    },
+    {
+      "start": 61.34,
+      "end": 66.28
+    },
+    {
+      "start": 66.28,
+      "end": 70.56
+    },
+    {
+      "start": 70.56,
+      "end": 75.06
+    },
+    {
+      "start": 75.06,
+      "end": 81.04
+    },
+    {
+      "start": 81.04,
+      "end": 85.98
+    },
+    {
+      "start": 85.98,
+      "end": 90.4
+    },
+    {
+      "start": 90.4,
+      "end": 96.26
+    },
+    {
+      "start": 96.26,
+      "end": 99.96
+    },
+    {
+      "start": 99.96,
+      "end": 104.78
+    },
+    {
+      "start": 104.78,
+      "end": 107.82
+    },
+    {
+      "start": 107.82,
+      "end": 110.1
+    },
+    {
+      "start": 110.1,
+      "end": 112.04
+    },
+    {
+      "start": 112.04,
+      "end": 114.5
+    },
+    {
+      "start": 114.5,
+      "end": 118.64
+    },
+    {
+      "start": 118.64,
+      "end": 123.64
+    },
+    {
+      "start": 123.64,
+      "end": 129.04
+    },
+    {
+      "start": 129.04,
+      "end": 133.0
+    },
+    {
+      "start": 133.0,
+      "end": 137.82
+    },
+    {
+      "start": 137.82,
+      "end": 141.82
+    }
+  ]
+}

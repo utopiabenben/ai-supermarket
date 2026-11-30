@@ -1,0 +1,71 @@
+﻿SONG 13  When I Grow Up · 长大以后 —— 词汇出处核对表
+
+判定规则（与 01 母版一致）：
+  · 本首词汇：每个单词必须与本首实唱歌词的英文单词逐字一致（忽略大小写）；
+    词形不同即视为不同词。
+  · 重点词组：必须是某一行歌词里连续出现的原文。
+
+【本首词汇 · 40 词，全部逐字出自歌词】
+01  grow            /ɡrəʊ/                 生长；种植；变得         ← 第 01 行：When I grow up, what will I be?
+02  doctor          /ˈdɒktə(r)/            医生；博士            ← 第 02 行：A doctor, a teacher, or maybe a chef.
+03  teacher         /ˈtiːtʃə(r)/           老师               ← 第 02 行：A doctor, a teacher, or maybe a chef.
+04  maybe           /ˈmeɪbiː/              也许               ← 第 02 行：A doctor, a teacher, or maybe a chef.
+05  chef            /ʃef/                  厨师               ← 第 02 行：A doctor, a teacher, or maybe a chef.
+06  pilot           /ˈpaɪlət/              飞行员              ← 第 03 行：A pilot can fly across the sky,
+07  fly             /flaɪ/                 飞翔               ← 第 03 行：A pilot can fly across the sky,
+08  across          /əˈkrɒs/               穿过；在对面           ← 第 03 行：A pilot can fly across the sky,
+09  artist          /ˈɑːtɪst/              艺术家              ← 第 04 行：An artist can paint dreams up high.
+10  paint           /peɪnt/                描绘               ← 第 04 行：An artist can paint dreams up high.
+11  dreams          /driːmz/               梦想               ← 第 04 行：An artist can paint dreams up high.
+12  high            /haɪ/                  高高的              ← 第 04 行：An artist can paint dreams up high.
+13  learn           /lɜːn/                 学习；得知            ← 第 05 行：I can learn, I can try,
+14  try             /traɪ/                 尝试               ← 第 05 行：I can learn, I can try,
+15  keep            /kiːp/                 守住               ← 第 06 行：Keep my dream up in the sky.
+16  dream           /driːm/                梦想               ← 第 06 行：Keep my dream up in the sky.
+17  helper          /ˈhelpə(r)/            帮手               ← 第 07 行：Be a helper, be a guide,
+18  guide           /ɡaɪd/                 导游；指南            ← 第 07 行：Be a helper, be a guide,
+19  jobs            /dʒɒbz/                职业               ← 第 08 行：There are many jobs to try.
+20  farmer          /ˈfɑːmə(r)/            农民               ← 第 09 行：A farmer grows food in the field,
+21  grows           /ɡrəʊz/                种植               ← 第 09 行：A farmer grows food in the field,
+22  food            /fuːd/                 食物               ← 第 09 行：A farmer grows food in the field,
+23  field           /fiːld/                田地               ← 第 09 行：A farmer grows food in the field,
+24  engineer        /ˌendʒɪˈniə(r)/        工程               ← 第 10 行：An engineer makes new things real.
+25  makes           /meɪks/                使；制作             ← 第 10 行：An engineer makes new things real.
+26  real            /rɪəl/                 真实的              ← 第 10 行：An engineer makes new things real.
+27  scientist       /ˈsaɪəntɪst/           科学家              ← 第 11 行：A scientist asks questions why,
+28  asks            /ɑːsks/                追问               ← 第 11 行：A scientist asks questions why,
+29  questions       /ˈkwestʃənz/           问题               ← 第 11 行：A scientist asks questions why,
+30  firefighter     /ˈfaɪəfaɪtə(r)/        消防员              ← 第 12 行：A firefighter is brave when dangers are nigh.
+31  brave           /breɪv/                勇敢的              ← 第 12 行：A firefighter is brave when dangers are nigh.
+32  dangers         /ˈdeɪndʒəz/            危险               ← 第 12 行：A firefighter is brave when dangers are nigh.
+33  coach           /kəʊtʃ/                教练; 马车           ← 第 13 行：A coach helps a team to play,
+34  helps           /helps/                帮助               ← 第 13 行：A coach helps a team to play,
+35  team            /tiːm/                 团队               ← 第 13 行：A coach helps a team to play,
+36  play            /pleɪ/                 玩；玩耍             ← 第 13 行：A coach helps a team to play,
+37  nurse           /nɜːs/                 护士               ← 第 14 行：A nurse cares for us every day.
+38  cares           /keəz/                 照顾               ← 第 14 行：A nurse cares for us every day.
+39  reporter        /rɪˈpɔːtə(r)/          记者，新             ← 第 15 行：A reporter shares what is true,
+40  shares          /ʃeəz/                 分享               ← 第 15 行：A reporter shares what is true,
+
+【重点词组 · 15 条，全部为歌词连续原文】
+  When I grow up             当我长大               ← 第 01 行：When I grow up, what will I be?
+  what will I be             我会成为什么             ← 第 01 行：When I grow up, what will I be?
+  A doctor, a teacher        医生、老师              ← 第 02 行：A doctor, a teacher, or maybe a chef.
+  fly across the sky         飞过天空               ← 第 03 行：A pilot can fly across the sky,
+  paint dreams up high       把梦想画得高高            ← 第 04 行：An artist can paint dreams up high.
+  do what is right           做正确的事              ← 第 19 行：Work with heart, do what is right,
+  shining bright             闪闪发亮               ← 第 20 行：My future can be shining bright.
+  I can learn                我能学习               ← 第 05 行：I can learn, I can try,
+  Keep my dream              守住梦想               ← 第 06 行：Keep my dream up in the sky.
+  many jobs to try           很多职业可尝试            ← 第 08 行：There are many jobs to try.
+  grows food in the field    在田里种粮食             ← 第 09 行：A farmer grows food in the field,
+  makes new things real      让新事物成真             ← 第 10 行：An engineer makes new things real.
+  asks questions why         追问为什么              ← 第 11 行：A scientist asks questions why,
+  helps a team to play       带团队比赛              ← 第 13 行：A coach helps a team to play,
+  A nurse cares for us       护士照顾我们             ← 第 14 行：A nurse cares for us every day.
+
+【实唱说明】
+  docx 歌词与实唱逐句一致（Whisper 双模型复核）。
+
+【最终复核】单词 40/40、重点词组 15/15 逐字出自歌词；非歌词内容 0 条。
+
