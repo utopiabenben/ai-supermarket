@@ -17,7 +17,8 @@ async function onSubmit() {
   try {
     await platform.login(email.value.trim(), password.value)
     Message.success('已接入 SaaS 中台')
-    router.push('/parent')
+    const redirect = String(router.currentRoute.value.query.redirect || '/parent')
+    router.push(redirect)
   } catch (e) {
     Message.error(e instanceof Error ? e.message : '登录失败')
   }

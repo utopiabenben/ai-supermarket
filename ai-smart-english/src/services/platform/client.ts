@@ -150,23 +150,18 @@ export async function fetchMyPoints() {
   })
 }
 
-/** App → Platform events (local/dev may omit signature; production should use BFF). */
+/**
+ * App → Platform events via local BFF (`/api/platform/events`).
+ * Secrets and HMAC stay on the server; browser never holds CLIENT_SECRET.
+ */
 export async function postPlatformEvent(input: {
   eventType: PlatformEventType
   idempotencyKey: string
   payload: Record<string, unknown>
 }) {
-  const tid = tenantId() || loadSession()?.tenantId
-  if (!tid) throw new Error('PLATFORM_TENANT_ID missing')
-
-  const headers: Record<string, string> = {
-    'content-type': 'application/json',
-    'x-tenant-id': tid,
-  }
-
-  const res = await fetch(`${apiBase()}/internal/events`, {
+  const res = await fetch('/api/platform/events', {
     method: 'POST',
-    headers,
+    headers: { 'content-type': 'application/json' },
     body: JSON.stringify({
       eventType: input.eventType,
       idempotencyKey: input.idempotencyKey,
@@ -176,6 +171,9 @@ export async function postPlatformEvent(input: {
           (input.payload.tenantAppId as string | undefined) ||
           tenantAppId() ||
           undefined,
+        accountId:
+          (input.payload.accountId as string | undefined) ||
+          loadSession()?.accountId,
       },
     }),
   })

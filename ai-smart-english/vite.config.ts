@@ -1,7 +1,9 @@
 import { fileURLToPath, URL } from 'node:url'
+import { loadEnv } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import type { Plugin } from 'vite'
 import { defineConfig } from 'vite'
+import { platformBffPlugin } from './server/platformBff'
 
 /**
  * 口语评测后端代理：
@@ -90,8 +92,15 @@ function speechPocApi(): Plugin {
   }
 }
 
-export default defineConfig({
-  plugins: [vue(), speechPocApi()],
+export default defineConfig(({ mode }) => {
+  // Load server-only secrets for BFF (not exposed as VITE_*)
+  const env = loadEnv(mode, process.cwd(), '')
+  for (const [k, v] of Object.entries(env)) {
+    if (!process.env[k]) process.env[k] = v
+  }
+
+  return {
+  plugins: [vue(), speechPocApi(), platformBffPlugin()],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
@@ -101,7 +110,7 @@ export default defineConfig({
     port: 5173,
     host: true,
     proxy: {
-      // SaaS 中台（Nest :3100）
+      // SaaS 中台公开 API（Nest :3100）— 事件走 /api/platform/events BFF
       '/platform-api': {
         target: 'http://127.0.0.1:3100',
         changeOrigin: true,
@@ -128,4 +137,5 @@ export default defineConfig({
       },
     },
   },
+}
 })
