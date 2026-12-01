@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import sys
@@ -27,6 +28,16 @@ app = Flask(__name__, static_folder=None)
 app.config["MAX_CONTENT_LENGTH"] = 120 * 1024 * 1024  # 120MB
 
 SONGS.mkdir(parents=True, exist_ok=True)
+
+
+@app.after_request
+def add_cors_headers(resp):
+    """Allow H5 / cross-origin audio fetches (mini-program uses domain whitelist)."""
+    resp.headers["Access-Control-Allow-Origin"] = "*"
+    resp.headers["Access-Control-Allow-Methods"] = "GET,POST,OPTIONS"
+    resp.headers["Access-Control-Allow-Headers"] = "Content-Type,Range"
+    resp.headers["Access-Control-Expose-Headers"] = "Content-Length,Content-Range,Accept-Ranges"
+    return resp
 
 
 def slugify(text: str) -> str:
@@ -293,12 +304,13 @@ def song_static(slug: str, path: str):
 
 def main():
     port = int((ROOT / ".port").read_text().strip()) if (ROOT / ".port").exists() else 8790
+    host = (os.environ.get("SONG_FACTORY_HOST") or "0.0.0.0").strip()
     print("=" * 56)
     print(" 歌曲工厂 Song Factory")
-    print(f" 后台新建: http://127.0.0.1:{port}/admin/")
-    print(f" 健康检查: http://127.0.0.1:{port}/api/health")
+    print(f" 后台新建: http://{host}:{port}/admin/")
+    print(f" 健康检查: http://{host}:{port}/api/health")
     print("=" * 56)
-    app.run(host="127.0.0.1", port=port, debug=False, threaded=True)
+    app.run(host=host, port=port, debug=False, threaded=True)
 
 
 if __name__ == "__main__":

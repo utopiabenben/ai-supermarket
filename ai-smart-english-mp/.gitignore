@@ -14,6 +14,7 @@ dist
 .env
 .env.development
 .env.production
+!.env.production.example
 unpackage
 
 # Editor directories and files

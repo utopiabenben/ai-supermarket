@@ -16,12 +16,9 @@ export type SongCatalog = {
 }
 
 function songBase() {
-  const meta = import.meta as ImportMeta & {
-    env?: Record<string, string | undefined>
-  }
   return (
-    meta.env?.VITE_SONG_BASE_URL ||
-    'http://127.0.0.1:8790'
+    import.meta.env.VITE_SONG_BASE_URL ||
+    'https://song.sharedao.site'
   ).replace(/\/$/, '')
 }
 

@@ -1,6 +1,6 @@
 {
     "name" : "AI Smart English",
-    "appid" : "",
+    "appid" : "wxa7ce01371234dd64",
     "description" : "AI Smart English 微信小程序（uni-app）",
     "versionName" : "0.1.0",
     "versionCode" : "100",
@@ -50,9 +50,9 @@
     "quickapp" : {},
     /* 小程序特有相关 */
     "mp-weixin" : {
-        "appid" : "",
+        "appid" : "wxa7ce01371234dd64",
         "setting" : {
-            "urlCheck" : false,
+            "urlCheck" : true,
             "es6" : true,
             "minified" : true
         },
