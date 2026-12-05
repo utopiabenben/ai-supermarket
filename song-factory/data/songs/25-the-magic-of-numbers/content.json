@@ -14,112 +14,183 @@
     {
       "en": "Numbers are magic, come and see,",
       "zh": "数字多么奇妙，快来看看，",
-      "keys": []
+      "keys": [
+        "numbers",
+        "magic"
+      ]
     },
     {
       "en": "They help us count so carefully.",
       "zh": "它们帮助我们仔细计算。",
-      "keys": []
+      "keys": [
+        "help",
+        "count",
+        "carefully"
+      ]
     },
     {
       "en": "Add two and three, what do we get?",
       "zh": "二加三，结果是多少？",
-      "keys": []
+      "keys": [
+        "add"
+      ]
     },
     {
       "en": "Five bright stars we won't forget.",
       "zh": "五颗闪亮的星星，永远记牢。",
-      "keys": []
+      "keys": [
+        "five",
+        "stars",
+        "won't",
+        "forget"
+      ]
     },
     {
       "en": "Plus and minus, big or small,",
       "zh": "加法与减法，数字有大有小，",
-      "keys": []
+      "keys": [
+        "plus",
+        "minus"
+      ]
     },
     {
       "en": "We can calculate them all.",
       "zh": "我们都能把它们算好。",
-      "keys": []
+      "keys": [
+        "calculate"
+      ]
     },
     {
       "en": "A circle, a square, a triangle, too,",
       "zh": "圆形、正方形，还有三角形，",
-      "keys": []
+      "keys": [
+        "circle",
+        "square",
+        "triangle"
+      ]
     },
     {
       "en": "Each has a shape for me and you.",
       "zh": "每一种形状都有自己的姓名。",
-      "keys": []
+      "keys": [
+        "shape"
+      ]
     },
     {
       "en": "Measure the length, count the mile,",
       "zh": "测量长度，数一数英里，",
-      "keys": []
+      "keys": [
+        "measure",
+        "length",
+        "count",
+        "mile"
+      ]
     },
     {
       "en": "Maths makes every problem worthwhile.",
       "zh": "数学让每个问题都有意义。",
-      "keys": []
+      "keys": [
+        "maths",
+        "problem",
+        "worthwhile"
+      ]
     },
     {
       "en": "Zero to a million, let's explore,",
       "zh": "从零到一百万，我们继续探索，",
-      "keys": []
+      "keys": [
+        "zero",
+        "million",
+        "explore"
+      ]
     },
     {
       "en": "Numbers open up a thousand doors.",
       "zh": "数字为我们打开无数扇门。",
-      "keys": []
+      "keys": [
+        "numbers",
+        "open",
+        "thousand"
+      ]
     },
     {
       "en": "A number tells us what we see,",
       "zh": "数字告诉我们眼前的数量，",
-      "keys": []
+      "keys": [
+        "number"
+      ]
     },
     {
       "en": "Addition joins them carefully.",
       "zh": "加法把它们仔细相加。",
-      "keys": []
+      "keys": [
+        "addition",
+        "carefully"
+      ]
     },
     {
       "en": "Twice the number, then divide,",
       "zh": "把数字加倍，再来除法计算，",
-      "keys": []
+      "keys": [
+        "twice",
+        "number"
+      ]
     },
     {
       "en": "A quarter makes one part inside.",
       "zh": "四分之一是其中的一份。",
-      "keys": []
+      "keys": [
+        "quarter"
+      ]
     },
     {
       "en": "Find the area, measure an inch,",
       "zh": "求出面积，量一量英寸，",
-      "keys": []
+      "keys": [
+        "area",
+        "measure",
+        "inch"
+      ]
     },
     {
       "en": "A double length is twice as much.",
       "zh": "长度加倍，就是两倍的尺寸。",
-      "keys": []
+      "keys": [
+        "double",
+        "length",
+        "twice"
+      ]
     },
     {
       "en": "The average helps us compare,",
       "zh": "平均数帮助我们比较，",
-      "keys": []
+      "keys": [
+        "average"
+      ]
     },
     {
       "en": "A degree can measure heat in air.",
       "zh": "度数也能测量空气的冷热。",
-      "keys": []
+      "keys": [
+        "degree",
+        "measure"
+      ]
     },
     {
       "en": "A metre, a figure, equal and clear,",
       "zh": "米、数字，相等而清晰，",
-      "keys": []
+      "keys": [
+        "metre",
+        "figure",
+        "equal"
+      ]
     },
     {
       "en": "Maths makes the answer appear.",
       "zh": "数学让答案逐渐显现。",
-      "keys": []
+      "keys": [
+        "maths"
+      ]
     }
   ],
   "timeline": [
@@ -210,6 +281,352 @@
     {
       "start": 66.98,
       "end": 70.98
+    }
+  ],
+  "vocab": [
+    {
+      "en": "numbers",
+      "ipa": "/ˈnʌmbəz/",
+      "zh": "数字"
+    },
+    {
+      "en": "magic",
+      "ipa": "/ˈmædʒɪk/",
+      "zh": "魔法"
+    },
+    {
+      "en": "count",
+      "ipa": "/kaʊnt/",
+      "zh": "数数；计算"
+    },
+    {
+      "en": "help",
+      "ipa": "/help/",
+      "zh": "帮助"
+    },
+    {
+      "en": "carefully",
+      "ipa": "/ˈkeəfəli/",
+      "zh": "仔细地"
+    },
+    {
+      "en": "add",
+      "ipa": "/æd/",
+      "zh": "加；增加"
+    },
+    {
+      "en": "five",
+      "ipa": "/faɪv/",
+      "zh": "五"
+    },
+    {
+      "en": "stars",
+      "ipa": "/stɑːz/",
+      "zh": "星星"
+    },
+    {
+      "en": "won't",
+      "ipa": "/wəʊnt/",
+      "zh": "不会"
+    },
+    {
+      "en": "forget",
+      "ipa": "/fəˈɡet/",
+      "zh": "忘记"
+    },
+    {
+      "en": "plus",
+      "ipa": "/plʌs/",
+      "zh": "加；加上"
+    },
+    {
+      "en": "minus",
+      "ipa": "/ˈmaɪnəs/",
+      "zh": "减；减去"
+    },
+    {
+      "en": "calculate",
+      "ipa": "/ˈkælkjuleɪt/",
+      "zh": "计算"
+    },
+    {
+      "en": "circle",
+      "ipa": "/ˈsɜːkl/",
+      "zh": "圆；圆圈；圆形"
+    },
+    {
+      "en": "square",
+      "ipa": "/skweə(r)/",
+      "zh": "广场"
+    },
+    {
+      "en": "triangle",
+      "ipa": "/ˈtraɪæŋɡl/",
+      "zh": "三角形"
+    },
+    {
+      "en": "shape",
+      "ipa": "/ʃeɪp/",
+      "zh": "形状"
+    },
+    {
+      "en": "mile",
+      "ipa": "/maɪl/",
+      "zh": "英里"
+    },
+    {
+      "en": "measure",
+      "ipa": "/ˈmeʒə(r)/",
+      "zh": "测量"
+    },
+    {
+      "en": "length",
+      "ipa": "/leŋθ/",
+      "zh": "长度"
+    },
+    {
+      "en": "maths",
+      "ipa": "/mæθs/",
+      "zh": "数学"
+    },
+    {
+      "en": "problem",
+      "ipa": "/ˈprɒbləm/",
+      "zh": "难题"
+    },
+    {
+      "en": "worthwhile",
+      "ipa": "/ˌwɜːθˈwaɪl/",
+      "zh": "值得的"
+    },
+    {
+      "en": "zero",
+      "ipa": "/ˈzɪərəʊ/",
+      "zh": "um. 零；零"
+    },
+    {
+      "en": "million",
+      "ipa": "/ˈmɪljən/",
+      "zh": "百万"
+    },
+    {
+      "en": "explore",
+      "ipa": "/ɪkˈsplɔː(r)/",
+      "zh": "探险；探索"
+    },
+    {
+      "en": "open",
+      "ipa": "/ˈəʊpən/",
+      "zh": "打开"
+    },
+    {
+      "en": "thousand",
+      "ipa": "/ˈθaʊzənd/",
+      "zh": "千百"
+    },
+    {
+      "en": "number",
+      "ipa": "/ˈnʌmbə(r)/",
+      "zh": "数字；号码；数量"
+    },
+    {
+      "en": "addition",
+      "ipa": "/əˈdɪʃn/",
+      "zh": "加法；增加"
+    },
+    {
+      "en": "twice",
+      "ipa": "/twaɪs/",
+      "zh": "两次；两倍"
+    },
+    {
+      "en": "quarter",
+      "ipa": "/ˈkwɔːtə(r)/",
+      "zh": "四分之一；一刻钟"
+    },
+    {
+      "en": "area",
+      "ipa": "/ˈeəriə/",
+      "zh": "面积；地区"
+    },
+    {
+      "en": "inch",
+      "ipa": "/ɪntʃ/",
+      "zh": "英寸"
+    },
+    {
+      "en": "double",
+      "ipa": "/ˈdʌbl/",
+      "zh": "双倍的；加倍；双倍"
+    },
+    {
+      "en": "average",
+      "ipa": "/ˈævərɪdʒ/",
+      "zh": "平均数；平均的；平均"
+    },
+    {
+      "en": "degree",
+      "ipa": "/dɪˈɡriː/",
+      "zh": "度数；学位"
+    },
+    {
+      "en": "metre",
+      "ipa": "/ˈmiːtə(r)/",
+      "zh": "米；公尺"
+    },
+    {
+      "en": "equal",
+      "ipa": "/ˈiːkwəl/",
+      "zh": "相等的；平等的"
+    },
+    {
+      "en": "figure",
+      "ipa": "/ˈfɪɡə(r)/",
+      "zh": "数字；图形"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 数字魔法",
+      "items": [
+        {
+          "en": "Add two and three",
+          "zh": "二加三"
+        },
+        {
+          "en": "Numbers are magic",
+          "zh": "数字有魔法"
+        },
+        {
+          "en": "come and see",
+          "zh": "快来看看"
+        },
+        {
+          "en": "They help us count",
+          "zh": "它们帮我们数数"
+        },
+        {
+          "en": "so carefully",
+          "zh": "认认真真地"
+        },
+        {
+          "en": "what do we get",
+          "zh": "我们得到什么"
+        },
+        {
+          "en": "Five bright stars",
+          "zh": "五颗亮星星"
+        },
+        {
+          "en": "we won't forget",
+          "zh": "我们不会忘记"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 加减与形状",
+      "items": [
+        {
+          "en": "Plus and minus",
+          "zh": "加与减"
+        },
+        {
+          "en": "big or small",
+          "zh": "或大或小"
+        },
+        {
+          "en": "We can calculate them all",
+          "zh": "我们都能算出来"
+        },
+        {
+          "en": "a triangle, too",
+          "zh": "还有三角形"
+        },
+        {
+          "en": "Each has a shape",
+          "zh": "各有各的形状"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 从零到百万",
+      "items": [
+        {
+          "en": "Measure the length",
+          "zh": "测量长度"
+        },
+        {
+          "en": "count the mile",
+          "zh": "数一数里程"
+        },
+        {
+          "en": "Maths makes every problem worthwhile",
+          "zh": "数学让每道题都值得"
+        },
+        {
+          "en": "Zero to a million",
+          "zh": "从零到一百万"
+        },
+        {
+          "en": "let's explore",
+          "zh": "一起去探索"
+        },
+        {
+          "en": "Numbers open up a thousand doors",
+          "zh": "数字打开千百扇门"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 加法与等分",
+      "items": [
+        {
+          "en": "Addition joins them carefully",
+          "zh": "加法把它们仔细合起来"
+        },
+        {
+          "en": "then divide",
+          "zh": "然后再相除"
+        },
+        {
+          "en": "A quarter makes one part inside",
+          "zh": "四分之一是其中一份"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 面积与度数",
+      "items": [
+        {
+          "en": "Find the area",
+          "zh": "求出面积"
+        },
+        {
+          "en": "measure an inch",
+          "zh": "量一寸"
+        },
+        {
+          "en": "A double length",
+          "zh": "两倍的长度"
+        },
+        {
+          "en": "The average helps us compare",
+          "zh": "平均数帮我们比较"
+        },
+        {
+          "en": "A degree can measure heat in air",
+          "zh": "一度可以量出气温"
+        }
+      ]
+    },
+    {
+      "group": "Verse 5 · 答案出现",
+      "items": [
+        {
+          "en": "Maths makes the answer appear",
+          "zh": "数学让答案显现"
+        }
+      ]
     }
   ]
 }

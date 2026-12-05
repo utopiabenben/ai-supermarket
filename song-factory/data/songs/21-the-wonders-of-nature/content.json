@@ -14,92 +14,152 @@
     {
       "en": "The sun is shining, the sky is blue,",
       "zh": "阳光灿烂，天空湛蓝，",
-      "keys": []
+      "keys": [
+        "sky"
+      ]
     },
     {
       "en": "The wind is dancing, the clouds drift through.",
       "zh": "微风起舞，白云轻轻飘散。",
-      "keys": []
+      "keys": [
+        "wind",
+        "dancing",
+        "clouds",
+        "drift"
+      ]
     },
     {
       "en": "The rain may fall, the snow may glow,",
       "zh": "雨会落下，雪会闪耀，",
-      "keys": []
+      "keys": [
+        "rain",
+        "snow",
+        "glow"
+      ]
     },
     {
       "en": "A rainbow paints the world below.",
       "zh": "彩虹为大地披上七彩外衣。",
-      "keys": []
+      "keys": [
+        "rainbow",
+        "paints",
+        "world",
+        "below"
+      ]
     },
     {
       "en": "In sunny fields and forests green,",
       "zh": "在阳光照耀的田野与绿林间，",
-      "keys": []
+      "keys": [
+        "sunny",
+        "fields",
+        "forests"
+      ]
     },
     {
       "en": "Nature makes the loveliest scene.",
       "zh": "大自然展现最美的画面。",
-      "keys": []
+      "keys": [
+        "nature",
+        "loveliest",
+        "scene"
+      ]
     },
     {
       "en": "When thunder rolls and lightning flies,",
       "zh": "雷声滚滚，闪电划过天际，",
-      "keys": []
+      "keys": [
+        "thunder",
+        "rolls",
+        "lightning",
+        "flies"
+      ]
     },
     {
       "en": "We watch the wonder in the skies.",
       "zh": "我们仰望天空的神奇。",
-      "keys": []
+      "keys": [
+        "wonder"
+      ]
     },
     {
       "en": "Oh, nature, nature, wild and free,",
       "zh": "哦，大自然啊，自由而美丽，",
-      "keys": []
+      "keys": [
+        "nature"
+      ]
     },
     {
       "en": "You bring a thousand songs to me.",
       "zh": "你为我带来千千万万首歌。",
-      "keys": []
+      "keys": [
+        "bring",
+        "thousand",
+        "songs"
+      ]
     },
     {
       "en": "Through every season, come what may,",
       "zh": "无论四季如何更迭，",
-      "keys": []
+      "keys": [
+        "season"
+      ]
     },
     {
       "en": "Your beauty brightens every day.",
       "zh": "你的美丽照亮每一天。",
-      "keys": []
+      "keys": [
+        "beauty",
+        "brightens"
+      ]
     },
     {
       "en": "Cloudy mornings, foggy skies,",
       "zh": "多云的清晨，雾气弥漫，",
-      "keys": []
+      "keys": [
+        "cloudy",
+        "mornings",
+        "foggy"
+      ]
     },
     {
       "en": "The weather changes before our eyes.",
       "zh": "天气就在我们眼前不断变换。",
-      "keys": []
+      "keys": [
+        "weather",
+        "changes",
+        "before"
+      ]
     },
     {
       "en": "Rainy days can cool the air,",
       "zh": "下雨的日子让空气清凉，",
-      "keys": []
+      "keys": [
+        "rainy",
+        "cool"
+      ]
     },
     {
       "en": "The atmosphere is everywhere.",
       "zh": "大气环绕着我们每一个地方。",
-      "keys": []
+      "keys": [
+        "atmosphere"
+      ]
     },
     {
       "en": "When winter comes, the lakes may freeze,",
       "zh": "冬天到来，湖面可能结冰，",
-      "keys": []
+      "keys": [
+        "winter",
+        "freeze"
+      ]
     },
     {
       "en": "Soft white clouds float through the breeze.",
       "zh": "柔软的白云随风轻轻飘行。",
-      "keys": []
+      "keys": [
+        "clouds"
+      ]
     }
   ],
   "timeline": [
@@ -174,6 +234,315 @@
     {
       "start": 146.12,
       "end": 150.12
+    }
+  ],
+  "vocab": [
+    {
+      "en": "sky",
+      "ipa": "/skaɪ/",
+      "zh": "天空"
+    },
+    {
+      "en": "wind",
+      "ipa": "/wɪnd/",
+      "zh": "风"
+    },
+    {
+      "en": "dancing",
+      "ipa": "/ˈdɑːnsɪŋ/",
+      "zh": "起舞"
+    },
+    {
+      "en": "clouds",
+      "ipa": "/klaʊdz/",
+      "zh": "云朵"
+    },
+    {
+      "en": "drift",
+      "ipa": "/drɪft/",
+      "zh": "飘过"
+    },
+    {
+      "en": "rain",
+      "ipa": "/reɪn/",
+      "zh": "雨；下雨"
+    },
+    {
+      "en": "snow",
+      "ipa": "/snəʊ/",
+      "zh": "雪；下雪"
+    },
+    {
+      "en": "glow",
+      "ipa": "/ɡləʊ/",
+      "zh": "发光"
+    },
+    {
+      "en": "rainbow",
+      "ipa": "/ˈreɪnbəʊ/",
+      "zh": "彩虹"
+    },
+    {
+      "en": "paints",
+      "ipa": "/peɪnts/",
+      "zh": "描绘"
+    },
+    {
+      "en": "world",
+      "ipa": "/wɜːld/",
+      "zh": "世界"
+    },
+    {
+      "en": "below",
+      "ipa": "/bɪˈləʊ/",
+      "zh": "下方"
+    },
+    {
+      "en": "sunny",
+      "ipa": "/ˈsʌni/",
+      "zh": "晴朗的"
+    },
+    {
+      "en": "fields",
+      "ipa": "/fiːldz/",
+      "zh": "田野"
+    },
+    {
+      "en": "forests",
+      "ipa": "/ˈfɒrɪsts/",
+      "zh": "森林"
+    },
+    {
+      "en": "nature",
+      "ipa": "/ˈneɪtʃə(r)/",
+      "zh": "自然；本性"
+    },
+    {
+      "en": "loveliest",
+      "ipa": "/ˈlʌvliɪst/",
+      "zh": "最美的"
+    },
+    {
+      "en": "scene",
+      "ipa": "/siːn/",
+      "zh": "景致"
+    },
+    {
+      "en": "lightning",
+      "ipa": "/ˈlaɪtnɪŋ/",
+      "zh": "闪电"
+    },
+    {
+      "en": "thunder",
+      "ipa": "/ˈθʌndə(r)/",
+      "zh": "雷；雷声"
+    },
+    {
+      "en": "rolls",
+      "ipa": "/rəʊlz/",
+      "zh": "滚过"
+    },
+    {
+      "en": "flies",
+      "ipa": "/flaɪz/",
+      "zh": "划过"
+    },
+    {
+      "en": "wonder",
+      "ipa": "/ˈwʌndə(r)/",
+      "zh": "奇妙"
+    },
+    {
+      "en": "bring",
+      "ipa": "/brɪŋ/",
+      "zh": "带来"
+    },
+    {
+      "en": "thousand",
+      "ipa": "/ˈθaʊzənd/",
+      "zh": "千百"
+    },
+    {
+      "en": "songs",
+      "ipa": "/sɒŋz/",
+      "zh": "歌"
+    },
+    {
+      "en": "season",
+      "ipa": "/ˈsiːzn/",
+      "zh": "季节"
+    },
+    {
+      "en": "beauty",
+      "ipa": "/ˈbjuːti/",
+      "zh": "美好"
+    },
+    {
+      "en": "brightens",
+      "ipa": "/ˈbraɪtənz/",
+      "zh": "照亮"
+    },
+    {
+      "en": "cloudy",
+      "ipa": "/ˈklaʊdi/",
+      "zh": "多云的"
+    },
+    {
+      "en": "mornings",
+      "ipa": "/ˈmɔːnɪŋz/",
+      "zh": "清晨"
+    },
+    {
+      "en": "foggy",
+      "ipa": "/ˈfɒɡi/",
+      "zh": "雾蒙蒙的"
+    },
+    {
+      "en": "weather",
+      "ipa": "/ˈweðə(r)/",
+      "zh": "天气"
+    },
+    {
+      "en": "changes",
+      "ipa": "/ˈtʃeɪndʒɪz/",
+      "zh": "变化"
+    },
+    {
+      "en": "before",
+      "ipa": "/bɪˈfɔː(r)/",
+      "zh": "在…之前"
+    },
+    {
+      "en": "rainy",
+      "ipa": "/ˈreɪni/",
+      "zh": "多雨的"
+    },
+    {
+      "en": "cool",
+      "ipa": "/kuːl/",
+      "zh": "清凉的"
+    },
+    {
+      "en": "atmosphere",
+      "ipa": "/ˈætməsfɪə(r)/",
+      "zh": "大气；氛围"
+    },
+    {
+      "en": "freeze",
+      "ipa": "/friːz/",
+      "zh": "结冰；冻结"
+    },
+    {
+      "en": "winter",
+      "ipa": "/ˈwɪntə(r)/",
+      "zh": "冬天"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 阳光与天空",
+      "items": [
+        {
+          "en": "The sun is shining",
+          "zh": "阳光正在照耀"
+        },
+        {
+          "en": "The wind is dancing",
+          "zh": "微风在起舞"
+        },
+        {
+          "en": "clouds drift through",
+          "zh": "白云飘过"
+        },
+        {
+          "en": "the sky is blue",
+          "zh": "天空湛蓝"
+        },
+        {
+          "en": "the clouds drift through",
+          "zh": "白云轻轻飘过"
+        },
+        {
+          "en": "The rain may fall",
+          "zh": "雨会落下"
+        },
+        {
+          "en": "A rainbow paints the world below",
+          "zh": "彩虹为大地披上色彩"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 自由的大自然",
+      "items": [
+        {
+          "en": "Through every season",
+          "zh": "穿过每一个季节"
+        },
+        {
+          "en": "wild and free",
+          "zh": "自由自在"
+        },
+        {
+          "en": "a thousand songs",
+          "zh": "千千万万首歌"
+        },
+        {
+          "en": "brightens every day",
+          "zh": "照亮每一天"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 田野与森林",
+      "items": [
+        {
+          "en": "In sunny fields",
+          "zh": "在阳光照耀的田野"
+        },
+        {
+          "en": "Nature makes the loveliest scene",
+          "zh": "大自然展现最美的画面"
+        },
+        {
+          "en": "When thunder rolls",
+          "zh": "雷声滚滚"
+        },
+        {
+          "en": "the wonder in the skies",
+          "zh": "天空中的奇妙"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 多变的天气",
+      "items": [
+        {
+          "en": "The weather changes",
+          "zh": "天气不断变化"
+        },
+        {
+          "en": "Rainy days can cool the air",
+          "zh": "雨天让空气变清凉"
+        },
+        {
+          "en": "The atmosphere is everywhere",
+          "zh": "大气无处不在"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 冬日的湖",
+      "items": [
+        {
+          "en": "the lakes may freeze",
+          "zh": "湖面可能结冰"
+        },
+        {
+          "en": "Soft white clouds",
+          "zh": "柔软的白云"
+        }
+      ]
     }
   ]
 }

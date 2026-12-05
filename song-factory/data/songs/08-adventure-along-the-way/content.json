@@ -14,87 +14,129 @@
     {
       "en": "Take your passport, pack your luggage tight,",
       "zh": "带上护照，把行李收拾妥当，",
-      "keys": []
+      "keys": [
+        "passport",
+        "luggage"
+      ]
     },
     {
       "en": "Our journey starts in the morning light.",
       "zh": "我们的旅程在晨光中开始。",
-      "keys": []
+      "keys": [
+        "journey"
+      ]
     },
     {
       "en": "We travel together, come what may,",
       "zh": "无论遇到什么，我们都一起旅行，",
-      "keys": []
+      "keys": [
+        "travel",
+        "together"
+      ]
     },
     {
       "en": "A happy trip is on its way!",
       "zh": "一场快乐的旅途就要出发！",
-      "keys": []
+      "keys": [
+        "trip"
+      ]
     },
     {
       "en": "We visit a country far and wide,",
       "zh": "我们去参观一个辽阔的国家，",
-      "keys": []
+      "keys": [
+        "visit",
+        "country"
+      ]
     },
     {
       "en": "Across the hills, with friends beside.",
       "zh": "穿过山丘，朋友们就在身旁。",
-      "keys": []
+      "keys": [
+        "across"
+      ]
     },
     {
       "en": "A foreign visitor waves hello,",
       "zh": "一位外国游客挥手问好，",
-      "keys": []
+      "keys": [
+        "foreign",
+        "visitor"
+      ]
     },
     {
       "en": "Along the road, we watch things grow.",
       "zh": "沿着道路，我们看见万物生长。",
-      "keys": []
+      "keys": [
+        "along"
+      ]
     },
     {
       "en": "Our guide has a map to show,",
       "zh": "导游拿出地图给我们看，",
-      "keys": []
+      "keys": [
+        "guide",
+        "map"
+      ]
     },
     {
       "en": "Every tourist follows where we go.",
       "zh": "每一位游客都跟着我们的路线前行。",
-      "keys": []
+      "keys": [
+        "tourist"
+      ]
     },
     {
       "en": "A passenger smiles upon the train,",
       "zh": "火车上的乘客面带微笑，",
-      "keys": []
+      "keys": [
+        "passenger"
+      ]
     },
     {
       "en": "We tour the town and back again.",
       "zh": "我们游览小镇，再一路返回。",
-      "keys": []
+      "keys": [
+        "tour"
+      ]
     },
     {
       "en": "What a lovely view, what a lovely sight,",
       "zh": "多么可爱的景色，多么美丽的风光，",
-      "keys": []
+      "keys": [
+        "view",
+        "sight"
+      ]
     },
     {
       "en": "The landscape shines in golden light.",
       "zh": "金色的阳光照亮了整片风景。",
-      "keys": []
+      "keys": [
+        "landscape"
+      ]
     },
     {
       "en": "We walk along the beach so blue,",
       "zh": "我们沿着蔚蓝的海滩漫步，",
-      "keys": []
+      "keys": [
+        "along",
+        "beach"
+      ]
     },
     {
       "en": "And explore the world with you!",
       "zh": "和你一起探索这个世界！",
-      "keys": []
+      "keys": [
+        "explore"
+      ]
     },
     {
       "en": "We camp in the countryside tonight,",
       "zh": "今晚我们在乡间露营，",
-      "keys": []
+      "keys": [
+        "camp",
+        "countryside"
+      ]
     },
     {
       "en": "Stars above us sparkle bright.",
@@ -104,27 +146,37 @@
     {
       "en": "We climb a hill to greet the day,",
       "zh": "我们爬上山丘，迎接新的一天，",
-      "keys": []
+      "keys": [
+        "climb"
+      ]
     },
     {
       "en": "And dream of traveling abroad someday.",
       "zh": "也梦想着有一天去国外旅行。",
-      "keys": []
+      "keys": [
+        "abroad"
+      ]
     },
     {
       "en": "Every visitor has stories to share,",
       "zh": "每一位游客都有故事可以分享，",
-      "keys": []
+      "keys": [
+        "visitor"
+      ]
     },
     {
       "en": "Every journey takes us somewhere.",
       "zh": "每一段旅程都会带我们去往某个地方。",
-      "keys": []
+      "keys": [
+        "journey"
+      ]
     },
     {
       "en": "From hotel doors to ocean blue,",
       "zh": "从酒店门口到蔚蓝的海洋，",
-      "keys": []
+      "keys": [
+        "hotel"
+      ]
     },
     {
       "en": "The world is waiting there for you!",
@@ -228,6 +280,235 @@
     {
       "start": 104.9,
       "end": 108.9
+    }
+  ],
+  "vocab": [
+    {
+      "en": "passport",
+      "ipa": "/ˈpɑːspɔːt/",
+      "zh": "护照"
+    },
+    {
+      "en": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "zh": "行李"
+    },
+    {
+      "en": "journey",
+      "ipa": "/ˈdʒɜːni/",
+      "zh": "旅行；行程"
+    },
+    {
+      "en": "travel",
+      "ipa": "/ˈtrævəl/",
+      "zh": "旅行"
+    },
+    {
+      "en": "together",
+      "ipa": "/təˈɡeðə(r)/",
+      "zh": "一起；共同"
+    },
+    {
+      "en": "trip",
+      "ipa": "/trɪp/",
+      "zh": "短途旅行"
+    },
+    {
+      "en": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "zh": "参观；拜访"
+    },
+    {
+      "en": "country",
+      "ipa": "/ˈkʌntri/",
+      "zh": "国家；乡村"
+    },
+    {
+      "en": "across",
+      "ipa": "/əˈkrɒs/",
+      "zh": "穿过；在对面"
+    },
+    {
+      "en": "visitor",
+      "ipa": "/ˈvɪzɪtə(r)/",
+      "zh": "访问者；参观者"
+    },
+    {
+      "en": "foreign",
+      "ipa": "/ˈfɒrən/",
+      "zh": "外国的"
+    },
+    {
+      "en": "along",
+      "ipa": "/əˈlɒŋ/",
+      "zh": "沿着；向前"
+    },
+    {
+      "en": "guide",
+      "ipa": "/ɡaɪd/",
+      "zh": "导游；指南"
+    },
+    {
+      "en": "map",
+      "ipa": "/mæp/",
+      "zh": "地图"
+    },
+    {
+      "en": "tourist",
+      "ipa": "/ˈtʊərɪst/",
+      "zh": "旅行者；观光者"
+    },
+    {
+      "en": "passenger",
+      "ipa": "/ˈpæsɪndʒə(r)/",
+      "zh": "乘客"
+    },
+    {
+      "en": "tour",
+      "ipa": "/tɔː(r)/",
+      "zh": "旅行；游览"
+    },
+    {
+      "en": "sight",
+      "ipa": "/saɪt/",
+      "zh": "视力；风景；看见"
+    },
+    {
+      "en": "view",
+      "ipa": "/vjuː/",
+      "zh": "景色；看法"
+    },
+    {
+      "en": "landscape",
+      "ipa": "/ˈlændskeɪp/",
+      "zh": "风景；景色"
+    },
+    {
+      "en": "beach",
+      "ipa": "/biːtʃ/",
+      "zh": "海滨；海滩"
+    },
+    {
+      "en": "explore",
+      "ipa": "/ɪkˈsplɔː(r)/",
+      "zh": "探险；探索"
+    },
+    {
+      "en": "countryside",
+      "ipa": "/ˈkʌntrisaɪd/",
+      "zh": "乡下；农村"
+    },
+    {
+      "en": "camp",
+      "ipa": "/kæmp/",
+      "zh": "营地；露营"
+    },
+    {
+      "en": "climb",
+      "ipa": "/klaɪm/",
+      "zh": "攀爬"
+    },
+    {
+      "en": "abroad",
+      "ipa": "/əˈbrɔːd/",
+      "zh": "在国外；到国外"
+    },
+    {
+      "en": "hotel",
+      "ipa": "/həʊˈtel/",
+      "zh": "宾馆；酒店"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 收拾行囊",
+      "items": [
+        {
+          "en": "pack your luggage",
+          "zh": "收拾行李"
+        },
+        {
+          "en": "Our journey starts",
+          "zh": "我们的旅程开始了"
+        },
+        {
+          "en": "travel together",
+          "zh": "一起旅行"
+        },
+        {
+          "en": "A happy trip",
+          "zh": "一段快乐的旅行"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 穿越不同的地方",
+      "items": [
+        {
+          "en": "visit a country",
+          "zh": "参观一个国家"
+        },
+        {
+          "en": "Across the hills",
+          "zh": "穿过山丘"
+        },
+        {
+          "en": "A foreign visitor",
+          "zh": "一位外国游客"
+        },
+        {
+          "en": "Along the road",
+          "zh": "沿着道路"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 跟着导游走",
+      "items": [
+        {
+          "en": "upon the train",
+          "zh": "在火车上"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 美丽的风景",
+      "items": [
+        {
+          "en": "a lovely view",
+          "zh": "美丽的景色"
+        },
+        {
+          "en": "walk along the beach",
+          "zh": "沿着海滩漫步"
+        },
+        {
+          "en": "explore the world",
+          "zh": "探索世界"
+        }
+      ]
+    },
+    {
+      "group": "Verse 5 · 在乡间露营",
+      "items": [
+        {
+          "en": "camp in the countryside",
+          "zh": "在乡间露营"
+        },
+        {
+          "en": "traveling abroad",
+          "zh": "到国外旅行"
+        }
+      ]
+    },
+    {
+      "group": "Verse 6 · 珍藏回忆",
+      "items": [
+        {
+          "en": "stories to share",
+          "zh": "可以分享的故事"
+        }
+      ]
     }
   ]
 }

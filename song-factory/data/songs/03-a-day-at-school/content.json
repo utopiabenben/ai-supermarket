@@ -14,142 +14,213 @@
     {
       "en": "I like my lessons; learning is easy,",
       "zh": "我喜欢上课，学习其实很容易，",
-      "keys": []
+      "keys": [
+        "easy"
+      ]
     },
     {
       "en": "I choose a course that feels just right.",
       "zh": "我选择一门适合自己的课程。",
-      "keys": []
+      "keys": [
+        "course"
+      ]
     },
     {
       "en": "I control my time and create a plan,",
       "zh": "我管理好时间，制定一个计划，",
-      "keys": []
+      "keys": [
+        "control",
+        "create",
+        "plan"
+      ]
     },
     {
       "en": "I record new things with all my might.",
       "zh": "我尽自己最大的努力，记录新的知识。",
-      "keys": []
+      "keys": [
+        "record"
+      ]
     },
     {
       "en": "I continue on; I develop each day,",
       "zh": "我每天坚持学习，不断成长，",
-      "keys": []
+      "keys": [
+        "continue",
+        "develop"
+      ]
     },
     {
       "en": "My teachers encourage me to try.",
       "zh": "老师鼓励我勇敢尝试。",
-      "keys": []
+      "keys": [
+        "encourage"
+      ]
     },
     {
       "en": "Good reading has a lovely effect,",
       "zh": "良好的阅读会带来积极的影响，",
-      "keys": []
+      "keys": [
+        "effect"
+      ]
     },
     {
       "en": "I underline new words as they pass by.",
       "zh": "遇到新单词，我会把它们划出来。",
-      "keys": []
+      "keys": [
+        "underline"
+      ]
     },
     {
       "en": "A creative mind can easily see,",
       "zh": "有创造力的头脑能够轻松发现，",
-      "keys": []
+      "keys": [
+        "creative",
+        "easily"
+      ]
     },
     {
       "en": "New things to discover in the world.",
       "zh": "这个世界上还有许多新鲜事物。",
-      "keys": []
+      "keys": [
+        "discover"
+      ]
     },
     {
       "en": "Pictures remind me what I have learned,",
       "zh": "图片会提醒我曾经学过的内容，",
-      "keys": []
+      "keys": [
+        "remind"
+      ]
     },
     {
       "en": "I collect bright ideas, like flags unfurled.",
       "zh": "我把闪亮的想法一一收集起来。",
-      "keys": []
+      "keys": [
+        "collect"
+      ]
     },
     {
       "en": "I connect each word inside my diary,",
       "zh": "我把每个单词联系起来，写进日记，",
-      "keys": []
+      "keys": [
+        "connect",
+        "diary"
+      ]
     },
     {
       "en": "I write a daily note or two.",
       "zh": "每天记录一两条内容。",
-      "keys": []
+      "keys": [
+        "daily"
+      ]
     },
     {
       "en": "I never copy without thinking,",
       "zh": "我不会不加思考地照抄，",
-      "keys": []
+      "keys": [
+        "copy"
+      ]
     },
     {
       "en": "I recognize what is old and new.",
       "zh": "我学会辨认哪些是旧知识，哪些是新知识。",
-      "keys": []
+      "keys": [
+        "recognize"
+      ]
     },
     {
       "en": "My application starts with one small step,",
       "zh": "我的申请从一个小小的步骤开始，",
-      "keys": []
+      "keys": [
+        "application"
+      ]
     },
     {
       "en": "An elementary task can help me work.",
       "zh": "一项基础任务也能帮助我完成工作。",
-      "keys": []
+      "keys": [
+        "elementary",
+        "work"
+      ]
     },
     {
       "en": "I learn and know by asking why,",
       "zh": "我通过提出问题来学习和了解，",
-      "keys": []
+      "keys": [
+        "learn",
+        "know"
+      ]
     },
     {
       "en": "I study with friends; no question should lurk.",
       "zh": "我和朋友一起学习，不放过任何疑问。",
-      "keys": []
+      "keys": [
+        "study"
+      ]
     },
     {
       "en": "Each experience helps me grow,",
       "zh": "每一次经历都帮助我成长，",
-      "keys": []
+      "keys": [
+        "experience"
+      ]
     },
     {
       "en": "I make a plan and decision too.",
       "zh": "我制定计划，也做出决定。",
-      "keys": []
+      "keys": [
+        "plan",
+        "decision"
+      ]
     },
     {
       "en": "I understand more when we work together,",
       "zh": "和大家一起学习时，我会理解得更多，",
-      "keys": []
+      "keys": [
+        "understand",
+        "work",
+        "together"
+      ]
     },
     {
       "en": "Then take a rest before we start anew.",
       "zh": "然后休息一下，再重新开始。",
-      "keys": []
+      "keys": [
+        "rest"
+      ]
     },
     {
       "en": "I make a list of knowledge to explore,",
       "zh": "我列出想要探索的知识清单，",
-      "keys": []
+      "keys": [
+        "list",
+        "knowledge"
+      ]
     },
     {
       "en": "I focus on the task in front of me.",
       "zh": "把注意力集中在眼前的任务上。",
-      "keys": []
+      "keys": [
+        "focus"
+      ]
     },
     {
       "en": "A model helps me master a skill,",
       "zh": "一个模型帮助我掌握一项技能，",
-      "keys": []
+      "keys": [
+        "model",
+        "master"
+      ]
     },
     {
       "en": "I print my work and review it carefully.",
       "zh": "我打印自己的作品，并认真复习检查。",
-      "keys": []
+      "keys": [
+        "print",
+        "work",
+        "review",
+        "carefully"
+      ]
     }
   ],
   "timeline": [
@@ -264,6 +335,357 @@
     {
       "start": 117.4,
       "end": 121.4
+    }
+  ],
+  "vocab": [
+    {
+      "en": "easy",
+      "ipa": "/ˈiːzi/",
+      "zh": "容易的"
+    },
+    {
+      "en": "course",
+      "ipa": "/kɔːs/",
+      "zh": "课程；过程"
+    },
+    {
+      "en": "control",
+      "ipa": "/kənˈtrəʊl/",
+      "zh": "控制"
+    },
+    {
+      "en": "create",
+      "ipa": "/kriˈeɪt/",
+      "zh": "创造"
+    },
+    {
+      "en": "plan",
+      "ipa": "/plæn/",
+      "zh": "计划；方案"
+    },
+    {
+      "en": "record",
+      "ipa": "/rɪˈkɔːd/",
+      "zh": "记录；唱片；录制"
+    },
+    {
+      "en": "continue",
+      "ipa": "/kənˈtɪnjuː/",
+      "zh": "继续"
+    },
+    {
+      "en": "develop",
+      "ipa": "/dɪˈveləp/",
+      "zh": "发展；培养"
+    },
+    {
+      "en": "encourage",
+      "ipa": "/ɪnˈkʌrɪdʒ/",
+      "zh": "鼓励"
+    },
+    {
+      "en": "effect",
+      "ipa": "/ɪˈfekt/",
+      "zh": "影响；效果"
+    },
+    {
+      "en": "underline",
+      "ipa": "/ˌʌndəˈlaɪn/",
+      "zh": "强调；划线"
+    },
+    {
+      "en": "creative",
+      "ipa": "/kriˈeɪtɪv/",
+      "zh": "创造性的；有创造力的"
+    },
+    {
+      "en": "easily",
+      "ipa": "/ˈiːzɪli/",
+      "zh": "容易地"
+    },
+    {
+      "en": "discover",
+      "ipa": "/dɪˈskʌvə(r)/",
+      "zh": "发现"
+    },
+    {
+      "en": "remind",
+      "ipa": "/rɪˈmaɪnd/",
+      "zh": "提醒；使记起"
+    },
+    {
+      "en": "collect",
+      "ipa": "/kəˈlekt/",
+      "zh": "收集；采集"
+    },
+    {
+      "en": "connect",
+      "ipa": "/kəˈnekt/",
+      "zh": "连接"
+    },
+    {
+      "en": "diary",
+      "ipa": "/ˈdaɪəri/",
+      "zh": "日记"
+    },
+    {
+      "en": "daily",
+      "ipa": "/ˈdeɪli/",
+      "zh": "每日的；每天"
+    },
+    {
+      "en": "copy",
+      "ipa": "/ˈkɒpi/",
+      "zh": "复制；抄写；副本"
+    },
+    {
+      "en": "recognize",
+      "ipa": "/ˈrekəɡnaɪz/",
+      "zh": "认出；识别"
+    },
+    {
+      "en": "application",
+      "ipa": "/ˌæplɪˈkeɪʃn/",
+      "zh": "申请"
+    },
+    {
+      "en": "elementary",
+      "ipa": "/ˌelɪˈmentri/",
+      "zh": "初级的；基本的"
+    },
+    {
+      "en": "work",
+      "ipa": "/wɜːk/",
+      "zh": "工作；运转"
+    },
+    {
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "zh": "学习；得知"
+    },
+    {
+      "en": "know",
+      "ipa": "/nəʊ/",
+      "zh": "知道；认识；了解"
+    },
+    {
+      "en": "study",
+      "ipa": "/ˈstʌdi/",
+      "zh": "学习；书房"
+    },
+    {
+      "en": "experience",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "zh": "经验；经历"
+    },
+    {
+      "en": "decision",
+      "ipa": "/dɪˈsɪʒən/",
+      "zh": "决定"
+    },
+    {
+      "en": "understand",
+      "ipa": "/ˌʌndəˈstænd/",
+      "zh": "懂得；明白；理解"
+    },
+    {
+      "en": "together",
+      "ipa": "/təˈɡeðə(r)/",
+      "zh": "一起；共同"
+    },
+    {
+      "en": "rest",
+      "ipa": "/rest/",
+      "zh": "休息；剩余部分"
+    },
+    {
+      "en": "list",
+      "ipa": "/lɪst/",
+      "zh": "清单；列表；列举"
+    },
+    {
+      "en": "knowledge",
+      "ipa": "/ˈnɒlɪdʒ/",
+      "zh": "知识"
+    },
+    {
+      "en": "focus",
+      "ipa": "/ˈfəʊkəs/",
+      "zh": "集中于；焦点"
+    },
+    {
+      "en": "model",
+      "ipa": "/ˈmɒdəl/",
+      "zh": "模型；模范；模特"
+    },
+    {
+      "en": "master",
+      "ipa": "/ˈmɑːstə(r)/",
+      "zh": "精通；掌握"
+    },
+    {
+      "en": "print",
+      "ipa": "/prɪnt/",
+      "zh": "打印；印刷"
+    },
+    {
+      "en": "review",
+      "ipa": "/rɪˈvjuː/",
+      "zh": "复习；评论"
+    },
+    {
+      "en": "carefully",
+      "ipa": "/ˈkeəfəli/",
+      "zh": "仔细地"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 开启新一天的学习",
+      "items": [
+        {
+          "en": "like my lessons",
+          "zh": "喜欢我的课程"
+        },
+        {
+          "en": "learning is easy",
+          "zh": "学习很容易"
+        },
+        {
+          "en": "choose a course",
+          "zh": "选择一门课程"
+        },
+        {
+          "en": "control my time",
+          "zh": "管理我的时间"
+        },
+        {
+          "en": "create a plan",
+          "zh": "制定计划"
+        },
+        {
+          "en": "record new things",
+          "zh": "记录新事物"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 坚持向前",
+      "items": [
+        {
+          "en": "continue on",
+          "zh": "继续向前"
+        },
+        {
+          "en": "develop each day",
+          "zh": "每天进步"
+        },
+        {
+          "en": "encourage me to try",
+          "zh": "鼓励我尝试"
+        },
+        {
+          "en": "underline new words",
+          "zh": "划出新单词"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 好奇的头脑",
+      "items": [
+        {
+          "en": "A creative mind",
+          "zh": "有创造力的头脑"
+        },
+        {
+          "en": "remind me",
+          "zh": "提醒我；使我想起"
+        },
+        {
+          "en": "collect bright ideas",
+          "zh": "收集闪亮的想法"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 词语与想法",
+      "items": [
+        {
+          "en": "connect each word",
+          "zh": "把每个单词联系起来"
+        },
+        {
+          "en": "inside my diary",
+          "zh": "在我的日记里"
+        },
+        {
+          "en": "a daily note",
+          "zh": "每日记录"
+        },
+        {
+          "en": "without thinking",
+          "zh": "不加思考地"
+        }
+      ]
+    },
+    {
+      "group": "Verse 5 · 一起学习",
+      "items": [
+        {
+          "en": "one small step",
+          "zh": "一小步"
+        },
+        {
+          "en": "An elementary task",
+          "zh": "一项基础任务"
+        },
+        {
+          "en": "study with friends",
+          "zh": "和朋友一起学习"
+        }
+      ]
+    },
+    {
+      "group": "Verse 6 · 思考与选择",
+      "items": [
+        {
+          "en": "Each experience",
+          "zh": "每一次经历"
+        },
+        {
+          "en": "work together",
+          "zh": "一起合作"
+        },
+        {
+          "en": "take a rest",
+          "zh": "休息一下"
+        }
+      ]
+    },
+    {
+      "group": "Verse 7 · 准备好闪耀",
+      "items": [
+        {
+          "en": "make a list",
+          "zh": "列一份清单"
+        },
+        {
+          "en": "focus on the task",
+          "zh": "专注于任务"
+        },
+        {
+          "en": "master a skill",
+          "zh": "掌握一项技能"
+        },
+        {
+          "en": "print my work",
+          "zh": "打印我的作品"
+        },
+        {
+          "en": "review it carefully",
+          "zh": "认真复习检查"
+        }
+      ]
     }
   ]
 }

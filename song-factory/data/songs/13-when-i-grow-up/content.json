@@ -14,77 +14,133 @@
     {
       "en": "When I grow up, what will I be?",
       "zh": "长大以后，我会成为什么？",
-      "keys": []
+      "keys": [
+        "grow"
+      ]
     },
     {
       "en": "A doctor, a teacher, or maybe a chef.",
       "zh": "医生、老师，或者也许是一名厨师。",
-      "keys": []
+      "keys": [
+        "doctor",
+        "teacher",
+        "maybe",
+        "chef"
+      ]
     },
     {
       "en": "A pilot can fly across the sky,",
       "zh": "飞行员可以飞越天空，",
-      "keys": []
+      "keys": [
+        "pilot",
+        "fly",
+        "across"
+      ]
     },
     {
       "en": "An artist can paint dreams up high.",
       "zh": "艺术家可以把梦想画得高高的。",
-      "keys": []
+      "keys": [
+        "artist",
+        "paint",
+        "dreams",
+        "high"
+      ]
     },
     {
       "en": "I can learn, I can try,",
       "zh": "我可以学习，我可以尝试，",
-      "keys": []
+      "keys": [
+        "learn",
+        "try"
+      ]
     },
     {
       "en": "Keep my dream up in the sky.",
       "zh": "让梦想一直飞在天空里。",
-      "keys": []
+      "keys": [
+        "keep",
+        "dream"
+      ]
     },
     {
       "en": "Be a helper, be a guide,",
       "zh": "成为帮助别人的人，成为引路的人，",
-      "keys": []
+      "keys": [
+        "helper",
+        "guide"
+      ]
     },
     {
       "en": "There are many jobs to try.",
       "zh": "有许多职业值得去尝试。",
-      "keys": []
+      "keys": [
+        "jobs",
+        "try"
+      ]
     },
     {
       "en": "A farmer grows food in the field,",
       "zh": "农民在田野里种植粮食，",
-      "keys": []
+      "keys": [
+        "farmer",
+        "grows",
+        "food",
+        "field"
+      ]
     },
     {
       "en": "An engineer makes new things real.",
       "zh": "工程师让新的创造成为现实。",
-      "keys": []
+      "keys": [
+        "engineer",
+        "makes",
+        "real"
+      ]
     },
     {
       "en": "A scientist asks questions why,",
       "zh": "科学家不断提出问题、探索原因，",
-      "keys": []
+      "keys": [
+        "scientist",
+        "asks",
+        "questions"
+      ]
     },
     {
       "en": "A firefighter is brave when dangers are nigh.",
       "zh": "消防员在危险面前勇敢无畏。",
-      "keys": []
+      "keys": [
+        "firefighter",
+        "brave",
+        "dangers"
+      ]
     },
     {
       "en": "A coach helps a team to play,",
       "zh": "教练帮助团队训练和比赛，",
-      "keys": []
+      "keys": [
+        "coach",
+        "helps",
+        "team",
+        "play"
+      ]
     },
     {
       "en": "A nurse cares for us every day.",
       "zh": "护士每天关心和照顾我们。",
-      "keys": []
+      "keys": [
+        "nurse",
+        "cares"
+      ]
     },
     {
       "en": "A reporter shares what is true,",
       "zh": "记者分享真实发生的事情，",
-      "keys": []
+      "keys": [
+        "reporter",
+        "shares"
+      ]
     },
     {
       "en": "The future has a place for you.",
@@ -94,12 +150,18 @@
     {
       "en": "I can learn, I can try,",
       "zh": "我可以学习，我可以尝试，",
-      "keys": []
+      "keys": [
+        "learn",
+        "try"
+      ]
     },
     {
       "en": "Keep my dream up in the sky.",
       "zh": "让梦想一直飞在天空里。",
-      "keys": []
+      "keys": [
+        "keep",
+        "dream"
+      ]
     },
     {
       "en": "Work with heart, do what is right,",
@@ -192,6 +254,295 @@
     {
       "start": 97.34,
       "end": 101.34
+    }
+  ],
+  "vocab": [
+    {
+      "en": "grow",
+      "ipa": "/ɡrəʊ/",
+      "zh": "生长；种植；变得"
+    },
+    {
+      "en": "doctor",
+      "ipa": "/ˈdɒktə(r)/",
+      "zh": "医生；博士"
+    },
+    {
+      "en": "teacher",
+      "ipa": "/ˈtiːtʃə(r)/",
+      "zh": "老师"
+    },
+    {
+      "en": "maybe",
+      "ipa": "/ˈmeɪbiː/",
+      "zh": "也许"
+    },
+    {
+      "en": "chef",
+      "ipa": "/ʃef/",
+      "zh": "厨师"
+    },
+    {
+      "en": "pilot",
+      "ipa": "/ˈpaɪlət/",
+      "zh": "飞行员"
+    },
+    {
+      "en": "fly",
+      "ipa": "/flaɪ/",
+      "zh": "飞翔"
+    },
+    {
+      "en": "across",
+      "ipa": "/əˈkrɒs/",
+      "zh": "穿过；在对面"
+    },
+    {
+      "en": "artist",
+      "ipa": "/ˈɑːtɪst/",
+      "zh": "艺术家"
+    },
+    {
+      "en": "paint",
+      "ipa": "/peɪnt/",
+      "zh": "描绘"
+    },
+    {
+      "en": "dreams",
+      "ipa": "/driːmz/",
+      "zh": "梦想"
+    },
+    {
+      "en": "high",
+      "ipa": "/haɪ/",
+      "zh": "高高的"
+    },
+    {
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "zh": "学习；得知"
+    },
+    {
+      "en": "try",
+      "ipa": "/traɪ/",
+      "zh": "尝试"
+    },
+    {
+      "en": "keep",
+      "ipa": "/kiːp/",
+      "zh": "守住"
+    },
+    {
+      "en": "dream",
+      "ipa": "/driːm/",
+      "zh": "梦想"
+    },
+    {
+      "en": "helper",
+      "ipa": "/ˈhelpə(r)/",
+      "zh": "帮手"
+    },
+    {
+      "en": "guide",
+      "ipa": "/ɡaɪd/",
+      "zh": "导游；指南"
+    },
+    {
+      "en": "jobs",
+      "ipa": "/dʒɒbz/",
+      "zh": "职业"
+    },
+    {
+      "en": "farmer",
+      "ipa": "/ˈfɑːmə(r)/",
+      "zh": "农民"
+    },
+    {
+      "en": "grows",
+      "ipa": "/ɡrəʊz/",
+      "zh": "种植"
+    },
+    {
+      "en": "food",
+      "ipa": "/fuːd/",
+      "zh": "食物"
+    },
+    {
+      "en": "field",
+      "ipa": "/fiːld/",
+      "zh": "田地"
+    },
+    {
+      "en": "engineer",
+      "ipa": "/ˌendʒɪˈniə(r)/",
+      "zh": "工程"
+    },
+    {
+      "en": "makes",
+      "ipa": "/meɪks/",
+      "zh": "使；制作"
+    },
+    {
+      "en": "real",
+      "ipa": "/rɪəl/",
+      "zh": "真实的"
+    },
+    {
+      "en": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "zh": "科学家"
+    },
+    {
+      "en": "asks",
+      "ipa": "/ɑːsks/",
+      "zh": "追问"
+    },
+    {
+      "en": "questions",
+      "ipa": "/ˈkwestʃənz/",
+      "zh": "问题"
+    },
+    {
+      "en": "firefighter",
+      "ipa": "/ˈfaɪəfaɪtə(r)/",
+      "zh": "消防员"
+    },
+    {
+      "en": "brave",
+      "ipa": "/breɪv/",
+      "zh": "勇敢的"
+    },
+    {
+      "en": "dangers",
+      "ipa": "/ˈdeɪndʒəz/",
+      "zh": "危险"
+    },
+    {
+      "en": "coach",
+      "ipa": "/kəʊtʃ/",
+      "zh": "教练; 马车"
+    },
+    {
+      "en": "helps",
+      "ipa": "/helps/",
+      "zh": "帮助"
+    },
+    {
+      "en": "team",
+      "ipa": "/tiːm/",
+      "zh": "团队"
+    },
+    {
+      "en": "play",
+      "ipa": "/pleɪ/",
+      "zh": "玩；玩耍"
+    },
+    {
+      "en": "nurse",
+      "ipa": "/nɜːs/",
+      "zh": "护士"
+    },
+    {
+      "en": "cares",
+      "ipa": "/keəz/",
+      "zh": "照顾"
+    },
+    {
+      "en": "reporter",
+      "ipa": "/rɪˈpɔːtə(r)/",
+      "zh": "记者，新"
+    },
+    {
+      "en": "shares",
+      "ipa": "/ʃeəz/",
+      "zh": "分享"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 我的梦想",
+      "items": [
+        {
+          "en": "When I grow up",
+          "zh": "当我长大"
+        },
+        {
+          "en": "what will I be",
+          "zh": "我会成为什么"
+        },
+        {
+          "en": "A doctor, a teacher",
+          "zh": "医生、老师"
+        },
+        {
+          "en": "fly across the sky",
+          "zh": "飞过天空"
+        },
+        {
+          "en": "paint dreams up high",
+          "zh": "把梦想画得高高"
+        }
+      ]
+    },
+    {
+      "group": "Final Chorus · 追随梦想",
+      "items": [
+        {
+          "en": "do what is right",
+          "zh": "做正确的事"
+        },
+        {
+          "en": "shining bright",
+          "zh": "闪闪发亮"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 追随梦想",
+      "items": [
+        {
+          "en": "I can learn",
+          "zh": "我能学习"
+        },
+        {
+          "en": "Keep my dream",
+          "zh": "守住梦想"
+        },
+        {
+          "en": "many jobs to try",
+          "zh": "很多职业可尝试"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 各种职业",
+      "items": [
+        {
+          "en": "grows food in the field",
+          "zh": "在田里种粮食"
+        },
+        {
+          "en": "makes new things real",
+          "zh": "让新事物成真"
+        },
+        {
+          "en": "asks questions why",
+          "zh": "追问为什么"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 我的未来",
+      "items": [
+        {
+          "en": "helps a team to play",
+          "zh": "带团队比赛"
+        },
+        {
+          "en": "A nurse cares for us",
+          "zh": "护士照顾我们"
+        }
+      ]
     }
   ]
 }

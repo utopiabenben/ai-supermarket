@@ -14,92 +14,156 @@
     {
       "en": "Look at a wheel, watch it turn,",
       "zh": "看看轮子，观察它转动，",
-      "keys": []
+      "keys": [
+        "wheel",
+        "turn"
+      ]
     },
     {
       "en": "There are so many things to learn.",
       "zh": "有许多知识值得我们探寻。",
-      "keys": []
+      "keys": [
+        "learn"
+      ]
     },
     {
       "en": "A little engine starts to glow,",
       "zh": "小小的发动机开始发出力量，",
-      "keys": []
+      "keys": [
+        "engine",
+        "glow"
+      ]
     },
     {
       "en": "Electricity helps it go.",
       "zh": "电能帮助它运转。",
-      "keys": []
+      "keys": [
+        "electricity"
+      ]
     },
     {
       "en": "A battery gives energy,",
       "zh": "电池提供能量，",
-      "keys": []
+      "keys": [
+        "battery",
+        "gives",
+        "energy"
+      ]
     },
     {
       "en": "A motor moves so steadily.",
       "zh": "马达稳定地转动。",
-      "keys": []
+      "keys": [
+        "motor",
+        "steadily"
+      ]
     },
     {
       "en": "Some things are metal, some are wood,",
       "zh": "有些东西由金属制成，有些由木头打造，",
-      "keys": []
+      "keys": [
+        "metal",
+        "wood"
+      ]
     },
     {
       "en": "Some things are soft, and some are strong.",
       "zh": "有些柔软，有些坚固。",
-      "keys": []
+      "keys": [
+        "soft",
+        "strong"
+      ]
     },
     {
       "en": "We fix, repair, and build once more,",
       "zh": "我们修理、修补，再次创造，",
-      "keys": []
+      "keys": [
+        "fix",
+        "repair",
+        "build",
+        "once"
+      ]
     },
     {
       "en": "And learn what every part is for.",
       "zh": "了解每一个零件的用途与奥妙。",
-      "keys": []
+      "keys": [
+        "learn",
+        "part"
+      ]
     },
     {
       "en": "From simple tools to machines that shine,",
       "zh": "从简单工具到闪亮的机器，",
-      "keys": []
+      "keys": [
+        "simple",
+        "tools",
+        "machines",
+        "shine"
+      ]
     },
     {
       "en": "How things work is a world divine.",
       "zh": "万物运转自有奇妙的道理。",
-      "keys": []
+      "keys": [
+        "work",
+        "world",
+        "divine"
+      ]
     },
     {
       "en": "Plastic, stone, and liquid flow,",
       "zh": "塑料、石头与流动的液体，",
-      "keys": []
+      "keys": [
+        "plastic",
+        "stone",
+        "liquid",
+        "flow"
+      ]
     },
     {
       "en": "A stick can help a wheel roll slow.",
       "zh": "一根棍子也能帮助轮子滚动。",
-      "keys": []
+      "keys": [
+        "stick",
+        "help",
+        "wheel",
+        "roll",
+        "slow"
+      ]
     },
     {
       "en": "Check the weight of every part,",
       "zh": "检查每个零件的重量，",
-      "keys": []
+      "keys": [
+        "check",
+        "weight",
+        "part"
+      ]
     },
     {
       "en": "An object may be strong or soft.",
       "zh": "一个物体可能坚固，也可能柔软。",
-      "keys": []
+      "keys": [
+        "object",
+        "strong",
+        "soft"
+      ]
     },
     {
       "en": "An automatic machine can start,",
       "zh": "自动机器可以启动，",
-      "keys": []
+      "keys": [
+        "automatic",
+        "machine"
+      ]
     },
     {
       "en": "And make its work a clever art.",
       "zh": "让工作变得巧妙又高效。",
-      "keys": []
+      "keys": [
+        "work"
+      ]
     }
   ],
   "timeline": [
@@ -174,6 +238,311 @@
     {
       "start": 72.86,
       "end": 76.86
+    }
+  ],
+  "vocab": [
+    {
+      "en": "wheel",
+      "ipa": "/wiːl/",
+      "zh": "轮; 机轮; 齿轮; 方向盘"
+    },
+    {
+      "en": "turn",
+      "ipa": "/tɜːn/",
+      "zh": "转动"
+    },
+    {
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "zh": "学习；得知"
+    },
+    {
+      "en": "engine",
+      "ipa": "/ˈendʒɪn/",
+      "zh": "发动机"
+    },
+    {
+      "en": "glow",
+      "ipa": "/ɡləʊ/",
+      "zh": "发光"
+    },
+    {
+      "en": "electricity",
+      "ipa": "/ɪˌlekˈtrɪsəti/",
+      "zh": "电；电能"
+    },
+    {
+      "en": "battery",
+      "ipa": "/ˈbætəri/",
+      "zh": "电池"
+    },
+    {
+      "en": "gives",
+      "ipa": "/ɡɪvz/",
+      "zh": "给予"
+    },
+    {
+      "en": "energy",
+      "ipa": "/ˈenədʒi/",
+      "zh": "能量"
+    },
+    {
+      "en": "motor",
+      "ipa": "/ˈməʊtə(r)/",
+      "zh": "发动机；马达"
+    },
+    {
+      "en": "steadily",
+      "ipa": "/ˈstedɪli/",
+      "zh": "稳稳地"
+    },
+    {
+      "en": "metal",
+      "ipa": "/ˈmetl/",
+      "zh": "金属"
+    },
+    {
+      "en": "wood",
+      "ipa": "/wʊd/",
+      "zh": "木头；树林"
+    },
+    {
+      "en": "soft",
+      "ipa": "/sɒft/",
+      "zh": "柔软的"
+    },
+    {
+      "en": "strong",
+      "ipa": "/strɒŋ/",
+      "zh": "强壮的；坚固的"
+    },
+    {
+      "en": "repair",
+      "ipa": "/rɪˈpeə(r)/",
+      "zh": "修理；修补"
+    },
+    {
+      "en": "fix",
+      "ipa": "/fɪks/",
+      "zh": "修理"
+    },
+    {
+      "en": "build",
+      "ipa": "/bɪld/",
+      "zh": "建造，搭建"
+    },
+    {
+      "en": "once",
+      "ipa": "/wɒns/",
+      "zh": "再一次"
+    },
+    {
+      "en": "part",
+      "ipa": "/pɑːt/",
+      "zh": "部分；零件"
+    },
+    {
+      "en": "shine",
+      "ipa": "/ʃaɪn/",
+      "zh": "照耀；发光"
+    },
+    {
+      "en": "simple",
+      "ipa": "/ˈsɪmpl/",
+      "zh": "简单的"
+    },
+    {
+      "en": "tools",
+      "ipa": "/tuːlz/",
+      "zh": "工具"
+    },
+    {
+      "en": "machines",
+      "ipa": "/məˈʃiːnz/",
+      "zh": "机器"
+    },
+    {
+      "en": "work",
+      "ipa": "/wɜːk/",
+      "zh": "工作；运转"
+    },
+    {
+      "en": "world",
+      "ipa": "/wɜːld/",
+      "zh": "世界"
+    },
+    {
+      "en": "divine",
+      "ipa": "/dɪˈvaɪn/",
+      "zh": "奇妙的"
+    },
+    {
+      "en": "plastic",
+      "ipa": "/ˈplæstɪk/",
+      "zh": "塑料；塑料的"
+    },
+    {
+      "en": "stone",
+      "ipa": "/stəʊn/",
+      "zh": "石头；石料"
+    },
+    {
+      "en": "liquid",
+      "ipa": "/ˈlɪkwɪd/",
+      "zh": "液体；液态的"
+    },
+    {
+      "en": "flow",
+      "ipa": "/fləʊ/",
+      "zh": "流动"
+    },
+    {
+      "en": "stick",
+      "ipa": "/stɪk/",
+      "zh": "棍子；v. 粘贴；粘贴"
+    },
+    {
+      "en": "help",
+      "ipa": "/help/",
+      "zh": "帮助"
+    },
+    {
+      "en": "roll",
+      "ipa": "/rəʊl/",
+      "zh": "滚动"
+    },
+    {
+      "en": "slow",
+      "ipa": "/sləʊ/",
+      "zh": "慢下来"
+    },
+    {
+      "en": "weight",
+      "ipa": "/weɪt/",
+      "zh": "重量"
+    },
+    {
+      "en": "check",
+      "ipa": "/tʃek/",
+      "zh": "检查"
+    },
+    {
+      "en": "object",
+      "ipa": "/ˈɒbdʒɪkt/",
+      "zh": "物体；物品"
+    },
+    {
+      "en": "automatic",
+      "ipa": "/ˌɔːtəˈmætɪk/",
+      "zh": "自动的"
+    },
+    {
+      "en": "machine",
+      "ipa": "/məˈʃiːn/",
+      "zh": "机器"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 转动的轮子",
+      "items": [
+        {
+          "en": "watch it turn",
+          "zh": "看着它转动"
+        },
+        {
+          "en": "Look at a wheel",
+          "zh": "看看轮子"
+        },
+        {
+          "en": "so many things to learn",
+          "zh": "有好多值得学"
+        },
+        {
+          "en": "A little engine starts to glow",
+          "zh": "小发动机开始发亮"
+        },
+        {
+          "en": "Electricity helps it go",
+          "zh": "电让它转起来"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 修理与创造",
+      "items": [
+        {
+          "en": "How things work",
+          "zh": "事物如何运作"
+        },
+        {
+          "en": "We fix, repair, and build once more",
+          "zh": "我们修理、修补、再造"
+        },
+        {
+          "en": "And learn what every part is for",
+          "zh": "弄清每个零件的用处"
+        },
+        {
+          "en": "From simple tools to machines that shine",
+          "zh": "从简单工具到闪亮机器"
+        },
+        {
+          "en": "a world divine",
+          "zh": "奇妙的世界"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 电池与马达",
+      "items": [
+        {
+          "en": "A battery gives energy",
+          "zh": "电池提供能量"
+        },
+        {
+          "en": "Some things are metal, some are wood",
+          "zh": "有的是金属，有的是木头"
+        },
+        {
+          "en": "Some things are soft, and some are strong",
+          "zh": "有的柔软，有的坚固"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 材料与重量",
+      "items": [
+        {
+          "en": "Plastic, stone, and liquid flow",
+          "zh": "塑料、石头与流动的液体"
+        },
+        {
+          "en": "A stick can help a wheel roll slow",
+          "zh": "小棍能让轮子慢慢滚"
+        },
+        {
+          "en": "Check the weight of every part",
+          "zh": "称一称每个零件"
+        },
+        {
+          "en": "An object may be strong or soft",
+          "zh": "物体或硬或软"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 自动机器",
+      "items": [
+        {
+          "en": "An automatic machine can start",
+          "zh": "自动机器能自己启动"
+        },
+        {
+          "en": "And make its work a clever art",
+          "zh": "把工作变成巧妙艺术"
+        }
+      ]
     }
   ]
 }

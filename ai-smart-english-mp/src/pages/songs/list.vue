@@ -1,21 +1,30 @@
 <template>
   <view class="page">
-    <text class="title">歌曲跟唱</text>
-    <text class="sub">共 {{ items.length }} 首 · songs-01-30</text>
+    <view class="head">
+      <text class="h1">歌曲乐园</text>
+      <text class="note">🎶</text>
+    </view>
+    <text class="sub">共 {{ items.length }} 首 · 点封面开始跟唱</text>
 
     <view v-if="error" class="err">{{ error }}</view>
 
-    <view
-      v-for="it in items"
-      :key="it.id"
-      class="row"
-      @click="open(it.id)"
-    >
-      <image class="cover" :src="coverOf(it)" mode="aspectFill" />
-      <view class="meta">
-        <text class="badge">{{ it.badge }}</text>
-        <text class="en">{{ it.titleEn }}</text>
-        <text class="zh">{{ it.titleZh }}</text>
+    <view class="list">
+      <view
+        v-for="(it, i) in items"
+        :key="it.id"
+        class="row"
+        :class="i % 3 === 0 ? 'tone-a' : i % 3 === 1 ? 'tone-b' : 'tone-c'"
+        @click="open(it.id)"
+      >
+        <image class="cover" :src="coverOf(it)" mode="aspectFill" />
+        <view class="meta">
+          <text class="badge">{{ it.badge }}</text>
+          <text class="en">{{ it.titleEn }}</text>
+          <text class="zh">{{ it.titleZh }}</text>
+        </view>
+        <view class="play">
+          <text class="play-ico">▶</text>
+        </view>
       </view>
     </view>
   </view>
@@ -55,42 +64,50 @@ function open(id: string) {
 </script>
 
 <style scoped>
-.page {
-  min-height: 100vh;
-  padding: 32rpx;
-  background: #f4f7fb;
-  box-sizing: border-box;
+.head {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
 }
-.title {
-  display: block;
+.note {
   font-size: 40rpx;
-  font-weight: 700;
+  animation: bob 2.2s ease-in-out infinite;
 }
-.sub {
-  display: block;
-  margin: 8rpx 0 24rpx;
-  color: #64748b;
-  font-size: 24rpx;
+.list {
+  margin-top: 28rpx;
 }
 .err {
-  color: #b91c1c;
+  color: var(--c-error);
   font-size: 24rpx;
+  font-weight: 700;
   margin-bottom: 16rpx;
 }
 .row {
   display: flex;
-  gap: 20rpx;
-  background: #fff;
-  border-radius: 16rpx;
+  gap: 18rpx;
+  align-items: center;
+  border-radius: 28rpx;
   padding: 16rpx;
   margin-bottom: 16rpx;
-  align-items: center;
+  box-shadow: 0 12rpx 24rpx rgba(39, 54, 79, 0.08);
+}
+.tone-a {
+  background: linear-gradient(100deg, #fff, #e5f4ff);
+}
+.tone-b {
+  background: linear-gradient(100deg, #fff, #fff6cc);
+}
+.tone-c {
+  background: linear-gradient(100deg, #fff, #ffe8e8);
+}
+.row:active {
+  transform: scale(0.99);
 }
 .cover {
-  width: 120rpx;
-  height: 120rpx;
-  border-radius: 12rpx;
-  background: #e2e8f0;
+  width: 128rpx;
+  height: 128rpx;
+  border-radius: 24rpx;
+  background: #e8eef6;
   flex-shrink: 0;
 }
 .meta {
@@ -98,22 +115,58 @@ function open(id: string) {
   min-width: 0;
 }
 .badge {
-  display: block;
+  display: inline-block;
   font-size: 20rpx;
-  color: #2563eb;
-  font-weight: 600;
+  font-weight: 800;
+  color: #9a6400;
+  background: var(--c-lemon-soft);
+  padding: 4rpx 14rpx;
+  border-radius: 999rpx;
+  margin-bottom: 8rpx;
 }
 .en {
   display: block;
-  font-size: 28rpx;
-  font-weight: 600;
-  color: #0f172a;
-  margin-top: 4rpx;
+  font-size: 30rpx;
+  font-weight: 900;
+  color: var(--c-ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .zh {
   display: block;
+  margin-top: 6rpx;
   font-size: 24rpx;
-  color: #64748b;
-  margin-top: 4rpx;
+  font-weight: 700;
+  color: var(--c-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.play {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #7ed957, #58cc02);
+  box-shadow: 0 8rpx 0 #46a302;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.play-ico {
+  font-size: 26rpx;
+  color: #fff;
+  margin-left: 4rpx;
+  font-weight: 900;
+}
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(-8rpx) rotate(6deg);
+  }
 }
 </style>

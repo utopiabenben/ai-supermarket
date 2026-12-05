@@ -14,77 +14,133 @@
     {
       "en": "Hello, wonderful world so wide,",
       "zh": "你好，广阔而精彩的世界，",
-      "keys": []
+      "keys": [
+        "hello",
+        "world",
+        "wide"
+      ]
     },
     {
       "en": "Many nations side by side.",
       "zh": "许多国家并肩相连。",
-      "keys": []
+      "keys": [
+        "nations",
+        "side"
+      ]
     },
     {
       "en": "Different languages, different ways,",
       "zh": "不同的语言，不同的生活方式，",
-      "keys": []
+      "keys": [
+        "different",
+        "languages",
+        "ways"
+      ]
     },
     {
       "en": "Many cultures fill our days.",
       "zh": "多样的文化让我们的日子更加丰富。",
-      "keys": []
+      "keys": [
+        "cultures",
+        "fill"
+      ]
     },
     {
       "en": "We are one big family,",
       "zh": "我们是一个大家庭，",
-      "keys": []
+      "keys": [
+        "family"
+      ]
     },
     {
       "en": "Across the land and across the sea.",
       "zh": "跨越陆地，也跨越海洋。",
-      "keys": []
+      "keys": [
+        "across",
+        "land",
+        "sea"
+      ]
     },
     {
       "en": "Respect each other, learn and share,",
       "zh": "彼此尊重，学习并分享，",
-      "keys": []
+      "keys": [
+        "respect",
+        "other",
+        "learn",
+        "share"
+      ]
     },
     {
       "en": "A kinder world is ours to care.",
       "zh": "让我们共同关爱这个更友善的世界。",
-      "keys": []
+      "keys": [
+        "kinder",
+        "world",
+        "ours",
+        "care"
+      ]
     },
     {
       "en": "From London streets to Paris skies,",
       "zh": "从伦敦的街道到巴黎的天空，",
-      "keys": []
+      "keys": [
+        "london",
+        "streets",
+        "paris",
+        "skies"
+      ]
     },
     {
       "en": "From China's mountains, rivers rise.",
       "zh": "从中国的群山到奔流的河流。",
-      "keys": []
+      "keys": [
+        "china's",
+        "mountains",
+        "rivers",
+        "rise"
+      ]
     },
     {
       "en": "Japan, Canada, and Italy,",
       "zh": "日本、加拿大和意大利，",
-      "keys": []
+      "keys": [
+        "japan",
+        "canada",
+        "italy"
+      ]
     },
     {
       "en": "So many places for us to see.",
       "zh": "还有许多地方等着我们去看。",
-      "keys": []
+      "keys": [
+        "places"
+      ]
     },
     {
       "en": "Asia, Europe, Africa too,",
       "zh": "还有亚洲、欧洲和非洲，",
-      "keys": []
+      "keys": [
+        "asia",
+        "europe",
+        "africa"
+      ]
     },
     {
       "en": "Australia has wonders new.",
       "zh": "澳大利亚也有新的奇观。",
-      "keys": []
+      "keys": [
+        "australia",
+        "wonders"
+      ]
     },
     {
       "en": "Our earth is home for you and me,",
       "zh": "地球是你我共同的家园，",
-      "keys": []
+      "keys": [
+        "earth",
+        "home"
+      ]
     },
     {
       "en": "Let's keep it safe for all to see.",
@@ -94,22 +150,34 @@
     {
       "en": "We are one big family,",
       "zh": "我们是一个大家庭，",
-      "keys": []
+      "keys": [
+        "family"
+      ]
     },
     {
       "en": "Across the land and across the sea.",
       "zh": "跨越陆地，也跨越海洋。",
-      "keys": []
+      "keys": [
+        "across",
+        "land",
+        "sea"
+      ]
     },
     {
       "en": "Different places, one bright home,",
       "zh": "不同的地方，同一个美好的家，",
-      "keys": []
+      "keys": [
+        "different",
+        "places",
+        "home"
+      ]
     },
     {
       "en": "Together through the world we roam.",
       "zh": "让我们携手探索这个世界。",
-      "keys": []
+      "keys": [
+        "world"
+      ]
     }
   ],
   "timeline": [
@@ -192,6 +260,335 @@
     {
       "start": 117.46,
       "end": 121.46
+    }
+  ],
+  "vocab": [
+    {
+      "en": "world",
+      "ipa": "/wɜːld/",
+      "zh": "世界"
+    },
+    {
+      "en": "hello",
+      "ipa": "/həˈləʊ/",
+      "zh": ")"
+    },
+    {
+      "en": "wide",
+      "ipa": "/waɪd/",
+      "zh": "广阔的"
+    },
+    {
+      "en": "nations",
+      "ipa": "/ˈneɪʃənz/",
+      "zh": "国家"
+    },
+    {
+      "en": "side",
+      "ipa": "/saɪd/",
+      "zh": "旁边"
+    },
+    {
+      "en": "different",
+      "ipa": "/ˈdɪfrənt/",
+      "zh": "不同的"
+    },
+    {
+      "en": "languages",
+      "ipa": "/ˈlæŋɡwɪdʒɪz/",
+      "zh": "语言"
+    },
+    {
+      "en": "ways",
+      "ipa": "/weɪz/",
+      "zh": "方式"
+    },
+    {
+      "en": "cultures",
+      "ipa": "/ˈkʌltʃəz/",
+      "zh": "文化"
+    },
+    {
+      "en": "fill",
+      "ipa": "/fɪl/",
+      "zh": "填满"
+    },
+    {
+      "en": "family",
+      "ipa": "/ˈfæməli/",
+      "zh": "家庭"
+    },
+    {
+      "en": "land",
+      "ipa": "/lænd/",
+      "zh": "陆地；土地"
+    },
+    {
+      "en": "across",
+      "ipa": "/əˈkrɒs/",
+      "zh": "穿过；在对面"
+    },
+    {
+      "en": "sea",
+      "ipa": "/siː/",
+      "zh": "海洋"
+    },
+    {
+      "en": "respect",
+      "ipa": "/rɪˈspekt/",
+      "zh": "尊重"
+    },
+    {
+      "en": "other",
+      "ipa": "/ˈʌðə(r)/",
+      "zh": "彼此"
+    },
+    {
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "zh": "学习；得知"
+    },
+    {
+      "en": "share",
+      "ipa": "/ʃeə(r)/",
+      "zh": "分享"
+    },
+    {
+      "en": "kinder",
+      "ipa": "/ˈkaɪndə(r)/",
+      "zh": "更友善的"
+    },
+    {
+      "en": "ours",
+      "ipa": "/aʊəz/",
+      "zh": "我们的"
+    },
+    {
+      "en": "care",
+      "ipa": "/keə(r)/",
+      "zh": "关心"
+    },
+    {
+      "en": "london",
+      "ipa": "/ˈlʌndən/",
+      "zh": "伦敦"
+    },
+    {
+      "en": "paris",
+      "ipa": "/ˈpærɪs/",
+      "zh": "巴黎"
+    },
+    {
+      "en": "streets",
+      "ipa": "/striːts/",
+      "zh": "街道"
+    },
+    {
+      "en": "skies",
+      "ipa": "/skaɪz/",
+      "zh": "天空"
+    },
+    {
+      "en": "china's",
+      "ipa": "/ˈtʃaɪnəz/",
+      "zh": "中国的"
+    },
+    {
+      "en": "mountains",
+      "ipa": "/ˈmaʊntɪnz/",
+      "zh": "山脉"
+    },
+    {
+      "en": "rivers",
+      "ipa": "/ˈrɪvəz/",
+      "zh": "河流"
+    },
+    {
+      "en": "rise",
+      "ipa": "/raɪz/",
+      "zh": "奔涌"
+    },
+    {
+      "en": "canada",
+      "ipa": "/ˈkænədə/",
+      "zh": "加拿大"
+    },
+    {
+      "en": "japan",
+      "ipa": "/dʒəˈpæn/",
+      "zh": "日本"
+    },
+    {
+      "en": "italy",
+      "ipa": "/ˈɪtəli/",
+      "zh": "意大利"
+    },
+    {
+      "en": "places",
+      "ipa": "/ˈpleɪsɪz/",
+      "zh": "地方"
+    },
+    {
+      "en": "asia",
+      "ipa": "/ˈeɪʒə/",
+      "zh": "亚洲"
+    },
+    {
+      "en": "europe",
+      "ipa": "/ˈjʊərəp/",
+      "zh": "欧洲"
+    },
+    {
+      "en": "africa",
+      "ipa": "/ˈæfrɪkə/",
+      "zh": "非洲"
+    },
+    {
+      "en": "australia",
+      "ipa": "/ɒˈstreɪliə/",
+      "zh": "澳大利亚"
+    },
+    {
+      "en": "wonders",
+      "ipa": "/ˈwʌndəz/",
+      "zh": "奇观"
+    },
+    {
+      "en": "earth",
+      "ipa": "/ɜːθ/",
+      "zh": "地球；"
+    },
+    {
+      "en": "home",
+      "ipa": "/həʊm/",
+      "zh": "家"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 我们的世界",
+      "items": [
+        {
+          "en": "wonderful world",
+          "zh": "精彩的世界"
+        },
+        {
+          "en": "Many nations",
+          "zh": "许多国家"
+        },
+        {
+          "en": "Different languages",
+          "zh": "不同的语言"
+        },
+        {
+          "en": "so wide",
+          "zh": "如此广阔"
+        },
+        {
+          "en": "side by side",
+          "zh": "并肩"
+        },
+        {
+          "en": "different ways",
+          "zh": "不同的方式"
+        },
+        {
+          "en": "fill our days",
+          "zh": "填满我们的日子"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 同一个世界",
+      "items": [
+        {
+          "en": "one big family",
+          "zh": "一个大家庭"
+        },
+        {
+          "en": "across the sea",
+          "zh": "跨越海洋"
+        },
+        {
+          "en": "Respect each other",
+          "zh": "彼此尊重"
+        },
+        {
+          "en": "Across the land",
+          "zh": "跨越陆地"
+        },
+        {
+          "en": "learn and share",
+          "zh": "学习与分享"
+        },
+        {
+          "en": "A kinder world",
+          "zh": "更友善的世界"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 我们的星球",
+      "items": [
+        {
+          "en": "Our earth",
+          "zh": "我们的地球"
+        },
+        {
+          "en": "keep it safe",
+          "zh": "守护它的安全"
+        },
+        {
+          "en": "wonders new",
+          "zh": "新的奇观"
+        },
+        {
+          "en": "is home for you and me",
+          "zh": "是你我的家"
+        },
+        {
+          "en": "for all to see",
+          "zh": "让所有人看见"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 探索不同的地方",
+      "items": [
+        {
+          "en": "Paris skies",
+          "zh": "巴黎的天空"
+        },
+        {
+          "en": "rivers rise",
+          "zh": "河流奔涌"
+        },
+        {
+          "en": "So many places",
+          "zh": "这么多地方"
+        },
+        {
+          "en": "for us to see",
+          "zh": "等我们去看"
+        }
+      ]
+    },
+    {
+      "group": "Final Chorus · 同一个世界",
+      "items": [
+        {
+          "en": "one bright home",
+          "zh": "一个明亮的家"
+        },
+        {
+          "en": "Together through the world",
+          "zh": "一起走遍世界"
+        },
+        {
+          "en": "we roam",
+          "zh": "我们漫游"
+        }
+      ]
     }
   ]
 }

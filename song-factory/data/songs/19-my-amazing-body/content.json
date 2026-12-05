@@ -14,102 +14,181 @@
     {
       "en": "This is my body, strong and true,",
       "zh": "这就是我的身体，健康又强壮，",
-      "keys": []
+      "keys": [
+        "body",
+        "strong",
+        "true"
+      ]
     },
     {
       "en": "My head helps me think things through.",
       "zh": "我的头脑帮助我思考问题。",
-      "keys": []
+      "keys": [
+        "head",
+        "helps",
+        "think",
+        "through"
+      ]
     },
     {
       "en": "My eyes can see, my ears can hear,",
       "zh": "我的眼睛能看见，耳朵能听见，",
-      "keys": []
+      "keys": [
+        "eyes",
+        "ears",
+        "hear"
+      ]
     },
     {
       "en": "My nose can smell what's coming near.",
       "zh": "我的鼻子能闻到靠近的气味。",
-      "keys": []
+      "keys": [
+        "nose",
+        "smell",
+        "coming"
+      ]
     },
     {
       "en": "My body, my body, works every day,",
       "zh": "我的身体，每天都在努力工作，",
-      "keys": []
+      "keys": [
+        "body",
+        "works"
+      ]
     },
     {
       "en": "My heart beats strong along the way.",
       "zh": "我的心脏一路有力地跳动。",
-      "keys": []
+      "keys": [
+        "heart",
+        "beats",
+        "strong",
+        "along"
+      ]
     },
     {
       "en": "My hands can help, my feet can run,",
       "zh": "我的双手可以帮忙，双脚可以奔跑，",
-      "keys": []
+      "keys": [
+        "hands",
+        "help",
+        "feet",
+        "run"
+      ]
     },
     {
       "en": "My body makes life full of fun.",
       "zh": "我的身体让生活充满乐趣。",
-      "keys": []
+      "keys": [
+        "body",
+        "makes",
+        "life",
+        "full",
+        "fun"
+      ]
     },
     {
       "en": "My brain helps me learn and know,",
       "zh": "大脑帮助我学习和认识世界，",
-      "keys": []
+      "keys": [
+        "brain",
+        "helps",
+        "learn",
+        "know"
+      ]
     },
     {
       "en": "My lungs help air move in and out.",
       "zh": "肺帮助空气吸入和呼出。",
-      "keys": []
+      "keys": [
+        "lungs",
+        "help",
+        "air",
+        "move"
+      ]
     },
     {
       "en": "My stomach helps digest my food,",
       "zh": "胃帮助我消化食物，",
-      "keys": []
+      "keys": [
+        "stomach",
+        "helps",
+        "digest",
+        "food"
+      ]
     },
     {
       "en": "My bones and muscles make me strong.",
       "zh": "骨骼和肌肉让身体更加强壮。",
-      "keys": []
+      "keys": [
+        "bones",
+        "muscles",
+        "strong"
+      ]
     },
     {
       "en": "I brush my teeth and wash my face,",
       "zh": "我刷牙，也洗脸，",
-      "keys": []
+      "keys": [
+        "brush",
+        "teeth",
+        "wash",
+        "face"
+      ]
     },
     {
       "en": "I stretch my arms and move with grace.",
       "zh": "我伸展手臂，优雅地活动。",
-      "keys": []
+      "keys": [
+        "move"
+      ]
     },
     {
       "en": "I care for my body every day,",
       "zh": "我每天都照顾自己的身体，",
-      "keys": []
+      "keys": [
+        "body"
+      ]
     },
     {
       "en": "Healthy habits help me play.",
       "zh": "健康的习惯让我快乐地玩耍。",
-      "keys": []
+      "keys": [
+        "help"
+      ]
     },
     {
       "en": "My body, my body, works every day,",
       "zh": "我的身体，每天都在努力工作，",
-      "keys": []
+      "keys": [
+        "body",
+        "works"
+      ]
     },
     {
       "en": "My heart beats strong along the way.",
       "zh": "我的心脏一路有力地跳动。",
-      "keys": []
+      "keys": [
+        "heart",
+        "beats",
+        "strong",
+        "along"
+      ]
     },
     {
       "en": "From head to toe, I'll care for me,",
       "zh": "从头到脚，我都会好好照顾自己，",
-      "keys": []
+      "keys": [
+        "head"
+      ]
     },
     {
       "en": "My amazing body helps me be.",
       "zh": "神奇的身体帮助我成长。",
-      "keys": []
+      "keys": [
+        "body",
+        "helps"
+      ]
     }
   ],
   "timeline": [
@@ -192,6 +271,319 @@
     {
       "start": 91.36,
       "end": 95.36
+    }
+  ],
+  "vocab": [
+    {
+      "en": "body",
+      "ipa": "/ˈbɒdi/",
+      "zh": "身体"
+    },
+    {
+      "en": "strong",
+      "ipa": "/strɒŋ/",
+      "zh": "强壮的"
+    },
+    {
+      "en": "True",
+      "ipa": "/truː/",
+      "zh": "可靠的"
+    },
+    {
+      "en": "head",
+      "ipa": "/hed/",
+      "zh": "头；头部；首领"
+    },
+    {
+      "en": "helps",
+      "ipa": "/helps/",
+      "zh": "帮助"
+    },
+    {
+      "en": "think",
+      "ipa": "/θɪŋk/",
+      "zh": "思考"
+    },
+    {
+      "en": "through",
+      "ipa": "/θruː/",
+      "zh": "穿过"
+    },
+    {
+      "en": "eyes",
+      "ipa": "/aɪz/",
+      "zh": "眼睛"
+    },
+    {
+      "en": "ears",
+      "ipa": "/iəz/",
+      "zh": "耳朵"
+    },
+    {
+      "en": "hear",
+      "ipa": "/hiə(r)/",
+      "zh": "听见"
+    },
+    {
+      "en": "nose",
+      "ipa": "/nəʊz/",
+      "zh": "鼻子"
+    },
+    {
+      "en": "smell",
+      "ipa": "/smel/",
+      "zh": "闻"
+    },
+    {
+      "en": "coming",
+      "ipa": "/ˈkʌmɪŋ/",
+      "zh": "即将到来"
+    },
+    {
+      "en": "works",
+      "ipa": "/wɜːks/",
+      "zh": "运转"
+    },
+    {
+      "en": "heart",
+      "ipa": "/hɑːt/",
+      "zh": "心脏；内心"
+    },
+    {
+      "en": "beats",
+      "ipa": "/biːts/",
+      "zh": "跳动"
+    },
+    {
+      "en": "along",
+      "ipa": "/əˈlɒŋ/",
+      "zh": "沿着；向前"
+    },
+    {
+      "en": "hands",
+      "ipa": "/hændz/",
+      "zh": "双手"
+    },
+    {
+      "en": "help",
+      "ipa": "/help/",
+      "zh": "帮助"
+    },
+    {
+      "en": "feet",
+      "ipa": "/fiːt/",
+      "zh": "双脚"
+    },
+    {
+      "en": "run",
+      "ipa": "/rʌn/",
+      "zh": "奔跑"
+    },
+    {
+      "en": "makes",
+      "ipa": "/meɪks/",
+      "zh": "使；制作"
+    },
+    {
+      "en": "life",
+      "ipa": "/laɪf/",
+      "zh": "生命；生活"
+    },
+    {
+      "en": "full",
+      "ipa": "/fʊl/",
+      "zh": "充满的"
+    },
+    {
+      "en": "fun",
+      "ipa": "/fʌn/",
+      "zh": "乐趣；快乐"
+    },
+    {
+      "en": "brain",
+      "ipa": "/breɪn/",
+      "zh": "大脑；头脑"
+    },
+    {
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "zh": "学习；得知"
+    },
+    {
+      "en": "know",
+      "ipa": "/nəʊ/",
+      "zh": "知道；认识；了解"
+    },
+    {
+      "en": "lungs",
+      "ipa": "/lʌŋz/",
+      "zh": "肺"
+    },
+    {
+      "en": "air",
+      "ipa": "/eə(r)/",
+      "zh": "空气"
+    },
+    {
+      "en": "move",
+      "ipa": "/muːv/",
+      "zh": "前进"
+    },
+    {
+      "en": "stomach",
+      "ipa": "/ˈstʌmək/",
+      "zh": "胃；肚子"
+    },
+    {
+      "en": "digest",
+      "ipa": "/daɪˈdʒest/",
+      "zh": "消化"
+    },
+    {
+      "en": "food",
+      "ipa": "/fuːd/",
+      "zh": "食物"
+    },
+    {
+      "en": "bones",
+      "ipa": "/bəʊnz/",
+      "zh": "骨骼"
+    },
+    {
+      "en": "muscles",
+      "ipa": "/ˈmʌsəlz/",
+      "zh": "肌肉"
+    },
+    {
+      "en": "face",
+      "ipa": "/feɪs/",
+      "zh": "脸；面对"
+    },
+    {
+      "en": "brush",
+      "ipa": "/brʌʃ/",
+      "zh": "刷；刷子"
+    },
+    {
+      "en": "teeth",
+      "ipa": "/tiːθ/",
+      "zh": "牙齿"
+    },
+    {
+      "en": "wash",
+      "ipa": "/wɒʃ/",
+      "zh": "洗"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 我的身体",
+      "items": [
+        {
+          "en": "my body",
+          "zh": "我的身体"
+        },
+        {
+          "en": "strong and True",
+          "zh": "强壮又可靠"
+        },
+        {
+          "en": "helps me think",
+          "zh": "帮我思考"
+        },
+        {
+          "en": "My eyes can see",
+          "zh": "眼睛能看"
+        },
+        {
+          "en": "my ears can hear",
+          "zh": "耳朵能听"
+        },
+        {
+          "en": "My nose can smell",
+          "zh": "鼻子能闻"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 神奇的人体",
+      "items": [
+        {
+          "en": "My heart beats",
+          "zh": "我的心脏跳动"
+        },
+        {
+          "en": "works every day",
+          "zh": "每天工作"
+        },
+        {
+          "en": "beats strong",
+          "zh": "有力地跳动"
+        },
+        {
+          "en": "My hands can help",
+          "zh": "双手能帮忙"
+        },
+        {
+          "en": "my feet can run",
+          "zh": "双脚能奔跑"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 身体里面",
+      "items": [
+        {
+          "en": "digest my food",
+          "zh": "消化食物"
+        },
+        {
+          "en": "helps me learn",
+          "zh": "帮我学习"
+        },
+        {
+          "en": "My lungs help air",
+          "zh": "肺帮助呼吸"
+        },
+        {
+          "en": "make me strong",
+          "zh": "让我强壮"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 保持健康",
+      "items": [
+        {
+          "en": "wash my face",
+          "zh": "洗脸"
+        },
+        {
+          "en": "brush my teeth",
+          "zh": "刷牙"
+        },
+        {
+          "en": "stretch my arms",
+          "zh": "伸展手臂"
+        },
+        {
+          "en": "move with grace",
+          "zh": "优雅地活动"
+        },
+        {
+          "en": "Healthy habits",
+          "zh": "健康习惯"
+        }
+      ]
+    },
+    {
+      "group": "Final Chorus · 神奇的人体",
+      "items": [
+        {
+          "en": "From head to toe",
+          "zh": "从头到脚"
+        }
+      ]
     }
   ]
 }

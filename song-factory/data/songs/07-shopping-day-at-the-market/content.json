@@ -14,27 +14,39 @@
     {
       "en": "Let's go shopping at the market today,",
       "zh": "今天我们一起去市场购物吧，",
-      "keys": []
+      "keys": [
+        "market"
+      ]
     },
     {
       "en": "We shop at the stores along the way.",
       "zh": "一路上，我们逛过一家家商店。",
-      "keys": []
+      "keys": [
+        "shop",
+        "stores",
+        "along"
+      ]
     },
     {
       "en": "Every store has something to show,",
       "zh": "每家商店都有值得一看的东西，",
-      "keys": []
+      "keys": [
+        "store"
+      ]
     },
     {
       "en": "Which one shall we visit? Come on, let's go!",
       "zh": "我们要去哪一家？来吧，出发！",
-      "keys": []
+      "keys": [
+        "visit"
+      ]
     },
     {
       "en": "What's the price? Let's have a look,",
       "zh": "价格是多少？我们来看看，",
-      "keys": []
+      "keys": [
+        "price"
+      ]
     },
     {
       "en": "This little toy is in our book.",
@@ -44,57 +56,82 @@
     {
       "en": "That shiny bike is expensive,",
       "zh": "那辆闪亮的自行车价格很贵，",
-      "keys": []
+      "keys": [
+        "expensive"
+      ]
     },
     {
       "en": "But this small ball is cheap and nice.",
       "zh": "不过这个小球便宜又不错。",
-      "keys": []
+      "keys": [
+        "cheap"
+      ]
     },
     {
       "en": "People sell their things with care,",
       "zh": "人们认真地出售自己的商品，",
-      "keys": []
+      "keys": [
+        "sell"
+      ]
     },
     {
       "en": "A customer waits to buy a bear.",
       "zh": "一位顾客正等着买一只小熊。",
-      "keys": []
+      "keys": [
+        "customer",
+        "buy"
+      ]
     },
     {
       "en": "Some things are on sale today,",
       "zh": "今天有些商品正在特价销售，",
-      "keys": []
+      "keys": [
+        "sale"
+      ]
     },
     {
       "en": "Let's choose wisely before we pay.",
       "zh": "付款之前，让我们明智地挑选。",
-      "keys": []
+      "keys": [
+        "pay"
+      ]
     },
     {
       "en": "How much does this little game cost?",
       "zh": "这个小游戏要花多少钱？",
-      "keys": []
+      "keys": [
+        "cost"
+      ]
     },
     {
       "en": "Let's check our money, none is lost.",
       "zh": "我们检查一下自己的钱，别漏算了。",
-      "keys": []
+      "keys": [
+        "money"
+      ]
     },
     {
       "en": "I have my wallet here with me,",
       "zh": "我的钱包就在这里，",
-      "keys": []
+      "keys": [
+        "wallet"
+      ]
     },
     {
       "en": "I'll spend my coins responsibly.",
       "zh": "我要负责任地花掉自己的硬币。",
-      "keys": []
+      "keys": [
+        "spend",
+        "coins"
+      ]
     },
     {
       "en": "Can we afford this extra treat?",
       "zh": "我们买得起这份额外的小点心吗？",
-      "keys": []
+      "keys": [
+        "afford",
+        "extra"
+      ]
     },
     {
       "en": "Let's make a choice that's fair and neat.",
@@ -104,12 +141,17 @@
     {
       "en": "We pay the price and take our bag,",
       "zh": "付好价钱，拿起购物袋，",
-      "keys": []
+      "keys": [
+        "pay",
+        "price"
+      ]
     },
     {
       "en": "Shopping together makes us glad!",
       "zh": "一起购物真让人开心！",
-      "keys": []
+      "keys": [
+        "together"
+      ]
     }
   ],
   "timeline": [
@@ -192,6 +234,197 @@
     {
       "start": 90.54,
       "end": 94.54
+    }
+  ],
+  "vocab": [
+    {
+      "en": "market",
+      "ipa": "/ˈmɑːkɪt/",
+      "zh": "市场"
+    },
+    {
+      "en": "shop",
+      "ipa": "/ʃɒp/",
+      "zh": "商店；购物"
+    },
+    {
+      "en": "stores",
+      "ipa": "/stɔːz/",
+      "zh": "商店"
+    },
+    {
+      "en": "along",
+      "ipa": "/əˈlɒŋ/",
+      "zh": "沿着；向前"
+    },
+    {
+      "en": "store",
+      "ipa": "/stɔː(r)/",
+      "zh": "商店；储存"
+    },
+    {
+      "en": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "zh": "参观；拜访"
+    },
+    {
+      "en": "price",
+      "ipa": "/praɪs/",
+      "zh": "价格；价钱"
+    },
+    {
+      "en": "expensive",
+      "ipa": "/ɪkˈspensɪv/",
+      "zh": "昂贵的"
+    },
+    {
+      "en": "cheap",
+      "ipa": "/tʃiːp/",
+      "zh": "便宜的"
+    },
+    {
+      "en": "sell",
+      "ipa": "/sel/",
+      "zh": "卖；出售"
+    },
+    {
+      "en": "buy",
+      "ipa": "/baɪ/",
+      "zh": "买"
+    },
+    {
+      "en": "customer",
+      "ipa": "/ˈkʌstəmə(r)/",
+      "zh": "顾客"
+    },
+    {
+      "en": "sale",
+      "ipa": "/seɪl/",
+      "zh": "出售；特价销售"
+    },
+    {
+      "en": "pay",
+      "ipa": "/peɪ/",
+      "zh": "支付；付出"
+    },
+    {
+      "en": "cost",
+      "ipa": "/kɒst/",
+      "zh": "花费；成本"
+    },
+    {
+      "en": "money",
+      "ipa": "/ˈmʌni/",
+      "zh": "钱；金钱"
+    },
+    {
+      "en": "wallet",
+      "ipa": "/ˈwɒlɪt/",
+      "zh": "钱包"
+    },
+    {
+      "en": "spend",
+      "ipa": "/spend/",
+      "zh": "花费；度过"
+    },
+    {
+      "en": "coins",
+      "ipa": "/kɔɪnz/",
+      "zh": "硬币"
+    },
+    {
+      "en": "extra",
+      "ipa": "/ˈekstrə/",
+      "zh": "额外的"
+    },
+    {
+      "en": "afford",
+      "ipa": "/əˈfɔːd/",
+      "zh": "负担得起"
+    },
+    {
+      "en": "together",
+      "ipa": "/təˈɡeðə(r)/",
+      "zh": "一起；共同"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 来到市场",
+      "items": [
+        {
+          "en": "go shopping",
+          "zh": "去购物"
+        },
+        {
+          "en": "at the market",
+          "zh": "在市场"
+        },
+        {
+          "en": "along the way",
+          "zh": "一路上"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 看看价格",
+      "items": [
+        {
+          "en": "have a look",
+          "zh": "看一看"
+        },
+        {
+          "en": "What's the price?",
+          "zh": "价格是多少？"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 买与卖",
+      "items": [
+        {
+          "en": "on sale",
+          "zh": "特价销售"
+        },
+        {
+          "en": "choose wisely",
+          "zh": "明智地选择"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 算一算花费",
+      "items": [
+        {
+          "en": "check our money",
+          "zh": "检查我们的钱"
+        },
+        {
+          "en": "my wallet",
+          "zh": "我的钱包"
+        },
+        {
+          "en": "spend my coins",
+          "zh": "花掉我的硬币"
+        }
+      ]
+    },
+    {
+      "group": "Verse 5 · 买得起吗？",
+      "items": [
+        {
+          "en": "afford this extra treat",
+          "zh": "买得起这份额外的点心"
+        },
+        {
+          "en": "pay the price",
+          "zh": "支付价钱"
+        },
+        {
+          "en": "take our bag",
+          "zh": "拿起我们的袋子"
+        }
+      ]
     }
   ]
 }

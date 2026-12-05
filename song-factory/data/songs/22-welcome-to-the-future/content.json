@@ -14,97 +14,162 @@
     {
       "en": "A little robot waves hello,",
       "zh": "小机器人挥手说你好，",
-      "keys": []
+      "keys": [
+        "robot",
+        "hello"
+      ]
     },
     {
       "en": "It has a clever mind to show.",
       "zh": "它有聪明的头脑值得我们瞧。",
-      "keys": []
+      "keys": [
+        "clever",
+        "mind",
+        "show"
+      ]
     },
     {
       "en": "With new technology we can create,",
       "zh": "有了新科技，我们能够创造，",
-      "keys": []
+      "keys": [
+        "technology",
+        "create"
+      ]
     },
     {
       "en": "A brighter world, a future great.",
       "zh": "一个更明亮、更美好的未来。",
-      "keys": []
+      "keys": [
+        "world",
+        "future"
+      ]
     },
     {
       "en": "Invent a rocket, build a machine,",
       "zh": "发明火箭，制造机器，",
-      "keys": []
+      "keys": [
+        "invent",
+        "rocket",
+        "build",
+        "machine"
+      ]
     },
     {
       "en": "Explore the stars we've never seen.",
       "zh": "探索那些从未见过的星系。",
-      "keys": []
+      "keys": [
+        "explore",
+        "stars",
+        "never",
+        "seen"
+      ]
     },
     {
       "en": "The internet can help us learn,",
       "zh": "互联网帮助我们学习，",
-      "keys": []
+      "keys": [
+        "internet",
+        "help",
+        "learn"
+      ]
     },
     {
       "en": "New information makes ideas turn.",
       "zh": "新信息让想法不断更新。",
-      "keys": []
+      "keys": [
+        "information",
+        "turn"
+      ]
     },
     {
       "en": "We are the dreamers, bold and true,",
       "zh": "我们是勇敢而真诚的梦想家，",
-      "keys": []
+      "keys": [
+        "dreamers",
+        "bold"
+      ]
     },
     {
       "en": "The future starts with me and you.",
       "zh": "未来从你我开始出发。",
-      "keys": []
+      "keys": [
+        "future"
+      ]
     },
     {
       "en": "Think of a question, find a way,",
       "zh": "提出问题，寻找方法，",
-      "keys": []
+      "keys": [
+        "think"
+      ]
     },
     {
       "en": "We can invent a brighter day.",
       "zh": "我们能创造更美好的明天。",
-      "keys": []
+      "keys": [
+        "invent"
+      ]
     },
     {
       "en": "A spaceship travels far away,",
       "zh": "宇宙飞船驶向遥远的地方，",
-      "keys": []
+      "keys": [
+        "spaceship",
+        "travels"
+      ]
     },
     {
       "en": "An inventor works from night to day.",
       "zh": "发明家从早到晚努力创造。",
-      "keys": []
+      "keys": [
+        "inventor",
+        "night"
+      ]
     },
     {
       "en": "A new invention may change our lives,",
       "zh": "一项新发明也许改变生活，",
-      "keys": []
+      "keys": [
+        "invention",
+        "change"
+      ]
     },
     {
       "en": "A website helps ideas arrive.",
       "zh": "网站让新想法来到我们身旁。",
-      "keys": []
+      "keys": [
+        "website",
+        "arrive"
+      ]
     },
     {
       "en": "Our network links us near and far,",
       "zh": "网络把远近的人们连接，",
-      "keys": []
+      "keys": [
+        "network",
+        "links",
+        "near"
+      ]
     },
     {
       "en": "Science and chemicals help us learn,",
       "zh": "科学与化学帮助我们学习，",
-      "keys": []
+      "keys": [
+        "science",
+        "chemicals",
+        "help",
+        "learn"
+      ]
     },
     {
       "en": "Development gives the world its turn",
       "zh": "发展让世界不断向前。",
-      "keys": []
+      "keys": [
+        "development",
+        "gives",
+        "world",
+        "turn"
+      ]
     }
   ],
   "timeline": [
@@ -183,6 +248,319 @@
     {
       "start": 91.7,
       "end": 95.7
+    }
+  ],
+  "vocab": [
+    {
+      "en": "robot",
+      "ipa": "/ˈrəʊbɒt/",
+      "zh": "机器人"
+    },
+    {
+      "en": "hello",
+      "ipa": "/həˈləʊ/",
+      "zh": ")"
+    },
+    {
+      "en": "clever",
+      "ipa": "/ˈklevə(r)/",
+      "zh": "聪明的"
+    },
+    {
+      "en": "mind",
+      "ipa": "/maɪnd/",
+      "zh": "头脑；想法"
+    },
+    {
+      "en": "show",
+      "ipa": "/ʃəʊ/",
+      "zh": "演出；节目"
+    },
+    {
+      "en": "technology",
+      "ipa": "/tekˈnɒlədʒi/",
+      "zh": "技术；科技"
+    },
+    {
+      "en": "create",
+      "ipa": "/kriˈeɪt/",
+      "zh": "创造"
+    },
+    {
+      "en": "world",
+      "ipa": "/wɜːld/",
+      "zh": "世界"
+    },
+    {
+      "en": "future",
+      "ipa": "/ˈfjuːtʃə(r)/",
+      "zh": "未来；将来"
+    },
+    {
+      "en": "rocket",
+      "ipa": "/ˈrɒkɪt/",
+      "zh": "火箭"
+    },
+    {
+      "en": "invent",
+      "ipa": "/ɪˈnvent/",
+      "zh": "发明；创造"
+    },
+    {
+      "en": "build",
+      "ipa": "/bɪld/",
+      "zh": "建造，搭建"
+    },
+    {
+      "en": "machine",
+      "ipa": "/məˈʃiːn/",
+      "zh": "机器"
+    },
+    {
+      "en": "explore",
+      "ipa": "/ɪkˈsplɔː(r)/",
+      "zh": "探险；探索"
+    },
+    {
+      "en": "stars",
+      "ipa": "/stɑːz/",
+      "zh": "星星"
+    },
+    {
+      "en": "never",
+      "ipa": "/ˈnevə(r)/",
+      "zh": "从未"
+    },
+    {
+      "en": "seen",
+      "ipa": "/siːn/",
+      "zh": "见过"
+    },
+    {
+      "en": "internet",
+      "ipa": "/ˈɪntənet/",
+      "zh": "互联网"
+    },
+    {
+      "en": "help",
+      "ipa": "/help/",
+      "zh": "帮助"
+    },
+    {
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "zh": "学习；得知"
+    },
+    {
+      "en": "information",
+      "ipa": "/ˌɪnfəˈmeɪʃn/",
+      "zh": "信息"
+    },
+    {
+      "en": "turn",
+      "ipa": "/tɜːn/",
+      "zh": "转动"
+    },
+    {
+      "en": "dreamers",
+      "ipa": "/ˈdriːməz/",
+      "zh": "梦想家"
+    },
+    {
+      "en": "bold",
+      "ipa": "/bəʊld/",
+      "zh": "勇敢的"
+    },
+    {
+      "en": "think",
+      "ipa": "/θɪŋk/",
+      "zh": "思考；认为"
+    },
+    {
+      "en": "spaceship",
+      "ipa": "/ˈspeɪsʃɪp/",
+      "zh": "宇宙飞船"
+    },
+    {
+      "en": "travels",
+      "ipa": "/ˈtrævlz/",
+      "zh": "飞向"
+    },
+    {
+      "en": "inventor",
+      "ipa": "/ɪnˈventə(r)/",
+      "zh": "发明家"
+    },
+    {
+      "en": "night",
+      "ipa": "/naɪt/",
+      "zh": "夜晚"
+    },
+    {
+      "en": "invention",
+      "ipa": "/ɪnˈvenʃn/",
+      "zh": "发明；创造"
+    },
+    {
+      "en": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "zh": "改变"
+    },
+    {
+      "en": "website",
+      "ipa": "/ˈwebsaɪt/",
+      "zh": "网站"
+    },
+    {
+      "en": "arrive",
+      "ipa": "/əˈraɪv/",
+      "zh": "到来"
+    },
+    {
+      "en": "network",
+      "ipa": "/ˈnetwɜːk/",
+      "zh": "网络"
+    },
+    {
+      "en": "links",
+      "ipa": "/lɪŋks/",
+      "zh": "连接"
+    },
+    {
+      "en": "near",
+      "ipa": "/nɪə(r)/",
+      "zh": "近处"
+    },
+    {
+      "en": "science",
+      "ipa": "/ˈsaɪəns/",
+      "zh": "科学"
+    },
+    {
+      "en": "chemicals",
+      "ipa": "/ˈkemɪklz/",
+      "zh": "化学制品"
+    },
+    {
+      "en": "development",
+      "ipa": "/dɪˈveləpmənt/",
+      "zh": "发展"
+    },
+    {
+      "en": "gives",
+      "ipa": "/ɡɪvz/",
+      "zh": "给予"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 机器人问好",
+      "items": [
+        {
+          "en": "new technology",
+          "zh": "新科技"
+        },
+        {
+          "en": "A little robot waves hello",
+          "zh": "小机器人挥手问好"
+        },
+        {
+          "en": "It has a clever mind",
+          "zh": "它有聪明的头脑"
+        },
+        {
+          "en": "we can create",
+          "zh": "我们能够创造"
+        },
+        {
+          "en": "A brighter world",
+          "zh": "更明亮的世界"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 火箭与互联网",
+      "items": [
+        {
+          "en": "Invent a rocket",
+          "zh": "发明火箭"
+        },
+        {
+          "en": "Explore the stars",
+          "zh": "探索星空"
+        },
+        {
+          "en": "build a machine",
+          "zh": "制造机器"
+        },
+        {
+          "en": "we've never seen",
+          "zh": "我们从未见过"
+        },
+        {
+          "en": "The internet can help us learn",
+          "zh": "互联网帮我们学习"
+        },
+        {
+          "en": "New information",
+          "zh": "新信息"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 未来由你我开始",
+      "items": [
+        {
+          "en": "find a way",
+          "zh": "找到方法"
+        },
+        {
+          "en": "We are the dreamers",
+          "zh": "我们是梦想家"
+        },
+        {
+          "en": "bold and True",
+          "zh": "勇敢而真诚"
+        },
+        {
+          "en": "The future starts with me and you",
+          "zh": "未来从你我开始"
+        },
+        {
+          "en": "Think of a question",
+          "zh": "想出一个问题"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 飞船与发明",
+      "items": [
+        {
+          "en": "A spaceship travels far away",
+          "zh": "宇宙飞船驶向远方"
+        },
+        {
+          "en": "An inventor works from night to day",
+          "zh": "发明家日夜工作"
+        },
+        {
+          "en": "A new invention",
+          "zh": "一项新发明"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 科学与连接",
+      "items": [
+        {
+          "en": "Our network links us near and far",
+          "zh": "网络把远近的人连起来"
+        },
+        {
+          "en": "Development gives the world its turn",
+          "zh": "发展让世界不断向前"
+        }
+      ]
     }
   ]
 }

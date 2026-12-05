@@ -1,0 +1,43 @@
+{
+  "description": "AI Smart English 小程序（uni-app）。IDE 需通过 miniprogramRoot 指向编译产物目录。",
+  "miniprogramRoot": "dist/build/mp-weixin/",
+  "srcMiniprogramRoot": "dist/build/mp-weixin/",
+  "compileType": "miniprogram",
+  "appid": "wxa7ce01371234dd64",
+  "projectname": "ai-smart-english-mp",
+  "libVersion": "3.18.1",
+  "setting": {
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "uglifyFileName": false,
+    "enhance": true,
+    "urlCheck": false,
+    "packNpmRelationList": [],
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    },
+    "useCompilerPlugins": false
+  },
+  "simulatorPluginLibVersion": {},
+  "packOptions": {
+    "ignore": [
+      {
+        "type": "folder",
+        "value": "node_modules"
+      },
+      {
+        "type": "folder",
+        "value": "server"
+      },
+      {
+        "type": "folder",
+        "value": "src"
+      }
+    ],
+    "include": []
+  },
+  "editorSetting": {}
+}

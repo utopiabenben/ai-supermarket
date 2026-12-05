@@ -12,7 +12,10 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
-from flask import Flask, jsonify, redirect, request, send_from_directory
+from flask import Flask, jsonify, redirect, request, send_file, send_from_directory
+from io import BytesIO
+
+from worksheet_pdf import build_worksheet_pdf, sections_from_query
 
 ROOT = Path(__file__).resolve().parent
 TEMPLATE = ROOT / "template"
@@ -154,6 +157,31 @@ def api_catalog():
             pass
     items = list_songs()
     return jsonify({"version": 1, "count": len(items), "items": items})
+
+
+@app.get("/api/songs/<slug>/worksheet.pdf")
+def api_song_worksheet_pdf(slug: str):
+    """Printable practice PDF: vocab / phrases / blanks."""
+    folder = SONGS / slug
+    meta_path = folder / "content.json"
+    if not folder.exists() or not meta_path.exists():
+        return jsonify({"ok": False, "error": "歌曲不存在"}), 404
+    try:
+        content = json.loads(meta_path.read_text(encoding="utf-8"))
+        sections = sections_from_query(request.args.get("sections"))
+        pdf = build_worksheet_pdf(content, sections)
+        title = (content.get("meta") or {}).get("titleEn") or slug
+        safe = re.sub(r"[^\w\-]+", "_", str(title))[:40] or slug
+        return send_file(
+            BytesIO(pdf),
+            mimetype="application/pdf",
+            as_attachment=True,
+            download_name=f"{safe}-worksheet.pdf",
+            max_age=300,
+        )
+    except Exception as e:
+        traceback.print_exc()
+        return jsonify({"ok": False, "error": str(e)}), 500
 
 
 @app.post("/api/songs")

@@ -14,27 +14,43 @@
     {
       "en": "The morning bell rings; I'm awake and bright,",
       "zh": "清晨的铃声响起，我已经醒来，精神十足。",
-      "keys": []
+      "keys": [
+        "bell",
+        "awake"
+      ]
     },
     {
       "en": "I leave my bedroom and turn on the lamp light.",
       "zh": "我走出卧室，打开台灯。",
-      "keys": []
+      "keys": [
+        "bedroom",
+        "lamp",
+        "light"
+      ]
     },
     {
       "en": "I look in the mirror, then use my brush with care,",
       "zh": "我照照镜子，认真地拿起刷子整理。",
-      "keys": []
+      "keys": [
+        "mirror",
+        "brush"
+      ]
     },
     {
       "en": "My smile shines brightly everywhere.",
       "zh": "我的笑容明亮，走到哪里都闪闪发光。",
-      "keys": []
+      "keys": [
+        "smile",
+        "brightly"
+      ]
     },
     {
       "en": "The kettle hums, the curtains sway,",
       "zh": "水壶轻轻哼唱，窗帘随风摇，",
-      "keys": []
+      "keys": [
+        "kettle",
+        "curtains"
+      ]
     },
     {
       "en": "There's a little more to do today.",
@@ -44,27 +60,38 @@
     {
       "en": "A busy day at home,",
       "zh": "忙碌的居家一天，",
-      "keys": []
+      "keys": [
+        "busy",
+        "home"
+      ]
     },
     {
       "en": "But we take it in stride,",
       "zh": "我们从容不迫，",
-      "keys": []
+      "keys": [
+        "stride"
+      ]
     },
     {
       "en": "One little job at a time,",
       "zh": "一件一件慢慢做，",
-      "keys": []
+      "keys": [
+        "job"
+      ]
     },
     {
       "en": "With a smile by our side,",
       "zh": "笑容常伴身边，",
-      "keys": []
+      "keys": [
+        "smile"
+      ]
     },
     {
       "en": "From the first morning light,",
       "zh": "从清晨第一缕光，",
-      "keys": []
+      "keys": [
+        "light"
+      ]
     },
     {
       "en": "Till the day is done,",
@@ -74,7 +101,10 @@
     {
       "en": "A busy day at home",
       "zh": "忙碌的居家一天，",
-      "keys": []
+      "keys": [
+        "busy",
+        "home"
+      ]
     },
     {
       "en": "Can be lots of fun.",
@@ -84,27 +114,41 @@
     {
       "en": "A little mess is waiting on the floor,",
       "zh": "地板上有一点凌乱，",
-      "keys": []
+      "keys": [
+        "mess"
+      ]
     },
     {
       "en": "I sweep and finish every chore.",
       "zh": "我拿起扫帚，把日常杂活做完。",
-      "keys": []
+      "keys": [
+        "sweep",
+        "chore"
+      ]
     },
     {
       "en": "The furniture is neat, the sofa is clean,",
       "zh": "家具摆放整齐，沙发也干净舒适，",
-      "keys": []
+      "keys": [
+        "furniture",
+        "sofa",
+        "clean"
+      ]
     },
     {
       "en": "I move a chair; the room looks serene.",
       "zh": "我挪好椅子，房间看起来清爽又安静。",
-      "keys": []
+      "keys": [
+        "chair"
+      ]
     },
     {
       "en": "The cushions line up, the table shines,",
       "zh": "靠垫排整齐，桌子亮堂堂，",
-      "keys": []
+      "keys": [
+        "cushions",
+        "table"
+      ]
     },
     {
       "en": "I put each thing back in its place just fine.",
@@ -114,27 +158,38 @@
     {
       "en": "A busy day at home,",
       "zh": "忙碌的居家一天，",
-      "keys": []
+      "keys": [
+        "busy",
+        "home"
+      ]
     },
     {
       "en": "But we take it in stride,",
       "zh": "我们从容不迫，",
-      "keys": []
+      "keys": [
+        "stride"
+      ]
     },
     {
       "en": "One little job at a time,",
       "zh": "一件一件慢慢做，",
-      "keys": []
+      "keys": [
+        "job"
+      ]
     },
     {
       "en": "With a smile by our side,",
       "zh": "笑容常伴身边，",
-      "keys": []
+      "keys": [
+        "smile"
+      ]
     },
     {
       "en": "From the first morning light,",
       "zh": "从清晨第一缕光，",
-      "keys": []
+      "keys": [
+        "light"
+      ]
     },
     {
       "en": "Till the day is done,",
@@ -144,7 +199,10 @@
     {
       "en": "A busy day at home",
       "zh": "忙碌的居家一天，",
-      "keys": []
+      "keys": [
+        "busy",
+        "home"
+      ]
     },
     {
       "en": "Can be lots of fun.",
@@ -154,7 +212,10 @@
     {
       "en": "Then I'll pause and have a drink,",
       "zh": "然后停下来喝口水，",
-      "keys": []
+      "keys": [
+        "pause",
+        "drink"
+      ]
     },
     {
       "en": "Look around and stop to think.",
@@ -169,32 +230,46 @@
     {
       "en": "Makes this home feel fresh and new.",
       "zh": "都让这个家焕然一新。",
-      "keys": []
+      "keys": [
+        "home",
+        "fresh"
+      ]
     },
     {
       "en": "A busy day at home,",
       "zh": "忙碌的居家一天，",
-      "keys": []
+      "keys": [
+        "busy",
+        "home"
+      ]
     },
     {
       "en": "But we take it in stride,",
       "zh": "我们从容不迫，",
-      "keys": []
+      "keys": [
+        "stride"
+      ]
     },
     {
       "en": "One little job at a time,",
       "zh": "一件一件慢慢做，",
-      "keys": []
+      "keys": [
+        "job"
+      ]
     },
     {
       "en": "With a smile by our side,",
       "zh": "笑容常伴身边，",
-      "keys": []
+      "keys": [
+        "smile"
+      ]
     },
     {
       "en": "From the first morning light,",
       "zh": "从清晨第一缕光，",
-      "keys": []
+      "keys": [
+        "light"
+      ]
     },
     {
       "en": "Till the day is done,",
@@ -204,7 +279,10 @@
     {
       "en": "A busy day at home",
       "zh": "忙碌的居家一天，",
-      "keys": []
+      "keys": [
+        "busy",
+        "home"
+      ]
     },
     {
       "en": "Can be lots of fun.",
@@ -214,7 +292,11 @@
     {
       "en": "A busy day at home, we've got plenty to do.",
       "zh": "忙碌的居家一天，还有好多事要做。",
-      "keys": []
+      "keys": [
+        "busy",
+        "home",
+        "plenty"
+      ]
     },
     {
       "en": "And the best part of the day is sharing it with you.",
@@ -224,7 +306,10 @@
     {
       "en": "A busy day at home, a happy day at home.",
       "zh": "忙碌的居家一天，快乐的居家一天。",
-      "keys": []
+      "keys": [
+        "busy",
+        "home"
+      ]
     }
   ],
   "timeline": [
@@ -399,6 +484,246 @@
     {
       "start": 168.66,
       "end": 172.66
+    }
+  ],
+  "vocab": [
+    {
+      "en": "awake",
+      "ipa": "/əˈweɪk/",
+      "zh": "醒着的；唤醒"
+    },
+    {
+      "en": "bell",
+      "ipa": "/bel/",
+      "zh": "铃；钟"
+    },
+    {
+      "en": "lamp",
+      "ipa": "/læmp/",
+      "zh": "灯；台灯"
+    },
+    {
+      "en": "bedroom",
+      "ipa": "/ˈbedruːm/",
+      "zh": "卧室"
+    },
+    {
+      "en": "light",
+      "ipa": "/laɪt/",
+      "zh": "光"
+    },
+    {
+      "en": "mirror",
+      "ipa": "/ˈmɪrə(r)/",
+      "zh": "镜子"
+    },
+    {
+      "en": "brush",
+      "ipa": "/brʌʃ/",
+      "zh": "刷；刷子"
+    },
+    {
+      "en": "brightly",
+      "ipa": "/ˈbraɪtli/",
+      "zh": "明亮地"
+    },
+    {
+      "en": "smile",
+      "ipa": "/smaɪl/",
+      "zh": "微笑"
+    },
+    {
+      "en": "kettle",
+      "ipa": "/ˈketəl/",
+      "zh": "水壶"
+    },
+    {
+      "en": "curtains",
+      "ipa": "/ˈkɜːtənz/",
+      "zh": "窗帘"
+    },
+    {
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "zh": "忙碌的"
+    },
+    {
+      "en": "home",
+      "ipa": "/həʊm/",
+      "zh": "家"
+    },
+    {
+      "en": "stride",
+      "ipa": "/straɪd/",
+      "zh": "从容应对"
+    },
+    {
+      "en": "job",
+      "ipa": "/dʒɒb/",
+      "zh": "小任务"
+    },
+    {
+      "en": "mess",
+      "ipa": "/mes/",
+      "zh": "凌乱；混乱；弄乱"
+    },
+    {
+      "en": "sweep",
+      "ipa": "/swiːp/",
+      "zh": "扫；打扫"
+    },
+    {
+      "en": "chore",
+      "ipa": "/tʃɔː(r)/",
+      "zh": "日常琐事；杂活"
+    },
+    {
+      "en": "furniture",
+      "ipa": "/ˈfɜːnɪtʃə(r)/",
+      "zh": "家具（总称）"
+    },
+    {
+      "en": "sofa",
+      "ipa": "/ˈsəʊfə/",
+      "zh": "沙发"
+    },
+    {
+      "en": "clean",
+      "ipa": "/kliːn/",
+      "zh": "干净、打扫"
+    },
+    {
+      "en": "chair",
+      "ipa": "/tʃeə(r)/",
+      "zh": "椅子"
+    },
+    {
+      "en": "table",
+      "ipa": "/ˈteɪbl/",
+      "zh": "桌子；表格"
+    },
+    {
+      "en": "cushions",
+      "ipa": "/ˈkʊʃənz/",
+      "zh": "靠垫"
+    },
+    {
+      "en": "pause",
+      "ipa": "/pɔːz/",
+      "zh": "暂停"
+    },
+    {
+      "en": "drink",
+      "ipa": "/drɪŋk/",
+      "zh": "喝；饮料"
+    },
+    {
+      "en": "fresh",
+      "ipa": "/freʃ/",
+      "zh": "清新的"
+    },
+    {
+      "en": "plenty",
+      "ipa": "/ˈplenti/",
+      "zh": "许多"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 清晨开始",
+      "items": [
+        {
+          "en": "The morning bell rings",
+          "zh": "清晨的铃声响起"
+        },
+        {
+          "en": "awake and bright",
+          "zh": "醒来后精神十足"
+        },
+        {
+          "en": "leave my bedroom",
+          "zh": "走出我的卧室"
+        },
+        {
+          "en": "turn on the lamp",
+          "zh": "打开台灯"
+        },
+        {
+          "en": "look in the mirror",
+          "zh": "照镜子"
+        },
+        {
+          "en": "with care",
+          "zh": "认真地；小心地"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 整理房间",
+      "items": [
+        {
+          "en": "A little mess",
+          "zh": "一点儿凌乱"
+        },
+        {
+          "en": "on the floor",
+          "zh": "在地板上"
+        },
+        {
+          "en": "finish every chore",
+          "zh": "做完每一件杂活"
+        },
+        {
+          "en": "The furniture is neat",
+          "zh": "家具摆放整齐"
+        },
+        {
+          "en": "move a chair",
+          "zh": "挪动椅子"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 忙碌的居家一天",
+      "items": [
+        {
+          "en": "A busy day at home",
+          "zh": "忙碌的居家一天"
+        },
+        {
+          "en": "One little job at a time",
+          "zh": "一件一件慢慢做"
+        },
+        {
+          "en": "With a smile by our side",
+          "zh": "笑容常伴身边"
+        },
+        {
+          "en": "From the first morning light",
+          "zh": "从清晨第一缕光"
+        },
+        {
+          "en": "Till the day is done",
+          "zh": "直到一天结束"
+        },
+        {
+          "en": "Can be lots of fun",
+          "zh": "也能充满乐趣"
+        },
+        {
+          "en": "take it in stride",
+          "zh": "从容应对"
+        }
+      ]
+    },
+    {
+      "group": "Pre-Chorus · 物归原处",
+      "items": [
+        {
+          "en": "in its place",
+          "zh": "放回原处"
+        }
+      ]
     }
   ]
 }

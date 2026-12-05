@@ -1,0 +1,5 @@
+dist
+unpackage
+node_modules
+package-lock.json
+src/static/songs/*.json

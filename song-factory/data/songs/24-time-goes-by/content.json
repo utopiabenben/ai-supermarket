@@ -14,92 +14,153 @@
     {
       "en": "Tick-tock, tick-tock, hear the clock,",
       "zh": "滴答、滴答，听时钟在歌唱，",
-      "keys": []
+      "keys": [
+        "tick",
+        "tock",
+        "clock"
+      ]
     },
     {
       "en": "Every minute moves along.",
       "zh": "每一分钟都在向前流淌。",
-      "keys": []
+      "keys": [
+        "minute",
+        "along"
+      ]
     },
     {
       "en": "In the morning, in the night,",
       "zh": "从清晨到夜晚，",
-      "keys": []
+      "keys": [
+        "morning",
+        "night"
+      ]
     },
     {
       "en": "Time keeps walking out of sight.",
       "zh": "时间悄悄走向远方。",
-      "keys": []
+      "keys": [
+        "keeps",
+        "walking",
+        "sight"
+      ]
     },
     {
       "en": "An hour passes, then a day,",
       "zh": "一小时过去，又迎来一天，",
-      "keys": []
+      "keys": [
+        "hour",
+        "passes"
+      ]
     },
     {
       "en": "A week and month soon find their way.",
       "zh": "一周和一个月也接踵而来。",
-      "keys": []
+      "keys": [
+        "week",
+        "month",
+        "soon"
+      ]
     },
     {
       "en": "Yesterday has gone to rest,",
       "zh": "昨天已经安静地休息，",
-      "keys": []
+      "keys": [
+        "yesterday",
+        "gone",
+        "rest"
+      ]
     },
     {
       "en": "Tomorrow brings a brand-new quest.",
       "zh": "明天带来崭新的探索与惊喜。",
-      "keys": []
+      "keys": [
+        "tomorrow",
+        "brand",
+        "quest"
+      ]
     },
     {
       "en": "The future waits, so bright and wide,",
       "zh": "未来就在前方，辽阔又明亮，",
-      "keys": []
+      "keys": [
+        "future",
+        "waits"
+      ]
     },
     {
       "en": "We make good use of time with pride.",
       "zh": "我们珍惜时间，满怀希望。",
-      "keys": []
+      "keys": [
+        "use",
+        "pride"
+      ]
     },
     {
       "en": "Every moment, every year,",
       "zh": "每一个瞬间，每一年，",
-      "keys": []
+      "keys": [
+        "moment",
+        "year"
+      ]
     },
     {
       "en": "Make today a day to cheer.",
       "zh": "让今天成为值得欢呼的一天。",
-      "keys": []
+      "keys": [
+        "cheer"
+      ]
     },
     {
       "en": "In the afternoon, the daylight glows,",
       "zh": "下午的阳光温柔闪耀，",
-      "keys": []
+      "keys": [
+        "afternoon",
+        "daylight",
+        "glows"
+      ]
     },
     {
       "en": "By evening, the quiet coolness grows.",
       "zh": "傍晚时分，宁静渐渐来到。",
-      "keys": []
+      "keys": [
+        "evening",
+        "quiet",
+        "coolness"
+      ]
     },
     {
       "en": "At noon or tonight, the clock moves on,",
       "zh": "无论正午还是今晚，时钟都不停转，",
-      "keys": []
+      "keys": [
+        "noon",
+        "tonight",
+        "clock"
+      ]
     },
     {
       "en": "A second passes, then it is gone.",
       "zh": "一秒钟过去，便不再回来。",
-      "keys": []
+      "keys": [
+        "second",
+        "passes",
+        "gone"
+      ]
     },
     {
       "en": "During the weekend, we laugh and play,",
       "zh": "周末期间，我们欢笑玩耍，",
-      "keys": []
+      "keys": [
+        "during",
+        "weekend"
+      ]
     },
     {
       "en": "An early start can brighten the day.",
       "zh": "早早开始能让一天更加明亮。",
-      "keys": []
+      "keys": [
+        "early"
+      ]
     }
   ],
   "timeline": [
@@ -174,6 +235,323 @@
     {
       "start": 85.6,
       "end": 89.6
+    }
+  ],
+  "vocab": [
+    {
+      "en": "tick",
+      "ipa": "/tɪk/",
+      "zh": "滴"
+    },
+    {
+      "en": "tock",
+      "ipa": "/tɒk/",
+      "zh": "答"
+    },
+    {
+      "en": "clock",
+      "ipa": "/klɒk/",
+      "zh": "时钟"
+    },
+    {
+      "en": "minute",
+      "ipa": "/ˈmɪnɪt/",
+      "zh": "分钟"
+    },
+    {
+      "en": "along",
+      "ipa": "/əˈlɒŋ/",
+      "zh": "沿着；向前"
+    },
+    {
+      "en": "night",
+      "ipa": "/naɪt/",
+      "zh": "夜晚"
+    },
+    {
+      "en": "morning",
+      "ipa": "/ˈmɔːnɪŋ/",
+      "zh": "早晨；上午"
+    },
+    {
+      "en": "keeps",
+      "ipa": "/kiːps/",
+      "zh": "继续"
+    },
+    {
+      "en": "walking",
+      "ipa": "/ˈwɔːkɪŋ/",
+      "zh": "走远"
+    },
+    {
+      "en": "sight",
+      "ipa": "/saɪt/",
+      "zh": "视力；风景；看见"
+    },
+    {
+      "en": "hour",
+      "ipa": "/aʊə(r)/",
+      "zh": "小时"
+    },
+    {
+      "en": "passes",
+      "ipa": "/ˈpɑːsɪz/",
+      "zh": "流逝"
+    },
+    {
+      "en": "soon",
+      "ipa": "/suːn/",
+      "zh": "不久；很快"
+    },
+    {
+      "en": "week",
+      "ipa": "/wiːk/",
+      "zh": "星期；周"
+    },
+    {
+      "en": "month",
+      "ipa": "/mʌnθ/",
+      "zh": "月份"
+    },
+    {
+      "en": "yesterday",
+      "ipa": "/ˈjestədeɪ/",
+      "zh": "昨天"
+    },
+    {
+      "en": "gone",
+      "ipa": "/ɡɒn/",
+      "zh": "逝去"
+    },
+    {
+      "en": "rest",
+      "ipa": "/rest/",
+      "zh": "休息；剩余部分"
+    },
+    {
+      "en": "tomorrow",
+      "ipa": "/təˈmɒrəʊ/",
+      "zh": "明天"
+    },
+    {
+      "en": "brand",
+      "ipa": "/brænd/",
+      "zh": "崭新的"
+    },
+    {
+      "en": "quest",
+      "ipa": "/kwest/",
+      "zh": "新旅程"
+    },
+    {
+      "en": "future",
+      "ipa": "/ˈfjuːtʃə(r)/",
+      "zh": "未来；将来"
+    },
+    {
+      "en": "waits",
+      "ipa": "/weɪts/",
+      "zh": "等候"
+    },
+    {
+      "en": "use",
+      "ipa": "/juːs/",
+      "zh": "善用"
+    },
+    {
+      "en": "pride",
+      "ipa": "/praɪd/",
+      "zh": "自豪"
+    },
+    {
+      "en": "year",
+      "ipa": "/jɪə(r)/",
+      "zh": "年；岁数"
+    },
+    {
+      "en": "moment",
+      "ipa": "/ˈməʊmənt/",
+      "zh": "片刻；瞬间"
+    },
+    {
+      "en": "cheer",
+      "ipa": "/tʃɪə(r)/",
+      "zh": "欢呼；鼓舞"
+    },
+    {
+      "en": "afternoon",
+      "ipa": "/ˌɑːftəˈnuːn/",
+      "zh": "下午"
+    },
+    {
+      "en": "daylight",
+      "ipa": "/ˈdeɪlaɪt/",
+      "zh": "日光"
+    },
+    {
+      "en": "glows",
+      "ipa": "/ɡləʊz/",
+      "zh": "发亮"
+    },
+    {
+      "en": "evening",
+      "ipa": "/ˈiːvnɪŋ/",
+      "zh": "傍晚；晚上"
+    },
+    {
+      "en": "quiet",
+      "ipa": "/kwaɪət/",
+      "zh": "安静的"
+    },
+    {
+      "en": "coolness",
+      "ipa": "/ˈkuːlnəs/",
+      "zh": "凉意"
+    },
+    {
+      "en": "tonight",
+      "ipa": "/təˈnaɪt/",
+      "zh": "今晚"
+    },
+    {
+      "en": "noon",
+      "ipa": "/nuːn/",
+      "zh": "中午；正午"
+    },
+    {
+      "en": "second",
+      "ipa": "/ˈsekənd/",
+      "zh": "秒；第二"
+    },
+    {
+      "en": "during",
+      "ipa": "/ˈdjʊərɪŋ/",
+      "zh": "在……期间"
+    },
+    {
+      "en": "weekend",
+      "ipa": "/ˌwiːkˈend/",
+      "zh": "周末"
+    },
+    {
+      "en": "early",
+      "ipa": "/ˈɜːli/",
+      "zh": "早的；早地"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 时钟滴答",
+      "items": [
+        {
+          "en": "In the morning",
+          "zh": "在早晨"
+        },
+        {
+          "en": "Tick-tock, tick-tock",
+          "zh": "滴答，滴答"
+        },
+        {
+          "en": "hear the clock",
+          "zh": "听时钟响"
+        },
+        {
+          "en": "Every minute moves along",
+          "zh": "每一分钟都在向前"
+        },
+        {
+          "en": "in the night",
+          "zh": "在夜里"
+        },
+        {
+          "en": "Time keeps walking out of sight",
+          "zh": "时间悄悄走远"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 时分与日月",
+      "items": [
+        {
+          "en": "An hour passes",
+          "zh": "一小时过去"
+        },
+        {
+          "en": "An hour passes, then a day",
+          "zh": "一小时过去，一天又到"
+        },
+        {
+          "en": "A week and month soon find their way",
+          "zh": "一周一月接踵而来"
+        },
+        {
+          "en": "Yesterday has gone to rest",
+          "zh": "昨天已经过去"
+        },
+        {
+          "en": "Tomorrow brings a brand-new quest",
+          "zh": "明天带来全新旅程"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 珍惜今天",
+      "items": [
+        {
+          "en": "make good use of time",
+          "zh": "好好利用时间"
+        },
+        {
+          "en": "The future waits",
+          "zh": "未来在等待"
+        },
+        {
+          "en": "so bright and wide",
+          "zh": "明亮又宽广"
+        },
+        {
+          "en": "Every moment, every year",
+          "zh": "每一刻、每一年"
+        },
+        {
+          "en": "Make today a day to cheer",
+          "zh": "让今天值得欢呼"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 从午后到夜晚",
+      "items": [
+        {
+          "en": "In the afternoon",
+          "zh": "在午后"
+        },
+        {
+          "en": "the daylight glows",
+          "zh": "日光闪耀"
+        },
+        {
+          "en": "At noon or tonight",
+          "zh": "无论正午或夜晚"
+        },
+        {
+          "en": "A second passes",
+          "zh": "一秒钟过去"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 周末的清晨",
+      "items": [
+        {
+          "en": "During the weekend",
+          "zh": "在周末"
+        },
+        {
+          "en": "An early start",
+          "zh": "早早开始"
+        }
+      ]
     }
   ]
 }

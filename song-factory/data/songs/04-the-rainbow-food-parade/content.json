@@ -19,52 +19,80 @@
     {
       "en": "Every vegetable grows for you and me.",
       "zh": "各种蔬菜为我们生长。",
-      "keys": []
+      "keys": [
+        "vegetable"
+      ]
     },
     {
       "en": "A potato, a tomato, a carrot so bright,",
       "zh": "土豆、西红柿、胡萝卜，颜色真鲜亮，",
-      "keys": []
+      "keys": [
+        "potato",
+        "tomato",
+        "carrot"
+      ]
     },
     {
       "en": "With corn and a bean, what a colorful sight!",
       "zh": "还有玉米和豆子，景色多么丰富！",
-      "keys": []
+      "keys": [
+        "corn",
+        "bean",
+        "sight"
+      ]
     },
     {
       "en": "We have chicken and beef today,",
       "zh": "今天有鸡肉和牛肉，",
-      "keys": []
+      "keys": [
+        "chicken",
+        "beef"
+      ]
     },
     {
       "en": "And pork and mutton on the tray.",
       "zh": "托盘里还有猪肉和羊肉。",
-      "keys": []
+      "keys": [
+        "pork",
+        "mutton"
+      ]
     },
     {
       "en": "A cucumber cool, cabbage green,",
       "zh": "清爽的黄瓜，绿色的卷心菜，",
-      "keys": []
+      "keys": [
+        "cucumber",
+        "cabbage"
+      ]
     },
     {
       "en": "Good meat and greens make a lovely scene.",
       "zh": "荤素搭配，构成美好的画面。",
-      "keys": []
+      "keys": [
+        "meat"
+      ]
     },
     {
       "en": "Good food gives us energy,",
       "zh": "美味的食物给我们能量，",
-      "keys": []
+      "keys": [
+        "food"
+      ]
     },
     {
       "en": "We eat rice and an egg for tea.",
       "zh": "我们吃米饭和鸡蛋。",
-      "keys": []
+      "keys": [
+        "rice",
+        "egg"
+      ]
     },
     {
       "en": "Keep every bite fresh and bright,",
       "zh": "让每一口都保持新鲜美味，",
-      "keys": []
+      "keys": [
+        "fresh"
+      ]
     },
     {
       "en": "Let's make a meal that feels just right.",
@@ -74,37 +102,57 @@
     {
       "en": "A cake, a noodle, and bread to share,",
       "zh": "蛋糕、面条和面包可以一起分享，",
-      "keys": []
+      "keys": [
+        "cake",
+        "noodle",
+        "bread"
+      ]
     },
     {
       "en": "A pizza with cream—what a pair!",
       "zh": "奶油比萨，真是绝妙搭配！",
-      "keys": []
+      "keys": [
+        "pizza",
+        "cream"
+      ]
     },
     {
       "en": "A dumpling here, a hamburger too,",
       "zh": "这里有饺子，也有汉堡，",
-      "keys": []
+      "keys": [
+        "dumpling",
+        "hamburger"
+      ]
     },
     {
       "en": "Chocolate treats for me and you.",
       "zh": "还有你我都喜欢的巧克力甜点。",
-      "keys": []
+      "keys": [
+        "chocolate"
+      ]
     },
     {
       "en": "A candy sweet, a sandwich neat,",
       "zh": "甜甜的糖果，整齐的三明治，",
-      "keys": []
+      "keys": [
+        "candy",
+        "sandwich"
+      ]
     },
     {
       "en": "A chip to crunch, what a treat!",
       "zh": "香脆的薯片，真是美味！",
-      "keys": []
+      "keys": [
+        "chip"
+      ]
     },
     {
       "en": "Some cheese and tofu on our plate,",
       "zh": "盘子里还有奶酪和豆腐，",
-      "keys": []
+      "keys": [
+        "cheese",
+        "tofu"
+      ]
     },
     {
       "en": "Good things to share with every mate.",
@@ -114,42 +162,63 @@
     {
       "en": "Pour yogurt in a bowl with care,",
       "zh": "小心地把酸奶倒进碗里，",
-      "keys": []
+      "keys": [
+        "yogurt"
+      ]
     },
     {
       "en": "Cook a steak and cookie to share.",
       "zh": "煎一块牛排，分享小甜饼。",
-      "keys": []
+      "keys": [
+        "steak",
+        "cookie"
+      ]
     },
     {
       "en": "Flip a pancake in the morning sun,",
       "zh": "在早晨的阳光下翻一翻薄煎饼，",
-      "keys": []
+      "keys": [
+        "pancake"
+      ]
     },
     {
       "en": "A biscuit makes the picnic fun.",
       "zh": "再带上饼干，野餐更有趣。",
-      "keys": []
+      "keys": [
+        "biscuit"
+      ]
     },
     {
       "en": "A salad fresh, porridge warm,",
       "zh": "新鲜的沙拉，热乎乎的粥，",
-      "keys": []
+      "keys": [
+        "salad",
+        "fresh",
+        "porridge"
+      ]
     },
     {
       "en": "Spread butter on bread before we go,",
       "zh": "出发前在面包上抹一点黄油。",
-      "keys": []
+      "keys": [
+        "butter",
+        "bread"
+      ]
     },
     {
       "en": "Try ice-cream and a hotdog too,",
       "zh": "再尝尝冰淇淋和热狗，",
-      "keys": []
+      "keys": [
+        "cream",
+        "hotdog"
+      ]
     },
     {
       "en": "Good food is fun to share with you!",
       "zh": "美食和朋友分享，快乐更多！",
-      "keys": []
+      "keys": [
+        "food"
+      ]
     }
   ],
   "timeline": [
@@ -264,6 +333,309 @@
     {
       "start": 94.62,
       "end": 98.62
+    }
+  ],
+  "vocab": [
+    {
+      "en": "vegetable",
+      "ipa": "/ˈvedʒtəbl/",
+      "zh": "蔬菜"
+    },
+    {
+      "en": "potato",
+      "ipa": "/pəˈteɪtəʊ/",
+      "zh": "土豆"
+    },
+    {
+      "en": "tomato",
+      "ipa": "/təˈmɑːtəʊ/",
+      "zh": "西红柿"
+    },
+    {
+      "en": "carrot",
+      "ipa": "/ˈkærət/",
+      "zh": "胡萝卜"
+    },
+    {
+      "en": "corn",
+      "ipa": "/kɔːn/",
+      "zh": "玉米"
+    },
+    {
+      "en": "bean",
+      "ipa": "/biːn/",
+      "zh": "豆；豆科植物"
+    },
+    {
+      "en": "sight",
+      "ipa": "/saɪt/",
+      "zh": "视力；风景；看见"
+    },
+    {
+      "en": "chicken",
+      "ipa": "/ˈtʃɪkɪn/",
+      "zh": "小鸡；鸡肉"
+    },
+    {
+      "en": "beef",
+      "ipa": "/biːf/",
+      "zh": "牛肉"
+    },
+    {
+      "en": "mutton",
+      "ipa": "/ˈmʌtən/",
+      "zh": "羊肉"
+    },
+    {
+      "en": "pork",
+      "ipa": "/pɔːk/",
+      "zh": "猪肉"
+    },
+    {
+      "en": "cabbage",
+      "ipa": "/ˈkæbɪdʒ/",
+      "zh": "卷心菜；洋白菜"
+    },
+    {
+      "en": "cucumber",
+      "ipa": "/ˈkjuːkʌmbə(r)/",
+      "zh": "黄瓜；胡瓜"
+    },
+    {
+      "en": "meat",
+      "ipa": "/miːt/",
+      "zh": "肉；肉类"
+    },
+    {
+      "en": "food",
+      "ipa": "/fuːd/",
+      "zh": "食物"
+    },
+    {
+      "en": "rice",
+      "ipa": "/raɪs/",
+      "zh": "稻米；米饭"
+    },
+    {
+      "en": "egg",
+      "ipa": "/eɡ/",
+      "zh": "蛋；卵"
+    },
+    {
+      "en": "fresh",
+      "ipa": "/freʃ/",
+      "zh": "新鲜的"
+    },
+    {
+      "en": "cake",
+      "ipa": "/keɪk/",
+      "zh": "蛋糕"
+    },
+    {
+      "en": "noodle",
+      "ipa": "/ˈnuːdəl/",
+      "zh": "面条"
+    },
+    {
+      "en": "bread",
+      "ipa": "/bred/",
+      "zh": "面包"
+    },
+    {
+      "en": "pizza",
+      "ipa": "/ˈpiːtsə/",
+      "zh": "比萨饼"
+    },
+    {
+      "en": "cream",
+      "ipa": "/kriːm/",
+      "zh": "奶油"
+    },
+    {
+      "en": "dumpling",
+      "ipa": "/ˈdʌmplɪŋ/",
+      "zh": "饺子"
+    },
+    {
+      "en": "hamburger",
+      "ipa": "/ˈhæmbɜːɡə(r)/",
+      "zh": "汉堡包"
+    },
+    {
+      "en": "chocolate",
+      "ipa": "/ˈtʃɒklət/",
+      "zh": "巧克力"
+    },
+    {
+      "en": "candy",
+      "ipa": "/ˈkændi/",
+      "zh": "糖果"
+    },
+    {
+      "en": "sandwich",
+      "ipa": "/ˈsænwɪdʒ/",
+      "zh": "三明治"
+    },
+    {
+      "en": "chip",
+      "ipa": "/tʃɪp/",
+      "zh": "炸薯条；碎片"
+    },
+    {
+      "en": "cheese",
+      "ipa": "/tʃiːz/",
+      "zh": "奶酪"
+    },
+    {
+      "en": "tofu",
+      "ipa": "/ˈtəʊfuː/",
+      "zh": "豆腐"
+    },
+    {
+      "en": "yogurt",
+      "ipa": "/ˈjɒɡət/",
+      "zh": "酸奶"
+    },
+    {
+      "en": "steak",
+      "ipa": "/steɪk/",
+      "zh": "牛排；肉排；鱼排"
+    },
+    {
+      "en": "cookie",
+      "ipa": "/ˈkʊki/",
+      "zh": "小甜饼"
+    },
+    {
+      "en": "pancake",
+      "ipa": "/ˈpænkeɪk/",
+      "zh": "薄饼"
+    },
+    {
+      "en": "biscuit",
+      "ipa": "/ˈbɪskɪt/",
+      "zh": "饼干"
+    },
+    {
+      "en": "salad",
+      "ipa": "/ˈsæləd/",
+      "zh": "沙拉"
+    },
+    {
+      "en": "porridge",
+      "ipa": "/ˈpɒrɪdʒ/",
+      "zh": "稀饭；粥"
+    },
+    {
+      "en": "butter",
+      "ipa": "/ˈbʌtə(r)/",
+      "zh": "黄油；奶油"
+    },
+    {
+      "en": "hotdog",
+      "ipa": "/ˈhɒtdɒɡ/",
+      "zh": "热狗"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 在菜园里",
+      "items": [
+        {
+          "en": "Come to the garden",
+          "zh": "来到菜园"
+        },
+        {
+          "en": "look and see",
+          "zh": "看一看"
+        },
+        {
+          "en": "for you and me",
+          "zh": "为你也为我"
+        },
+        {
+          "en": "what a colorful sight",
+          "zh": "多么多彩的景象"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 从农场到餐桌",
+      "items": [
+        {
+          "en": "on the tray",
+          "zh": "在托盘上"
+        },
+        {
+          "en": "make a lovely scene",
+          "zh": "构成一幅美丽的画面"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 烘焙日",
+      "items": [
+        {
+          "en": "to share",
+          "zh": "一起分享"
+        },
+        {
+          "en": "for me and you",
+          "zh": "给你也给我"
+        }
+      ]
+    },
+    {
+      "group": "Verse 5 · 野餐篮",
+      "items": [
+        {
+          "en": "A candy sweet",
+          "zh": "甜甜的糖果"
+        },
+        {
+          "en": "A chip to crunch",
+          "zh": "香脆的薯片"
+        },
+        {
+          "en": "on our plate",
+          "zh": "在我们的盘子里"
+        }
+      ]
+    },
+    {
+      "group": "Verse 6 · 动手制作美食",
+      "items": [
+        {
+          "en": "with care",
+          "zh": "小心地"
+        },
+        {
+          "en": "in the morning sun",
+          "zh": "在早晨的阳光下"
+        }
+      ]
+    },
+    {
+      "group": "Verse 7 · 温暖又美味",
+      "items": [
+        {
+          "en": "Spread butter on bread",
+          "zh": "在面包上抹黄油"
+        },
+        {
+          "en": "share with you",
+          "zh": "和你分享"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 一碗分享的美食",
+      "items": [
+        {
+          "en": "Good food",
+          "zh": "美味的食物"
+        }
+      ]
     }
   ]
 }

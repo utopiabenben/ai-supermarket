@@ -14,87 +14,148 @@
     {
       "en": "A healthy day begins with care,",
       "zh": "健康的一天从关爱开始，",
-      "keys": []
+      "keys": [
+        "healthy",
+        "begins",
+        "care"
+      ]
     },
     {
       "en": "Good food and water everywhere.",
       "zh": "身边有好食物，也要喝足水。",
-      "keys": []
+      "keys": [
+        "food"
+      ]
     },
     {
       "en": "Take a breath and rest a while,",
       "zh": "深呼吸，再休息一会儿，",
-      "keys": []
+      "keys": [
+        "breath",
+        "rest"
+      ]
     },
     {
       "en": "A happy heart can bring a smile.",
       "zh": "快乐的心会带来笑容。",
-      "keys": []
+      "keys": [
+        "heart",
+        "bring",
+        "smile"
+      ]
     },
     {
       "en": "If illness comes and you feel weak,",
       "zh": "如果疾病来临，让你感到虚弱，",
-      "keys": []
+      "keys": [
+        "illness",
+        "weak"
+      ]
     },
     {
       "en": "Tell someone and help you seek.",
       "zh": "告诉身边的人，一起寻找帮助。",
-      "keys": []
+      "keys": [
+        "tell",
+        "help",
+        "seek"
+      ]
     },
     {
       "en": "At the clinic or hospital door,",
       "zh": "走进诊所或医院的大门，",
-      "keys": []
+      "keys": [
+        "clinic",
+        "hospital",
+        "door"
+      ]
     },
     {
       "en": "A doctor checks and helps once more.",
       "zh": "医生检查身体，再次给予帮助。",
-      "keys": []
+      "keys": [
+        "doctor",
+        "checks",
+        "once"
+      ]
     },
     {
       "en": "Take medicine as advised,",
       "zh": "按照建议服用药物，",
-      "keys": []
+      "keys": [
+        "medicine",
+        "advised"
+      ]
     },
     {
       "en": "Keep your body strong and wise.",
       "zh": "让身体保持健康与活力。",
-      "keys": []
+      "keys": [
+        "body",
+        "strong",
+        "wise"
+      ]
     },
     {
       "en": "Rest, recover, start anew,",
       "zh": "休息、恢复，再重新出发，",
-      "keys": []
+      "keys": [
+        "rest",
+        "recover",
+        "start",
+        "anew"
+      ]
     },
     {
       "en": "Taking care begins with you.",
       "zh": "照顾好自己，从你开始做起。",
-      "keys": []
+      "keys": [
+        "taking",
+        "care",
+        "begins"
+      ]
     },
     {
       "en": "Health is precious, every day,",
       "zh": "健康珍贵，每一天都要珍惜，",
-      "keys": []
+      "keys": [
+        "health",
+        "precious"
+      ]
     },
     {
       "en": "A patient may need help along the way.",
       "zh": "病人可能需要一路上的照料。",
-      "keys": []
+      "keys": [
+        "patient",
+        "help",
+        "along"
+      ]
     },
     {
       "en": "A medical team will examine,",
       "zh": "医疗团队会进行检查，",
-      "keys": []
+      "keys": [
+        "medical",
+        "examine"
+      ]
     },
     {
       "en": "An operation may help them regain.",
       "zh": "手术也许帮助他们恢复健康。",
-      "keys": []
+      "keys": [
+        "operation",
+        "help",
+        "regain"
+      ]
     },
     {
       "en": "A pill is not a toy to play,",
       "zh": "药片不是玩具，不能随意玩耍，",
-      "keys": []
+      "keys": [
+        "pill",
+        "toy"
+      ]
     },
     {
       "en": "Ask an adult what is safe each day.",
@@ -104,12 +165,18 @@
     {
       "en": "Stay fit with care and rest,",
       "zh": "认真照顾自己，保持健康，",
-      "keys": []
+      "keys": [
+        "fit",
+        "care",
+        "rest"
+      ]
     },
     {
       "en": "A healthy life is truly best.",
       "zh": "健康的生活才是最好的礼物。",
-      "keys": []
+      "keys": [
+        "healthy"
+      ]
     }
   ],
   "timeline": [
@@ -192,6 +259,331 @@
     {
       "start": 102.1,
       "end": 106.1
+    }
+  ],
+  "vocab": [
+    {
+      "en": "healthy",
+      "ipa": "/ˈhelθi/",
+      "zh": "健康的"
+    },
+    {
+      "en": "begins",
+      "ipa": "/bɪˈɡɪnz/",
+      "zh": "开始"
+    },
+    {
+      "en": "care",
+      "ipa": "/keə(r)/",
+      "zh": "关心"
+    },
+    {
+      "en": "food",
+      "ipa": "/fuːd/",
+      "zh": "食物"
+    },
+    {
+      "en": "breath",
+      "ipa": "/breθ/",
+      "zh": "呼吸；气息"
+    },
+    {
+      "en": "rest",
+      "ipa": "/rest/",
+      "zh": "休息；剩余部分"
+    },
+    {
+      "en": "heart",
+      "ipa": "/hɑːt/",
+      "zh": "心；内心"
+    },
+    {
+      "en": "bring",
+      "ipa": "/brɪŋ/",
+      "zh": "带来"
+    },
+    {
+      "en": "smile",
+      "ipa": "/smaɪl/",
+      "zh": "微笑"
+    },
+    {
+      "en": "illness",
+      "ipa": "/ˈɪlnəs/",
+      "zh": "疾病"
+    },
+    {
+      "en": "weak",
+      "ipa": "/wiːk/",
+      "zh": "虚弱"
+    },
+    {
+      "en": "tell",
+      "ipa": "/tel/",
+      "zh": "告诉；分辨"
+    },
+    {
+      "en": "help",
+      "ipa": "/help/",
+      "zh": "帮助"
+    },
+    {
+      "en": "seek",
+      "ipa": "/siːk/",
+      "zh": "求助"
+    },
+    {
+      "en": "hospital",
+      "ipa": "/ˈhɒspɪtl/",
+      "zh": "医院"
+    },
+    {
+      "en": "clinic",
+      "ipa": "/ˈklɪnɪk/",
+      "zh": "诊所"
+    },
+    {
+      "en": "door",
+      "ipa": "/dɔː(r)/",
+      "zh": "门口"
+    },
+    {
+      "en": "doctor",
+      "ipa": "/ˈdɒktə(r)/",
+      "zh": "医生；博士"
+    },
+    {
+      "en": "checks",
+      "ipa": "/tʃeks/",
+      "zh": "检查"
+    },
+    {
+      "en": "once",
+      "ipa": "/wɒns/",
+      "zh": "再一次"
+    },
+    {
+      "en": "medicine",
+      "ipa": "/ˈmedsn/",
+      "zh": "药；医学"
+    },
+    {
+      "en": "advised",
+      "ipa": "/ədˈvaɪzd/",
+      "zh": "遵医嘱"
+    },
+    {
+      "en": "body",
+      "ipa": "/ˈbɒdi/",
+      "zh": "身体"
+    },
+    {
+      "en": "strong",
+      "ipa": "/strɒŋ/",
+      "zh": "强壮的；坚固的"
+    },
+    {
+      "en": "wise",
+      "ipa": "/waɪz/",
+      "zh": "明智"
+    },
+    {
+      "en": "recover",
+      "ipa": "/rɪˈkʌvə(r)/",
+      "zh": "康复"
+    },
+    {
+      "en": "start",
+      "ipa": "/stɑːt/",
+      "zh": "启动"
+    },
+    {
+      "en": "anew",
+      "ipa": "/əˈnjuː/",
+      "zh": "重新"
+    },
+    {
+      "en": "taking",
+      "ipa": "/ˈteɪkɪŋ/",
+      "zh": "照顾"
+    },
+    {
+      "en": "health",
+      "ipa": "/helθ/",
+      "zh": "健康"
+    },
+    {
+      "en": "precious",
+      "ipa": "/ˈpreʃəs/",
+      "zh": "宝贵的；珍贵的"
+    },
+    {
+      "en": "patient",
+      "ipa": "/ˈpeɪʃnt/",
+      "zh": "病人；患者"
+    },
+    {
+      "en": "along",
+      "ipa": "/əˈlɒŋ/",
+      "zh": "沿着；向前"
+    },
+    {
+      "en": "examine",
+      "ipa": "/ɪɡˈzæmɪn/",
+      "zh": "检查；考试"
+    },
+    {
+      "en": "medical",
+      "ipa": "/ˈmedɪkl/",
+      "zh": "医学的；医疗的"
+    },
+    {
+      "en": "operation",
+      "ipa": "/ˌɒpəˈreɪʃn/",
+      "zh": "手术；操作"
+    },
+    {
+      "en": "regain",
+      "ipa": "/rɪˈɡeɪn/",
+      "zh": "重获"
+    },
+    {
+      "en": "pill",
+      "ipa": "/pɪl/",
+      "zh": "药片；药丸"
+    },
+    {
+      "en": "toy",
+      "ipa": "/tɔɪ/",
+      "zh": "玩具"
+    },
+    {
+      "en": "fit",
+      "ipa": "/fɪt/",
+      "zh": "健康的；合适的"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 健康的一天",
+      "items": [
+        {
+          "en": "A healthy day",
+          "zh": "健康的一天"
+        },
+        {
+          "en": "Take a breath",
+          "zh": "深呼吸"
+        },
+        {
+          "en": "rest a while",
+          "zh": "休息一会儿"
+        },
+        {
+          "en": "begins with care",
+          "zh": "从细心照顾开始"
+        },
+        {
+          "en": "Good food and water everywhere",
+          "zh": "处处都有好食物和水"
+        },
+        {
+          "en": "A happy heart can bring a smile",
+          "zh": "快乐的心带来笑容"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 从照顾自己开始",
+      "items": [
+        {
+          "en": "Take medicine",
+          "zh": "服药"
+        },
+        {
+          "en": "as advised",
+          "zh": "按医嘱"
+        },
+        {
+          "en": "Keep your body strong and wise",
+          "zh": "让身体强壮又健康"
+        },
+        {
+          "en": "Rest, recover, start anew",
+          "zh": "休息、康复、重新开始"
+        },
+        {
+          "en": "Taking care begins with you",
+          "zh": "照顾好自己从你开始"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 生病的时候",
+      "items": [
+        {
+          "en": "If illness comes",
+          "zh": "如果生病了"
+        },
+        {
+          "en": "you feel weak",
+          "zh": "你觉得没力气"
+        },
+        {
+          "en": "Tell someone",
+          "zh": "告诉大人"
+        },
+        {
+          "en": "At the clinic or hospital door",
+          "zh": "在诊所或医院门口"
+        },
+        {
+          "en": "A doctor checks",
+          "zh": "医生做检查"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 医生与检查",
+      "items": [
+        {
+          "en": "Health is precious",
+          "zh": "健康很珍贵"
+        },
+        {
+          "en": "A patient may need help",
+          "zh": "病人可能需要帮助"
+        },
+        {
+          "en": "A medical team will examine",
+          "zh": "医疗团队会仔细检查"
+        },
+        {
+          "en": "An operation may help them regain",
+          "zh": "手术可能帮他们恢复"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 安全用药",
+      "items": [
+        {
+          "en": "A pill is not a toy to play",
+          "zh": "药片不是玩具"
+        },
+        {
+          "en": "Ask an adult",
+          "zh": "问问大人"
+        },
+        {
+          "en": "Stay fit with care and rest",
+          "zh": "照顾好自己、好好休息"
+        },
+        {
+          "en": "A healthy life is truly best",
+          "zh": "健康的生活最珍贵"
+        }
+      ]
     }
   ]
 }

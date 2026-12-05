@@ -14,92 +14,154 @@
     {
       "en": "A storm is coming, the wind blows strong,",
       "zh": "暴风雨来了，狂风呼啸，",
-      "keys": []
+      "keys": [
+        "storm",
+        "wind",
+        "blows",
+        "strong"
+      ]
     },
     {
       "en": "The rain falls hard all day long.",
       "zh": "大雨整日不停地下。",
-      "keys": []
+      "keys": [
+        "rain",
+        "falls"
+      ]
     },
     {
       "en": "We stay together, safe and calm,",
       "zh": "我们团结在一起，保持安全与冷静，",
-      "keys": []
+      "keys": [
+        "stay",
+        "together",
+        "safe",
+        "calm"
+      ]
     },
     {
       "en": "A helping hand can bring a balm.",
       "zh": "伸出援手，带来安慰与希望。",
-      "keys": []
+      "keys": [
+        "hand",
+        "bring",
+        "balm"
+      ]
     },
     {
       "en": "If danger comes, we find a way,",
       "zh": "如果危险来临，我们寻找方法，",
-      "keys": []
+      "keys": [
+        "danger"
+      ]
     },
     {
       "en": "Prevent more harm and save the day.",
       "zh": "防止更多伤害，守护平安。",
-      "keys": []
+      "keys": [
+        "prevent",
+        "harm",
+        "save"
+      ]
     },
     {
       "en": "A flood may rise, a fire may start,",
       "zh": "洪水可能上涨，火灾可能发生，",
-      "keys": []
+      "keys": [
+        "flood",
+        "fire",
+        "start"
+      ]
     },
     {
       "en": "But courage lives inside the heart.",
       "zh": "但勇气一直住在心中。",
-      "keys": []
+      "keys": [
+        "courage",
+        "heart"
+      ]
     },
     {
       "en": "We help each other, brave and kind,",
       "zh": "我们勇敢善良，彼此帮助，",
-      "keys": []
+      "keys": [
+        "help",
+        "brave",
+        "kind"
+      ]
     },
     {
       "en": "No one is ever left behind.",
       "zh": "不让任何一个人孤单无助。",
-      "keys": []
+      "keys": [
+        "ever",
+        "left",
+        "behind"
+      ]
     },
     {
       "en": "Through every storm, we stand as one,",
       "zh": "穿过每一场风雨，我们并肩向前，",
-      "keys": []
+      "keys": [
+        "storm",
+        "stand"
+      ]
     },
     {
       "en": "With hope and care, the work gets done.",
       "zh": "带着希望与关怀，我们终能渡过难关。",
-      "keys": []
+      "keys": [
+        "hope",
+        "care",
+        "work",
+        "gets"
+      ]
     },
     {
       "en": "When danger comes, we help survive,",
       "zh": "危险来临时，我们帮助大家活下来，",
-      "keys": []
+      "keys": [
+        "danger",
+        "help",
+        "survive"
+      ]
     },
     {
       "en": "We stop the damage and keep hope alive.",
       "zh": "阻止损害，让希望继续存在。",
-      "keys": []
+      "keys": [
+        "damage",
+        "hope"
+      ]
     },
     {
       "en": "A disaster may destroy a home,",
       "zh": "灾难可能毁坏家园，",
-      "keys": []
+      "keys": [
+        "disaster",
+        "destroy"
+      ]
     },
     {
       "en": "But helpful hands rebuild what's gone.",
       "zh": "但热心的双手能重建失去的一切。",
-      "keys": []
+      "keys": [
+        "helpful"
+      ]
     },
     {
       "en": "Safety matters, near and far,",
       "zh": "安全很重要，无论远近，",
-      "keys": []
+      "keys": [
+        "safety"
+      ]
     },
     {
       "en": "No one should disappear from where we are.",
       "zh": "我们不应让任何人被遗忘。",
-      "keys": []
+      "keys": [
+        "disappear"
+      ]
     }
   ],
   "timeline": [
@@ -174,6 +236,323 @@
     {
       "start": 83.64,
       "end": 87.64
+    }
+  ],
+  "vocab": [
+    {
+      "en": "storm",
+      "ipa": "/stɔːm/",
+      "zh": "暴风雨"
+    },
+    {
+      "en": "wind",
+      "ipa": "/wɪnd/",
+      "zh": "风"
+    },
+    {
+      "en": "blows",
+      "ipa": "/bləʊz/",
+      "zh": "吹"
+    },
+    {
+      "en": "strong",
+      "ipa": "/strɒŋ/",
+      "zh": "强壮的；坚固的"
+    },
+    {
+      "en": "rain",
+      "ipa": "/reɪn/",
+      "zh": "雨；下雨"
+    },
+    {
+      "en": "falls",
+      "ipa": "/fɔːlz/",
+      "zh": "落下"
+    },
+    {
+      "en": "safe",
+      "ipa": "/seɪf/",
+      "zh": "安全的"
+    },
+    {
+      "en": "calm",
+      "ipa": "/kɑːm/",
+      "zh": "镇静的；使平静"
+    },
+    {
+      "en": "stay",
+      "ipa": "/steɪ/",
+      "zh": "保持"
+    },
+    {
+      "en": "together",
+      "ipa": "/təˈɡeðə(r)/",
+      "zh": "一起；共同"
+    },
+    {
+      "en": "hand",
+      "ipa": "/hænd/",
+      "zh": "手；传递"
+    },
+    {
+      "en": "bring",
+      "ipa": "/brɪŋ/",
+      "zh": "带来"
+    },
+    {
+      "en": "balm",
+      "ipa": "/bɑːm/",
+      "zh": "抚慰"
+    },
+    {
+      "en": "danger",
+      "ipa": "/ˈdeɪndʒə(r)/",
+      "zh": "危险"
+    },
+    {
+      "en": "save",
+      "ipa": "/seɪv/",
+      "zh": "拯救；节约"
+    },
+    {
+      "en": "prevent",
+      "ipa": "/prɪˈvent/",
+      "zh": "阻止；防止"
+    },
+    {
+      "en": "harm",
+      "ipa": "/hɑːm/",
+      "zh": "伤害；损害"
+    },
+    {
+      "en": "fire",
+      "ipa": "/faɪə(r)/",
+      "zh": "火；火灾"
+    },
+    {
+      "en": "flood",
+      "ipa": "/flʌd/",
+      "zh": "洪水；淹没"
+    },
+    {
+      "en": "start",
+      "ipa": "/stɑːt/",
+      "zh": "启动"
+    },
+    {
+      "en": "courage",
+      "ipa": "/ˈkʌrɪdʒ/",
+      "zh": "勇气"
+    },
+    {
+      "en": "heart",
+      "ipa": "/hɑːt/",
+      "zh": "心；内心"
+    },
+    {
+      "en": "brave",
+      "ipa": "/breɪv/",
+      "zh": "勇敢的"
+    },
+    {
+      "en": "help",
+      "ipa": "/help/",
+      "zh": "帮助"
+    },
+    {
+      "en": "kind",
+      "ipa": "/kaɪnd/",
+      "zh": "友善的"
+    },
+    {
+      "en": "ever",
+      "ipa": "/ˈevə(r)/",
+      "zh": "任何时候"
+    },
+    {
+      "en": "left",
+      "ipa": "/left/",
+      "zh": "被落下"
+    },
+    {
+      "en": "behind",
+      "ipa": "/bɪˈhaɪnd/",
+      "zh": "落在后面"
+    },
+    {
+      "en": "stand",
+      "ipa": "/stænd/",
+      "zh": "挺立"
+    },
+    {
+      "en": "hope",
+      "ipa": "/həʊp/",
+      "zh": "&n.希望 I hope you will get better soon.（2"
+    },
+    {
+      "en": "care",
+      "ipa": "/keə(r)/",
+      "zh": "关心"
+    },
+    {
+      "en": "work",
+      "ipa": "/wɜːk/",
+      "zh": "工作；运转"
+    },
+    {
+      "en": "gets",
+      "ipa": "/ɡets/",
+      "zh": "得以"
+    },
+    {
+      "en": "survive",
+      "ipa": "/səˈvaɪv/",
+      "zh": "生存；存活"
+    },
+    {
+      "en": "damage",
+      "ipa": "/ˈdæmɪdʒ/",
+      "zh": "损害；破坏"
+    },
+    {
+      "en": "destroy",
+      "ipa": "/dɪˈstrɔɪ/",
+      "zh": "破坏；毁坏"
+    },
+    {
+      "en": "disaster",
+      "ipa": "/dɪˈzɑːstə(r)/",
+      "zh": "灾难"
+    },
+    {
+      "en": "helpful",
+      "ipa": "/ˈhelpfl/",
+      "zh": "有帮助的"
+    },
+    {
+      "en": "safety",
+      "ipa": "/ˈseɪfti/",
+      "zh": "安全"
+    },
+    {
+      "en": "disappear",
+      "ipa": "/ˌdɪsəˈpiə(r)/",
+      "zh": "消失"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 暴风雨来了",
+      "items": [
+        {
+          "en": "A storm is coming",
+          "zh": "暴风雨即将来临"
+        },
+        {
+          "en": "the wind blows strong",
+          "zh": "狂风呼啸"
+        },
+        {
+          "en": "The rain falls hard all day long",
+          "zh": "大雨整日不停"
+        },
+        {
+          "en": "We stay together, safe and calm",
+          "zh": "我们守在一起，安全又平静"
+        },
+        {
+          "en": "A helping hand can bring a balm",
+          "zh": "援手带来安慰"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 危险来临时",
+      "items": [
+        {
+          "en": "find a way",
+          "zh": "找到办法"
+        },
+        {
+          "en": "Prevent more harm",
+          "zh": "防止更多伤害"
+        },
+        {
+          "en": "save the day",
+          "zh": "化险为夷"
+        },
+        {
+          "en": "If danger comes",
+          "zh": "如果危险来临"
+        },
+        {
+          "en": "A flood may rise, a fire may start",
+          "zh": "洪水可能上涨，火灾可能发生"
+        },
+        {
+          "en": "But courage lives inside the heart",
+          "zh": "勇气住在心里"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 风雨中并肩",
+      "items": [
+        {
+          "en": "help each other",
+          "zh": "互相帮助"
+        },
+        {
+          "en": "We help each other, brave and kind",
+          "zh": "我们勇敢善良、彼此帮助"
+        },
+        {
+          "en": "No one is ever left behind",
+          "zh": "不让任何人掉队"
+        },
+        {
+          "en": "Through every storm, we stand as one",
+          "zh": "风雨中我们并肩"
+        },
+        {
+          "en": "With hope and care, the work gets done",
+          "zh": "带着希望与关怀把事做成"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 重建家园",
+      "items": [
+        {
+          "en": "we help survive",
+          "zh": "我们帮大家平安"
+        },
+        {
+          "en": "We stop the damage and keep hope alive",
+          "zh": "阻止损害，守住希望"
+        },
+        {
+          "en": "A disaster may destroy a home",
+          "zh": "灾难可能毁了家园"
+        },
+        {
+          "en": "But helpful hands rebuild what's gone",
+          "zh": "热心的手重建失去的"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 安全第一",
+      "items": [
+        {
+          "en": "Safety matters, near and far",
+          "zh": "安全最重要，无论远近"
+        },
+        {
+          "en": "No one should disappear from where we are",
+          "zh": "谁都不该被遗忘"
+        }
+      ]
     }
   ]
 }

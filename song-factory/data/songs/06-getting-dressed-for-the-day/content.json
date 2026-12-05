@@ -19,22 +19,34 @@
     {
       "en": "A shirt and trousers are waiting there.",
       "zh": "一件衬衫和一条长裤正在那里等着。",
-      "keys": []
+      "keys": [
+        "shirt",
+        "trousers"
+      ]
     },
     {
       "en": "A skirt, a blouse, a pretty dress,",
       "zh": "一条裙子、一件女式衬衫，还有一件漂亮的连衣裙，",
-      "keys": []
+      "keys": [
+        "skirt",
+        "blouse",
+        "dress"
+      ]
     },
     {
       "en": "Choose your clothes and get dressed!",
       "zh": "选好衣服，穿戴整齐！",
-      "keys": []
+      "keys": [
+        "clothes"
+      ]
     },
     {
       "en": "My uniform is clean and bright,",
       "zh": "我的校服干净又明亮，",
-      "keys": []
+      "keys": [
+        "uniform",
+        "clean"
+      ]
     },
     {
       "en": "My shoes are ready, tied up right.",
@@ -44,72 +56,103 @@
     {
       "en": "A sweater keeps me warm today,",
       "zh": "今天穿上毛衣，感觉暖暖的，",
-      "keys": []
+      "keys": [
+        "sweater"
+      ]
     },
     {
       "en": "My jacket comes along the way.",
       "zh": "再带上我的夹克出门。",
-      "keys": []
+      "keys": [
+        "jacket",
+        "along"
+      ]
     },
     {
       "en": "Put on your hat before you go,",
       "zh": "出门前先戴上帽子，",
-      "keys": []
+      "keys": [
+        "hat"
+      ]
     },
     {
       "en": "A cap can shade you from the sun's warm glow.",
       "zh": "一顶鸭舌帽可以为你遮挡温暖的阳光。",
-      "keys": []
+      "keys": [
+        "cap"
+      ]
     },
     {
       "en": "Wrap a scarf around your neck,",
       "zh": "把围巾围在脖子上，",
-      "keys": []
+      "keys": [
+        "scarf"
+      ]
     },
     {
       "en": "One warm coat is what you get!",
       "zh": "再穿上一件暖和的大衣！",
-      "keys": []
+      "keys": [
+        "coat"
+      ]
     },
     {
       "en": "One sock here and one sock there,",
       "zh": "这里一只袜子，那里还有一只，",
-      "keys": []
+      "keys": [
+        "sock"
+      ]
     },
     {
       "en": "A stocking keeps one leg warm with care.",
       "zh": "长筒袜能细心地让腿保持温暖。",
-      "keys": []
+      "keys": [
+        "stocking"
+      ]
     },
     {
       "en": "Put on a glove, then find its pair,",
       "zh": "戴上一只手套，再找到它的另一只，",
-      "keys": []
+      "keys": [
+        "glove"
+      ]
     },
     {
       "en": "Winter fashion everywhere!",
       "zh": "冬日时尚就在我们身边！",
-      "keys": []
+      "keys": [
+        "fashion"
+      ]
     },
     {
       "en": "Slip on each shoe before you go.",
       "zh": "出门前把每只鞋都穿好。",
-      "keys": []
+      "keys": [
+        "shoe"
+      ]
     },
     {
       "en": "My jeans and T-shirt feel just right,",
       "zh": "我的牛仔裤和T恤穿起来正合适，",
-      "keys": []
+      "keys": [
+        "jeans",
+        "shirt"
+      ]
     },
     {
       "en": "A silk blouse shines in the light.",
       "zh": "丝质女式衬衫在阳光下闪闪发亮。",
-      "keys": []
+      "keys": [
+        "silk",
+        "blouse"
+      ]
     },
     {
       "en": "This suit may suit you, too,",
       "zh": "这套西装也许很适合你，",
-      "keys": []
+      "keys": [
+        "suit"
+      ]
     },
     {
       "en": "Pick a style that feels like you!",
@@ -119,17 +162,24 @@
     {
       "en": "A pocket holds a note or pin,",
       "zh": "口袋里可以放一张便条或一枚别针，",
-      "keys": []
+      "keys": [
+        "pocket",
+        "pin"
+      ]
     },
     {
       "en": "Pin the badge and tuck it in.",
       "zh": "别上徽章，再把它整理好。",
-      "keys": []
+      "keys": [
+        "pin"
+      ]
     },
     {
       "en": "Choose a tie, then make it neat,",
       "zh": "选一条领带，把它系整齐，",
-      "keys": []
+      "keys": [
+        "tie"
+      ]
     },
     {
       "en": "Now we're ready, head to the street!",
@@ -237,6 +287,217 @@
     {
       "start": 114.24,
       "end": 118.24
+    }
+  ],
+  "vocab": [
+    {
+      "en": "shirt",
+      "ipa": "/ʃɜːt/",
+      "zh": "衬衫"
+    },
+    {
+      "en": "trousers",
+      "ipa": "/ˈtraʊzəz/",
+      "zh": "长裤"
+    },
+    {
+      "en": "blouse",
+      "ipa": "/blaʊz/",
+      "zh": "女式衬衫"
+    },
+    {
+      "en": "skirt",
+      "ipa": "/skɜːt/",
+      "zh": "女裙"
+    },
+    {
+      "en": "dress",
+      "ipa": "/dres/",
+      "zh": "连衣裙；穿衣服"
+    },
+    {
+      "en": "clothes",
+      "ipa": "/kləʊðz/",
+      "zh": "衣服"
+    },
+    {
+      "en": "uniform",
+      "ipa": "/ˈjuːnɪfɔːm/",
+      "zh": "制服"
+    },
+    {
+      "en": "clean",
+      "ipa": "/kliːn/",
+      "zh": "干净、打扫"
+    },
+    {
+      "en": "sweater",
+      "ipa": "/ˈswetə(r)/",
+      "zh": "毛衣"
+    },
+    {
+      "en": "jacket",
+      "ipa": "/ˈdʒækɪt/",
+      "zh": "夹克衫"
+    },
+    {
+      "en": "along",
+      "ipa": "/əˈlɒŋ/",
+      "zh": "沿着；向前"
+    },
+    {
+      "en": "hat",
+      "ipa": "/hæt/",
+      "zh": "有檐帽子"
+    },
+    {
+      "en": "cap",
+      "ipa": "/kæp/",
+      "zh": "鸭舌帽；瓶盖"
+    },
+    {
+      "en": "scarf",
+      "ipa": "/skɑːf/",
+      "zh": "围巾；领巾"
+    },
+    {
+      "en": "coat",
+      "ipa": "/kəʊt/",
+      "zh": "外套；大衣"
+    },
+    {
+      "en": "sock",
+      "ipa": "/sɒk/",
+      "zh": "短袜"
+    },
+    {
+      "en": "stocking",
+      "ipa": "/ˈstɒkɪŋ/",
+      "zh": "长筒袜"
+    },
+    {
+      "en": "glove",
+      "ipa": "/ɡlʌv/",
+      "zh": "手套"
+    },
+    {
+      "en": "fashion",
+      "ipa": "/ˈfæʃən/",
+      "zh": "时尚；流行"
+    },
+    {
+      "en": "shoe",
+      "ipa": "/ʃuː/",
+      "zh": "鞋子"
+    },
+    {
+      "en": "jeans",
+      "ipa": "/dʒiːnz/",
+      "zh": "牛仔裤"
+    },
+    {
+      "en": "silk",
+      "ipa": "/sɪlk/",
+      "zh": "丝绸"
+    },
+    {
+      "en": "suit",
+      "ipa": "/suːt/",
+      "zh": "适合；一套衣服"
+    },
+    {
+      "en": "pin",
+      "ipa": "/pɪn/",
+      "zh": "别针；别住"
+    },
+    {
+      "en": "pocket",
+      "ipa": "/ˈpɒkɪt/",
+      "zh": "口袋"
+    },
+    {
+      "en": "tie",
+      "ipa": "/taɪ/",
+      "zh": "领带；系"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 挑选衣服",
+      "items": [
+        {
+          "en": "Open the closet",
+          "zh": "打开衣柜"
+        },
+        {
+          "en": "what shall we wear?",
+          "zh": "我们该穿什么？"
+        },
+        {
+          "en": "a pretty dress",
+          "zh": "一件漂亮的连衣裙"
+        },
+        {
+          "en": "get dressed",
+          "zh": "穿好衣服"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 帽子和围巾",
+      "items": [
+        {
+          "en": "Put on your hat",
+          "zh": "戴上你的帽子"
+        },
+        {
+          "en": "Wrap a scarf around your neck",
+          "zh": "把围巾围在脖子上"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 袜子和手套",
+      "items": [
+        {
+          "en": "One sock here and one sock there",
+          "zh": "这里一只袜子，那里一只袜子"
+        },
+        {
+          "en": "find its pair",
+          "zh": "找到它的另一只"
+        },
+        {
+          "en": "Winter fashion",
+          "zh": "冬日时尚"
+        }
+      ]
+    },
+    {
+      "group": "Verse 5 · 一点个人风格",
+      "items": [
+        {
+          "en": "feel just right",
+          "zh": "感觉正合适"
+        },
+        {
+          "en": "Pick a style",
+          "zh": "选择一种风格"
+        }
+      ]
+    },
+    {
+      "group": "Verse 6 · 小小细节",
+      "items": [
+        {
+          "en": "A pocket holds",
+          "zh": "口袋里装着"
+        },
+        {
+          "en": "make it neat",
+          "zh": "把它整理整齐"
+        }
+      ]
     }
   ]
 }

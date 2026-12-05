@@ -14,37 +14,54 @@
     {
       "en": "My friend, come join the party,",
       "zh": "朋友，来参加这场聚会吧，",
-      "keys": []
+      "keys": [
+        "friend",
+        "join",
+        "party"
+      ]
     },
     {
       "en": "We welcome everyone today.",
       "zh": "今天我们欢迎每一个人。",
-      "keys": []
+      "keys": [
+        "welcome"
+      ]
     },
     {
       "en": "I invite you; your invitation says, \"Come and sing,\"",
       "zh": "我邀请你来一起唱歌，你的邀请函上写着：“来唱歌吧！”",
-      "keys": []
+      "keys": [
+        "invite",
+        "invitation"
+      ]
     },
     {
       "en": "A happy crowd is on its way.",
       "zh": "快乐的人群正向这里走来。",
-      "keys": []
+      "keys": [
+        "crowd"
+      ]
     },
     {
       "en": "Our friendly voices fill the hall,",
       "zh": "友好的歌声充满大厅，",
-      "keys": []
+      "keys": [
+        "friendly"
+      ]
     },
     {
       "en": "Friendship makes the day shine bright.",
       "zh": "友谊让这一天闪闪发亮。",
-      "keys": []
+      "keys": [
+        "friendship"
+      ]
     },
     {
       "en": "Some friends are absent, that's okay,",
       "zh": "有些朋友今天缺席了，也没关系，",
-      "keys": []
+      "keys": [
+        "absent"
+      ]
     },
     {
       "en": "We'll send them smiles and warm delight.",
@@ -54,62 +71,92 @@
     {
       "en": "We arrange the flowers by the door,",
       "zh": "我们把鲜花摆放在门边，",
-      "keys": []
+      "keys": [
+        "arrange"
+      ]
     },
     {
       "en": "A balloon dances in the air.",
       "zh": "一只气球在空中跳舞。",
-      "keys": []
+      "keys": [
+        "balloon"
+      ]
     },
     {
       "en": "The programme starts; we cheer out loud,",
       "zh": "节目开始了，我们大声欢呼，",
-      "keys": []
+      "keys": [
+        "programme",
+        "cheer"
+      ]
     },
     {
       "en": "The room is noisy everywhere.",
       "zh": "整个房间热闹又喧哗。",
-      "keys": []
+      "keys": [
+        "noisy"
+      ]
     },
     {
       "en": "We celebrate; one firework lights the night,",
       "zh": "我们燃放烟花来庆祝，点亮夜空，",
-      "keys": []
+      "keys": [
+        "celebrate",
+        "firework"
+      ]
     },
     {
       "en": "A congratulation for each friend, hooray!",
       "zh": "为每一位朋友送上祝贺，万岁！",
-      "keys": []
+      "keys": [
+        "congratulation",
+        "friend"
+      ]
     },
     {
       "en": "A present makes the moment sweet,",
       "zh": "一份礼物让这一刻更加甜蜜，",
-      "keys": []
+      "keys": [
+        "present"
+      ]
     },
     {
       "en": "This unforgettable day will stay.",
       "zh": "这难忘的一天将留在记忆里。",
-      "keys": []
+      "keys": [
+        "unforgettable"
+      ]
     },
     {
       "en": "At the Olympic games we cheer,",
       "zh": "在奥林匹克运动会上，我们欢呼，",
-      "keys": []
+      "keys": [
+        "olympic",
+        "cheer"
+      ]
     },
     {
       "en": "We join together, side by side.",
       "zh": "我们肩并肩，一起加入其中。",
-      "keys": []
+      "keys": [
+        "join",
+        "together"
+      ]
     },
     {
       "en": "We participate with happy hearts,",
       "zh": "我们带着快乐的心参与活动，",
-      "keys": []
+      "keys": [
+        "participate"
+      ]
     },
     {
       "en": "And let our friendship be our guide.",
       "zh": "让友谊成为我们的指引。",
-      "keys": []
+      "keys": [
+        "friendship",
+        "guide"
+      ]
     }
   ],
   "timeline": [
@@ -192,6 +239,211 @@
     {
       "start": 112.5,
       "end": 116.5
+    }
+  ],
+  "vocab": [
+    {
+      "en": "friend",
+      "ipa": "/frend/",
+      "zh": "朋友"
+    },
+    {
+      "en": "party",
+      "ipa": "/ˈpɑːti/",
+      "zh": "聚会；派对"
+    },
+    {
+      "en": "join",
+      "ipa": "/dʒɔɪn/",
+      "zh": "加入；参加"
+    },
+    {
+      "en": "welcome",
+      "ipa": "/ˈwelkəm/",
+      "zh": "欢迎"
+    },
+    {
+      "en": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "zh": "邀请"
+    },
+    {
+      "en": "invitation",
+      "ipa": "/ˌɪnvɪˈteɪʃn/",
+      "zh": "邀请；请帖"
+    },
+    {
+      "en": "crowd",
+      "ipa": "/kraʊd/",
+      "zh": "人群"
+    },
+    {
+      "en": "friendly",
+      "ipa": "/ˈfrendli/",
+      "zh": "友好的"
+    },
+    {
+      "en": "friendship",
+      "ipa": "/ˈfrendʃɪp/",
+      "zh": "友谊；友情"
+    },
+    {
+      "en": "absent",
+      "ipa": "/ˈæbsənt/",
+      "zh": "缺席的；不在场的"
+    },
+    {
+      "en": "arrange",
+      "ipa": "/əˈreɪndʒ/",
+      "zh": "安排；布置"
+    },
+    {
+      "en": "balloon",
+      "ipa": "/bəˈluːn/",
+      "zh": "气球"
+    },
+    {
+      "en": "programme",
+      "ipa": "/ˈprəʊɡræm/",
+      "zh": "节目；项目"
+    },
+    {
+      "en": "cheer",
+      "ipa": "/tʃɪə(r)/",
+      "zh": "欢呼；鼓舞"
+    },
+    {
+      "en": "noisy",
+      "ipa": "/ˈnɔɪzi/",
+      "zh": "喧闹的；嘈杂的"
+    },
+    {
+      "en": "firework",
+      "ipa": "/ˈfaɪəwɜːk/",
+      "zh": "焰火；烟花"
+    },
+    {
+      "en": "celebrate",
+      "ipa": "/ˈselɪbreɪt/",
+      "zh": "庆祝"
+    },
+    {
+      "en": "congratulation",
+      "ipa": "/kənˌɡrætʃʊˈleɪʃn/",
+      "zh": "祝贺；庆贺"
+    },
+    {
+      "en": "present",
+      "ipa": "/ˈpreznt/",
+      "zh": "礼物；在场的；目前的"
+    },
+    {
+      "en": "unforgettable",
+      "ipa": "/ˌʌnfəˈɡetəbl/",
+      "zh": "难忘的"
+    },
+    {
+      "en": "olympic",
+      "ipa": "/əˈlɪmpɪk/",
+      "zh": "奥林匹克的"
+    },
+    {
+      "en": "together",
+      "ipa": "/təˈɡeðə(r)/",
+      "zh": "一起；共同"
+    },
+    {
+      "en": "participate",
+      "ipa": "/pɑːˈtɪsɪpeɪt/",
+      "zh": "参加；参与"
+    },
+    {
+      "en": "guide",
+      "ipa": "/ɡaɪd/",
+      "zh": "导游；指南"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 温暖的欢迎",
+      "items": [
+        {
+          "en": "join the party",
+          "zh": "参加聚会"
+        },
+        {
+          "en": "welcome everyone",
+          "zh": "欢迎每一个人"
+        },
+        {
+          "en": "invite you",
+          "zh": "邀请你"
+        },
+        {
+          "en": "A happy crowd",
+          "zh": "快乐的人群"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 朋友在一起",
+      "items": [
+        {
+          "en": "friendly voices",
+          "zh": "友好的声音"
+        },
+        {
+          "en": "fill the hall",
+          "zh": "充满大厅"
+        },
+        {
+          "en": "Some friends are absent",
+          "zh": "有些朋友缺席了"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 盛大的庆祝",
+      "items": [
+        {
+          "en": "arrange the flowers",
+          "zh": "摆放鲜花"
+        },
+        {
+          "en": "A balloon dances",
+          "zh": "气球在跳舞"
+        },
+        {
+          "en": "The programme starts",
+          "zh": "节目开始了"
+        },
+        {
+          "en": "cheer out loud",
+          "zh": "大声欢呼"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 值得珍藏的回忆",
+      "items": [
+        {
+          "en": "A present makes the moment sweet",
+          "zh": "一份礼物让这一刻更甜蜜"
+        }
+      ]
+    },
+    {
+      "group": "Verse 5 · 友谊的世界",
+      "items": [
+        {
+          "en": "join together",
+          "zh": "一起加入"
+        },
+        {
+          "en": "side by side",
+          "zh": "肩并肩"
+        }
+      ]
     }
   ]
 }

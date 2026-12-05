@@ -14,122 +14,199 @@
     {
       "en": "Let's play a game, let's have some fun,",
       "zh": "让我们玩游戏，一起快乐吧，",
-      "keys": []
+      "keys": [
+        "play",
+        "game",
+        "fun"
+      ]
     },
     {
       "en": "Fly a kite beneath the sun.",
       "zh": "在阳光下放飞风筝。",
-      "keys": []
+      "keys": [
+        "fly",
+        "kite",
+        "beneath",
+        "sun"
+      ]
     },
     {
       "en": "Play some chess, watch a funny show,",
       "zh": "下下棋，看一场有趣的节目，",
-      "keys": []
+      "keys": [
+        "play",
+        "chess",
+        "watch",
+        "funny",
+        "show"
+      ]
     },
     {
       "en": "So many things for us to know.",
       "zh": "还有好多新鲜事等我们去发现。",
-      "keys": []
+      "keys": [
+        "know"
+      ]
     },
     {
       "en": "Fun, fun, what a wonderful day,",
       "zh": "快乐，快乐，多么美好的一天，",
-      "keys": []
+      "keys": [
+        "fun"
+      ]
     },
     {
       "en": "Sing and dance, let's laugh and play.",
       "zh": "唱歌、跳舞，让我们欢笑和玩耍。",
-      "keys": []
+      "keys": [
+        "sing",
+        "dance",
+        "laugh",
+        "play"
+      ]
     },
     {
       "en": "Watch a movie, enjoy the show,",
       "zh": "看一场电影，欣赏一场表演，",
-      "keys": []
+      "keys": [
+        "watch",
+        "movie",
+        "enjoy",
+        "show"
+      ]
     },
     {
       "en": "Life is beautiful wherever we go.",
       "zh": "无论走到哪里，生活都如此美好。",
-      "keys": []
+      "keys": [
+        "life",
+        "beautiful"
+      ]
     },
     {
       "en": "I have a hobby, I love to read,",
       "zh": "我有自己的爱好，我喜欢阅读，",
-      "keys": []
+      "keys": [
+        "hobby"
+      ]
     },
     {
       "en": "A magazine is all I need.",
       "zh": "一本杂志就能让我满足。",
-      "keys": []
+      "keys": [
+        "magazine"
+      ]
     },
     {
       "en": "My favourite cartoon makes me smile,",
       "zh": "我最喜欢的卡通片让我微笑，",
-      "keys": []
+      "keys": [
+        "favourite",
+        "cartoon"
+      ]
     },
     {
       "en": "I can watch it for a little while.",
       "zh": "我可以看上一小会儿。",
-      "keys": []
+      "keys": [
+        "watch"
+      ]
     },
     {
       "en": "Buy a ticket, come to the theatre,",
       "zh": "买一张票，走进剧院，",
-      "keys": []
+      "keys": [
+        "ticket",
+        "theatre"
+      ]
     },
     {
       "en": "A famous actor is playing a role.",
       "zh": "一位著名演员正在扮演角色。",
-      "keys": []
+      "keys": [
+        "famous",
+        "actor",
+        "role"
+      ]
     },
     {
       "en": "A popular band will perform tonight,",
       "zh": "一个受欢迎的乐队今晚将登台演出，",
-      "keys": []
+      "keys": [
+        "popular",
+        "band",
+        "perform"
+      ]
     },
     {
       "en": "The audience cheers with all their might.",
       "zh": "观众们热情地欢呼喝彩。",
-      "keys": []
+      "keys": [
+        "audience"
+      ]
     },
     {
       "en": "A concert starts, the music plays,",
       "zh": "音乐会开始了，音乐响起来，",
-      "keys": []
+      "keys": [
+        "concert",
+        "music"
+      ]
     },
     {
       "en": "A host comes out and leads the way.",
       "zh": "主持人走上舞台，引领大家。",
-      "keys": []
+      "keys": [
+        "host"
+      ]
     },
     {
       "en": "On the stage, we sing along,",
       "zh": "我们在舞台上一起歌唱，",
-      "keys": []
+      "keys": [
+        "stage",
+        "sing"
+      ]
     },
     {
       "en": "Every performance becomes a song.",
       "zh": "每一次表演都变成一首歌。",
-      "keys": []
+      "keys": [
+        "performance",
+        "song"
+      ]
     },
     {
       "en": "Fun, fun, what a wonderful day,",
       "zh": "快乐，快乐，多么美好的一天，",
-      "keys": []
+      "keys": [
+        "fun"
+      ]
     },
     {
       "en": "Sing and dance, let's laugh and play.",
       "zh": "唱歌、跳舞，让我们欢笑和玩耍。",
-      "keys": []
+      "keys": [
+        "sing",
+        "dance",
+        "laugh",
+        "play"
+      ]
     },
     {
       "en": "Movies, music, games and art,",
       "zh": "电影、音乐、游戏和艺术，",
-      "keys": []
+      "keys": [
+        "music",
+        "art"
+      ]
     },
     {
       "en": "Happiness lives inside our heart!",
       "zh": "幸福就住在我们的心里！",
-      "keys": []
+      "keys": [
+        "heart"
+      ]
     }
   ],
   "timeline": [
@@ -228,6 +305,299 @@
     {
       "start": 138.65,
       "end": 142.65
+    }
+  ],
+  "vocab": [
+    {
+      "en": "play",
+      "ipa": "/pleɪ/",
+      "zh": "玩；玩耍"
+    },
+    {
+      "en": "game",
+      "ipa": "/ɡeɪm/",
+      "zh": "游戏"
+    },
+    {
+      "en": "fun",
+      "ipa": "/fʌn/",
+      "zh": "乐趣；快乐"
+    },
+    {
+      "en": "kite",
+      "ipa": "/kaɪt/",
+      "zh": "风筝"
+    },
+    {
+      "en": "fly",
+      "ipa": "/flaɪ/",
+      "zh": "飞翔"
+    },
+    {
+      "en": "beneath",
+      "ipa": "/bɪˈniːθ/",
+      "zh": "在…下方"
+    },
+    {
+      "en": "sun",
+      "ipa": "/sʌn/",
+      "zh": "太阳"
+    },
+    {
+      "en": "chess",
+      "ipa": "/tʃes/",
+      "zh": "国际象棋"
+    },
+    {
+      "en": "funny",
+      "ipa": "/ˈfʌni/",
+      "zh": "有趣的；滑稽的"
+    },
+    {
+      "en": "show",
+      "ipa": "/ʃəʊ/",
+      "zh": "演出；节目"
+    },
+    {
+      "en": "watch",
+      "ipa": "/wɒtʃ/",
+      "zh": "观看"
+    },
+    {
+      "en": "know",
+      "ipa": "/nəʊ/",
+      "zh": "知道；认识；了解"
+    },
+    {
+      "en": "sing",
+      "ipa": "/sɪŋ/",
+      "zh": "唱歌"
+    },
+    {
+      "en": "dance",
+      "ipa": "/dɑːns/",
+      "zh": "跳舞"
+    },
+    {
+      "en": "laugh",
+      "ipa": "/lɑːf/",
+      "zh": "大笑"
+    },
+    {
+      "en": "movie",
+      "ipa": "/ˈmuːvi/",
+      "zh": "电影"
+    },
+    {
+      "en": "enjoy",
+      "ipa": "/eˈndʒɔɪ/",
+      "zh": "享受；喜爱"
+    },
+    {
+      "en": "life",
+      "ipa": "/laɪf/",
+      "zh": "生命；生活"
+    },
+    {
+      "en": "beautiful",
+      "ipa": "/ˈbjuːtɪfl/",
+      "zh": "美好的"
+    },
+    {
+      "en": "hobby",
+      "ipa": "/ˈhɒbi/",
+      "zh": "爱好"
+    },
+    {
+      "en": "magazine",
+      "ipa": "/ˌmæɡəˈziːn/",
+      "zh": "杂志"
+    },
+    {
+      "en": "favourite",
+      "ipa": "/ˈfeɪvrɪt/",
+      "zh": "最喜欢的"
+    },
+    {
+      "en": "cartoon",
+      "ipa": "/kɑːˈtuːn/",
+      "zh": "卡通片"
+    },
+    {
+      "en": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "zh": "票"
+    },
+    {
+      "en": "theatre",
+      "ipa": "/ˈθɪətə(r)/",
+      "zh": "剧院"
+    },
+    {
+      "en": "famous",
+      "ipa": "/ˈfeɪməs/",
+      "zh": "著名的"
+    },
+    {
+      "en": "actor",
+      "ipa": "/ˈæktə(r)/",
+      "zh": "演员"
+    },
+    {
+      "en": "role",
+      "ipa": "/rəʊl/",
+      "zh": "角色"
+    },
+    {
+      "en": "popular",
+      "ipa": "/ˈpɒpjʊlə(r)/",
+      "zh": "受欢迎的"
+    },
+    {
+      "en": "band",
+      "ipa": "/bænd/",
+      "zh": "乐队"
+    },
+    {
+      "en": "perform",
+      "ipa": "/pəˈfɔːm/",
+      "zh": "表演；演出"
+    },
+    {
+      "en": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "zh": "观众"
+    },
+    {
+      "en": "concert",
+      "ipa": "/ˈkɒnsət/",
+      "zh": "音乐会"
+    },
+    {
+      "en": "music",
+      "ipa": "/ˈmjuːzɪk/",
+      "zh": "音乐"
+    },
+    {
+      "en": "host",
+      "ipa": "/həʊst/",
+      "zh": "主持人"
+    },
+    {
+      "en": "stage",
+      "ipa": "/steɪdʒ/",
+      "zh": "舞台"
+    },
+    {
+      "en": "performance",
+      "ipa": "/pəˈfɔːməns/",
+      "zh": "表演"
+    },
+    {
+      "en": "song",
+      "ipa": "/sɒŋ/",
+      "zh": "歌曲"
+    },
+    {
+      "en": "art",
+      "ipa": "/ɑːt/",
+      "zh": "艺术"
+    },
+    {
+      "en": "heart",
+      "ipa": "/hɑːt/",
+      "zh": "心；内心"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 快乐的游戏",
+      "items": [
+        {
+          "en": "play a game",
+          "zh": "玩游戏"
+        },
+        {
+          "en": "Fly a kite",
+          "zh": "放风筝"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 我的兴趣",
+      "items": [
+        {
+          "en": "have a hobby",
+          "zh": "有一个爱好"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 快乐的时光",
+      "items": [
+        {
+          "en": "Watch a movie",
+          "zh": "看电影"
+        },
+        {
+          "en": "enjoy the show",
+          "zh": "欣赏演出"
+        },
+        {
+          "en": "laugh and play",
+          "zh": "欢笑和玩耍"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 精彩的舞台",
+      "items": [
+        {
+          "en": "Buy a ticket",
+          "zh": "买票"
+        },
+        {
+          "en": "come to the theatre",
+          "zh": "来到剧院"
+        },
+        {
+          "en": "popular band",
+          "zh": "受欢迎的乐队"
+        },
+        {
+          "en": "perform tonight",
+          "zh": "今晚演出"
+        },
+        {
+          "en": "The audience cheers",
+          "zh": "观众欢呼"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 音乐与表演",
+      "items": [
+        {
+          "en": "A concert starts",
+          "zh": "音乐会开始"
+        },
+        {
+          "en": "A host comes out",
+          "zh": "主持人走出来"
+        },
+        {
+          "en": "On the stage",
+          "zh": "在舞台上"
+        },
+        {
+          "en": "sing along",
+          "zh": "跟着一起唱"
+        },
+        {
+          "en": "Every performance",
+          "zh": "每一次表演"
+        }
+      ]
     }
   ]
 }

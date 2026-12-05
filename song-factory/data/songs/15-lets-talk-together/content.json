@@ -14,92 +14,163 @@
     {
       "en": "Say hello with a friendly smile,",
       "zh": "带着友善的微笑说声你好，",
-      "keys": []
+      "keys": [
+        "hello",
+        "friendly",
+        "smile"
+      ]
     },
     {
       "en": "Let's talk together for a little while.",
       "zh": "让我们一起聊一会儿。",
-      "keys": []
+      "keys": [
+        "talk",
+        "together",
+        "while"
+      ]
     },
     {
       "en": "Tell me your story, I'll listen too,",
       "zh": "告诉我你的故事，我也会认真倾听，",
-      "keys": []
+      "keys": [
+        "tell",
+        "story",
+        "listen"
+      ]
     },
     {
       "en": "A good conversation starts with you.",
       "zh": "一段美好的交谈从你开始。",
-      "keys": []
+      "keys": [
+        "conversation",
+        "starts"
+      ]
     },
     {
       "en": "Talk and share, listen and care,",
       "zh": "交谈、分享、倾听、关心，",
-      "keys": []
+      "keys": [
+        "talk",
+        "share",
+        "listen",
+        "care"
+      ]
     },
     {
       "en": "Kind words can travel everywhere.",
       "zh": "友善的话语可以传到每个地方。",
-      "keys": []
+      "keys": [
+        "kind",
+        "words",
+        "travel",
+        "everywhere"
+      ]
     },
     {
       "en": "Ask a question, give a reply,",
       "zh": "提出一个问题，给出一个回答，",
-      "keys": []
+      "keys": [
+        "ask",
+        "question",
+        "give",
+        "reply"
+      ]
     },
     {
       "en": "Friendship grows when we try.",
       "zh": "当我们愿意尝试，友谊就会成长。",
-      "keys": []
+      "keys": [
+        "friendship",
+        "grows",
+        "try"
+      ]
     },
     {
       "en": "We meet and chat beneath the tree,",
       "zh": "我们在树下相遇、聊天，",
-      "keys": []
+      "keys": [
+        "meet",
+        "chat",
+        "beneath",
+        "tree"
+      ]
     },
     {
       "en": "You can tell your ideas to me.",
       "zh": "你可以把自己的想法告诉我。",
-      "keys": []
+      "keys": [
+        "tell",
+        "ideas"
+      ]
     },
     {
       "en": "We may discuss and disagree,",
       "zh": "我们可以讨论，也可能有不同意见，",
-      "keys": []
+      "keys": [
+        "discuss",
+        "disagree"
+      ]
     },
     {
       "en": "But respect is the key.",
       "zh": "但尊重才是最重要的。",
-      "keys": []
+      "keys": [
+        "respect",
+        "key"
+      ]
     },
     {
       "en": "Give advice when friends feel blue,",
       "zh": "当朋友难过时，给他们一些建议，",
-      "keys": []
+      "keys": [
+        "give",
+        "advice",
+        "friends",
+        "feel",
+        "blue"
+      ]
     },
     {
       "en": "Accept a different point of view.",
       "zh": "接受不同的观点。",
-      "keys": []
+      "keys": [
+        "accept"
+      ]
     },
     {
       "en": "Repeat the words if they are new,",
       "zh": "如果有新内容，就再重复一遍，",
-      "keys": []
+      "keys": [
+        "repeat",
+        "words"
+      ]
     },
     {
       "en": "A warm dialogue brings us through.",
       "zh": "温暖的对话能帮助我们彼此理解。",
-      "keys": []
+      "keys": [
+        "dialogue"
+      ]
     },
     {
       "en": "Talk and share, listen and care,",
       "zh": "交谈、分享、倾听、关心，",
-      "keys": []
+      "keys": [
+        "talk",
+        "share",
+        "listen",
+        "care"
+      ]
     },
     {
       "en": "Kind words can travel everywhere.",
       "zh": "友善的话语可以传到每个地方。",
-      "keys": []
+      "keys": [
+        "kind",
+        "words",
+        "travel",
+        "everywhere"
+      ]
     },
     {
       "en": "Speak with kindness, be sincere,",
@@ -109,7 +180,9 @@
     {
       "en": "Good friends are always near.",
       "zh": "好朋友一直都在身边。",
-      "keys": []
+      "keys": [
+        "friends"
+      ]
     }
   ],
   "timeline": [
@@ -192,6 +265,323 @@
     {
       "start": 101.18,
       "end": 105.18
+    }
+  ],
+  "vocab": [
+    {
+      "en": "hello",
+      "ipa": "/həˈləʊ/",
+      "zh": ")"
+    },
+    {
+      "en": "friendly",
+      "ipa": "/ˈfrendli/",
+      "zh": "友好的"
+    },
+    {
+      "en": "smile",
+      "ipa": "/smaɪl/",
+      "zh": "微笑"
+    },
+    {
+      "en": "talk",
+      "ipa": "/tɔːk/",
+      "zh": "交谈"
+    },
+    {
+      "en": "together",
+      "ipa": "/təˈɡeðə(r)/",
+      "zh": "一起；共同"
+    },
+    {
+      "en": "while",
+      "ipa": "/waɪl/",
+      "zh": "一会儿"
+    },
+    {
+      "en": "tell",
+      "ipa": "/tel/",
+      "zh": "告诉；分辨"
+    },
+    {
+      "en": "story",
+      "ipa": "/ˈstɔːri/",
+      "zh": "故事"
+    },
+    {
+      "en": "listen",
+      "ipa": "/ˈlɪsən/",
+      "zh": "倾听"
+    },
+    {
+      "en": "conversation",
+      "ipa": "/ˌkɒnvəˈseɪʃn/",
+      "zh": "谈"
+    },
+    {
+      "en": "starts",
+      "ipa": "/stɑːts/",
+      "zh": "开始"
+    },
+    {
+      "en": "share",
+      "ipa": "/ʃeə(r)/",
+      "zh": "分享；共用"
+    },
+    {
+      "en": "care",
+      "ipa": "/keə(r)/",
+      "zh": "关心"
+    },
+    {
+      "en": "kind",
+      "ipa": "/kaɪnd/",
+      "zh": "友善的"
+    },
+    {
+      "en": "words",
+      "ipa": "/wɜːdz/",
+      "zh": "词语"
+    },
+    {
+      "en": "travel",
+      "ipa": "/ˈtrævəl/",
+      "zh": "旅行"
+    },
+    {
+      "en": "everywhere",
+      "ipa": "/ˈevriweə(r)/",
+      "zh": "每个角落"
+    },
+    {
+      "en": "ask",
+      "ipa": "/ɑːsk/",
+      "zh": "提问"
+    },
+    {
+      "en": "question",
+      "ipa": "/ˈkwestʃən/",
+      "zh": "问题"
+    },
+    {
+      "en": "give",
+      "ipa": "/ɡɪv/",
+      "zh": "给予"
+    },
+    {
+      "en": "reply",
+      "ipa": "/rɪˈplaɪ/",
+      "zh": "回答"
+    },
+    {
+      "en": "friendship",
+      "ipa": "/ˈfrendʃɪp/",
+      "zh": "友谊；友情"
+    },
+    {
+      "en": "grows",
+      "ipa": "/ɡrəʊz/",
+      "zh": "种植"
+    },
+    {
+      "en": "try",
+      "ipa": "/traɪ/",
+      "zh": "尝试"
+    },
+    {
+      "en": "meet",
+      "ipa": "/miːt/",
+      "zh": "遇见；会面"
+    },
+    {
+      "en": "chat",
+      "ipa": "/tʃæt/",
+      "zh": "n. .&"
+    },
+    {
+      "en": "beneath",
+      "ipa": "/bɪˈniːθ/",
+      "zh": "在…下方"
+    },
+    {
+      "en": "tree",
+      "ipa": "/triː/",
+      "zh": "树"
+    },
+    {
+      "en": "ideas",
+      "ipa": "/aɪˈdiəz/",
+      "zh": "想法"
+    },
+    {
+      "en": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "zh": "讨论"
+    },
+    {
+      "en": "disagree",
+      "ipa": "/ˌdɪsəˈɡriː/",
+      "zh": "意见不同"
+    },
+    {
+      "en": "respect",
+      "ipa": "/rɪˈspekt/",
+      "zh": "尊重"
+    },
+    {
+      "en": "key",
+      "ipa": "/kiː/",
+      "zh": "钥匙"
+    },
+    {
+      "en": "advice",
+      "ipa": "/ədˈvaɪs/",
+      "zh": "建议（不可数） from now on."
+    },
+    {
+      "en": "friends",
+      "ipa": "/frendz/",
+      "zh": "朋友"
+    },
+    {
+      "en": "feel",
+      "ipa": "/fiːl/",
+      "zh": "感到"
+    },
+    {
+      "en": "blue",
+      "ipa": "/bluː/",
+      "zh": "忧郁的"
+    },
+    {
+      "en": "accept",
+      "ipa": "/əˈksept/",
+      "zh": "接受；同意"
+    },
+    {
+      "en": "repeat",
+      "ipa": "/rɪˈpiːt/",
+      "zh": "重复"
+    },
+    {
+      "en": "dialogue",
+      "ipa": "/ˈdaɪəlɒɡ/",
+      "zh": "对话"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 友好问候",
+      "items": [
+        {
+          "en": "Say hello",
+          "zh": "打招呼"
+        },
+        {
+          "en": "with a friendly smile",
+          "zh": "带着友善的微笑"
+        },
+        {
+          "en": "talk together",
+          "zh": "一起交谈"
+        },
+        {
+          "en": "for a little while",
+          "zh": "聊一会儿"
+        },
+        {
+          "en": "Tell me your story",
+          "zh": "说说你的故事"
+        },
+        {
+          "en": "A good conversation",
+          "zh": "愉快的交谈"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 交流与分享",
+      "items": [
+        {
+          "en": "Ask a question",
+          "zh": "提出问题"
+        },
+        {
+          "en": "give a reply",
+          "zh": "给予回答"
+        },
+        {
+          "en": "Talk and share",
+          "zh": "交谈与分享"
+        },
+        {
+          "en": "listen and care",
+          "zh": "倾听与关心"
+        },
+        {
+          "en": "Kind words",
+          "zh": "友善的话语"
+        },
+        {
+          "en": "travel everywhere",
+          "zh": "传到各处"
+        },
+        {
+          "en": "Friendship grows",
+          "zh": "友谊生长"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 友善的话语",
+      "items": [
+        {
+          "en": "Give advice",
+          "zh": "提出建议"
+        },
+        {
+          "en": "different point of view",
+          "zh": "不同的观点"
+        },
+        {
+          "en": "friends feel blue",
+          "zh": "朋友心情低落"
+        },
+        {
+          "en": "A warm dialogue",
+          "zh": "温暖的对话"
+        }
+      ]
+    },
+    {
+      "group": "Final Chorus · 交流与分享",
+      "items": [
+        {
+          "en": "Speak with kindness",
+          "zh": "友善地表达"
+        },
+        {
+          "en": "Good friends are always near",
+          "zh": "好朋友总在身边"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 好朋友",
+      "items": [
+        {
+          "en": "chat beneath the tree",
+          "zh": "在树下聊天"
+        },
+        {
+          "en": "tell your ideas",
+          "zh": "说出你的想法"
+        },
+        {
+          "en": "respect is the key",
+          "zh": "尊重是关键"
+        }
+      ]
     }
   ]
 }

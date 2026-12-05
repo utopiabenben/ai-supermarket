@@ -14,67 +14,114 @@
     {
       "en": "We run, we jump, we play as one,",
       "zh": "我们奔跑、跳跃，团结在一起，",
-      "keys": []
+      "keys": [
+        "jump",
+        "play"
+      ]
     },
     {
       "en": "A game of sport is full of fun.",
       "zh": "运动比赛充满欢声笑语。",
-      "keys": []
+      "keys": [
+        "game",
+        "sport",
+        "fun"
+      ]
     },
     {
       "en": "We swim through water, cool and blue,",
       "zh": "我们在清凉湛蓝的水中游泳，",
-      "keys": []
+      "keys": [
+        "swim",
+        "cool"
+      ]
     },
     {
       "en": "Then kick the ball and score one, too.",
       "zh": "再踢起足球，也争取进球成功。",
-      "keys": []
+      "keys": [
+        "kick",
+        "ball",
+        "score"
+      ]
     },
     {
       "en": "On the tennis court we try,",
       "zh": "在网球场上我们努力拼搏，",
-      "keys": []
+      "keys": [
+        "tennis",
+        "court"
+      ]
     },
     {
       "en": "The ball goes bouncing through the sky.",
       "zh": "球儿弹跳，划过天空。",
-      "keys": []
+      "keys": [
+        "ball",
+        "bouncing",
+        "sky"
+      ]
     },
     {
       "en": "We skate, we serve, we cheer our team,",
       "zh": "我们滑行、发球，为队伍欢呼，",
-      "keys": []
+      "keys": [
+        "skate",
+        "serve",
+        "cheer"
+      ]
     },
     {
       "en": "Each little step can build a dream.",
       "zh": "每一步都能筑起梦想的路。",
-      "keys": []
+      "keys": [
+        "build",
+        "dream"
+      ]
     },
     {
       "en": "Win or lose, we stand up tall,",
       "zh": "无论输赢，我们都挺直胸膛，",
-      "keys": []
+      "keys": [
+        "win",
+        "lose",
+        "stand"
+      ]
     },
     {
       "en": "The joy of playing belongs to all.",
       "zh": "运动的快乐属于每一个人。",
-      "keys": []
+      "keys": [
+        "joy",
+        "belongs"
+      ]
     },
     {
       "en": "With practice, courage, heart and cheer,",
       "zh": "带着练习、勇气、热情与欢笑，",
-      "keys": []
+      "keys": [
+        "practice",
+        "courage",
+        "heart",
+        "cheer"
+      ]
     },
     {
       "en": "We grow much stronger year by year.",
       "zh": "我们一年一年变得更强壮。",
-      "keys": []
+      "keys": [
+        "grow",
+        "year"
+      ]
     },
     {
       "en": "Football, basketball, baseball too,",
       "zh": "足球、篮球和棒球，",
-      "keys": []
+      "keys": [
+        "football",
+        "basketball",
+        "baseball"
+      ]
     },
     {
       "en": "There are so many games to do.",
@@ -84,22 +131,37 @@
     {
       "en": "Volleyball and badminton fly,",
       "zh": "排球与羽毛球在空中飞，",
-      "keys": []
+      "keys": [
+        "volleyball",
+        "badminton"
+      ]
     },
     {
       "en": "We rush to catch them passing by.",
       "zh": "我们飞快跑去接住它们。",
-      "keys": []
+      "keys": [
+        "rush",
+        "catch",
+        "passing"
+      ]
     },
     {
       "en": "A goal can make the whole team cheer,",
       "zh": "一个进球让全队欢呼，",
-      "keys": []
+      "keys": [
+        "goal",
+        "whole",
+        "cheer"
+      ]
     },
     {
       "en": "We serve with courage, year by year.",
       "zh": "我们勇敢发球，年复一年。",
-      "keys": []
+      "keys": [
+        "serve",
+        "courage",
+        "year"
+      ]
     }
   ],
   "timeline": [
@@ -174,6 +236,322 @@
     {
       "start": 65.04,
       "end": 69.04
+    }
+  ],
+  "vocab": [
+    {
+      "en": "jump",
+      "ipa": "/dʒʌmp/",
+      "zh": "跳跃"
+    },
+    {
+      "en": "play",
+      "ipa": "/pleɪ/",
+      "zh": "玩；玩耍"
+    },
+    {
+      "en": "sport",
+      "ipa": "/spɔːt/",
+      "zh": "体育运动"
+    },
+    {
+      "en": "game",
+      "ipa": "/ɡeɪm/",
+      "zh": "游戏"
+    },
+    {
+      "en": "fun",
+      "ipa": "/fʌn/",
+      "zh": "乐趣；快乐"
+    },
+    {
+      "en": "swim",
+      "ipa": "/swɪm/",
+      "zh": "游泳"
+    },
+    {
+      "en": "cool",
+      "ipa": "/kuːl/",
+      "zh": "清凉的"
+    },
+    {
+      "en": "ball",
+      "ipa": "/bɔːl/",
+      "zh": "球"
+    },
+    {
+      "en": "kick",
+      "ipa": "/kɪk/",
+      "zh": "踢"
+    },
+    {
+      "en": "score",
+      "ipa": "/skɔː(r)/",
+      "zh": "进球"
+    },
+    {
+      "en": "tennis",
+      "ipa": "/ˈtenɪs/",
+      "zh": "网球"
+    },
+    {
+      "en": "court",
+      "ipa": "/kɔːt/",
+      "zh": "球场"
+    },
+    {
+      "en": "bouncing",
+      "ipa": "/ˈbaʊnsɪŋ/",
+      "zh": "弹跳"
+    },
+    {
+      "en": "sky",
+      "ipa": "/skaɪ/",
+      "zh": "天空"
+    },
+    {
+      "en": "skate",
+      "ipa": "/skeɪt/",
+      "zh": "滑冰；滑行"
+    },
+    {
+      "en": "serve",
+      "ipa": "/sɜːv/",
+      "zh": "发球；服务"
+    },
+    {
+      "en": "cheer",
+      "ipa": "/tʃɪə(r)/",
+      "zh": "欢呼；鼓舞"
+    },
+    {
+      "en": "build",
+      "ipa": "/bɪld/",
+      "zh": "建造，搭建"
+    },
+    {
+      "en": "dream",
+      "ipa": "/driːm/",
+      "zh": "梦想"
+    },
+    {
+      "en": "win",
+      "ipa": "/wɪn/",
+      "zh": "赢"
+    },
+    {
+      "en": "lose",
+      "ipa": "/luːz/",
+      "zh": "输"
+    },
+    {
+      "en": "stand",
+      "ipa": "/stænd/",
+      "zh": "挺立"
+    },
+    {
+      "en": "joy",
+      "ipa": "/dʒɔɪ/",
+      "zh": "快乐"
+    },
+    {
+      "en": "belongs",
+      "ipa": "/bɪˈlɒŋz/",
+      "zh": "属于"
+    },
+    {
+      "en": "practice",
+      "ipa": "/ˈpræktɪs/",
+      "zh": "练习"
+    },
+    {
+      "en": "courage",
+      "ipa": "/ˈkʌrɪdʒ/",
+      "zh": "勇气"
+    },
+    {
+      "en": "heart",
+      "ipa": "/hɑːt/",
+      "zh": "心；内心"
+    },
+    {
+      "en": "grow",
+      "ipa": "/ɡrəʊ/",
+      "zh": "生长；种植；变得"
+    },
+    {
+      "en": "year",
+      "ipa": "/jɪə(r)/",
+      "zh": "年；岁数"
+    },
+    {
+      "en": "football",
+      "ipa": "/ˈfʊtbɔːl/",
+      "zh": "足球"
+    },
+    {
+      "en": "baseball",
+      "ipa": "/ˈbeɪsbɔːl/",
+      "zh": "棒球"
+    },
+    {
+      "en": "basketball",
+      "ipa": "/ˈbɑːskɪtbɔːl/",
+      "zh": "篮球"
+    },
+    {
+      "en": "badminton",
+      "ipa": "/ˈbædmɪntən/",
+      "zh": "羽毛球"
+    },
+    {
+      "en": "volleyball",
+      "ipa": "/ˈvɒlibɔːl/",
+      "zh": "排球"
+    },
+    {
+      "en": "rush",
+      "ipa": "/rʌʃ/",
+      "zh": "冲；奔跑"
+    },
+    {
+      "en": "catch",
+      "ipa": "/kætʃ/",
+      "zh": "接住"
+    },
+    {
+      "en": "passing",
+      "ipa": "/ˈpɑːsɪŋ/",
+      "zh": "掠过的"
+    },
+    {
+      "en": "goal",
+      "ipa": "/ɡəʊl/",
+      "zh": "目标；球门；进球"
+    },
+    {
+      "en": "whole",
+      "ipa": "/həʊl/",
+      "zh": "整支"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 一起奔跑",
+      "items": [
+        {
+          "en": "swim through water",
+          "zh": "在水中游泳"
+        },
+        {
+          "en": "We run, we jump",
+          "zh": "我们奔跑、跳跃"
+        },
+        {
+          "en": "A game of sport",
+          "zh": "一场运动比赛"
+        },
+        {
+          "en": "is full of fun",
+          "zh": "充满乐趣"
+        },
+        {
+          "en": "cool and blue",
+          "zh": "清凉湛蓝"
+        },
+        {
+          "en": "Then kick the ball",
+          "zh": "再踢起球"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 球场拼搏",
+      "items": [
+        {
+          "en": "cheer our team",
+          "zh": "为我们的队伍加油"
+        },
+        {
+          "en": "On the tennis court",
+          "zh": "在网球场上"
+        },
+        {
+          "en": "The ball goes bouncing",
+          "zh": "球儿弹跳"
+        },
+        {
+          "en": "through the sky",
+          "zh": "划过天空"
+        },
+        {
+          "en": "We skate, we serve",
+          "zh": "我们滑行、发球"
+        },
+        {
+          "en": "Each little step",
+          "zh": "每一小步"
+        },
+        {
+          "en": "build a dream",
+          "zh": "筑起梦想"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 运动的快乐",
+      "items": [
+        {
+          "en": "Win or lose",
+          "zh": "无论输赢"
+        },
+        {
+          "en": "we stand up tall",
+          "zh": "我们挺直胸膛"
+        },
+        {
+          "en": "The joy of playing",
+          "zh": "运动的快乐"
+        },
+        {
+          "en": "belongs to all",
+          "zh": "属于每一个人"
+        },
+        {
+          "en": "With practice, courage, heart and cheer",
+          "zh": "带着练习、勇气、热情与欢笑"
+        },
+        {
+          "en": "We grow much stronger",
+          "zh": "我们变得更强壮"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 各式球类",
+      "items": [
+        {
+          "en": "so many games",
+          "zh": "好多运动项目"
+        },
+        {
+          "en": "Volleyball and badminton fly",
+          "zh": "排球与羽毛球飞舞"
+        },
+        {
+          "en": "We rush to catch them",
+          "zh": "我们飞快跑去接住"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 进球时刻",
+      "items": [
+        {
+          "en": "We serve with courage",
+          "zh": "我们勇敢发球"
+        }
+      ]
     }
   ]
 }

@@ -14,102 +14,172 @@
     {
       "en": "I am growing every day,",
       "zh": "我每天都在成长，",
-      "keys": []
+      "keys": [
+        "growing"
+      ]
     },
     {
       "en": "I learn new things along the way.",
       "zh": "一路上学习新的事物。",
-      "keys": []
+      "keys": [
+        "learn",
+        "new",
+        "along"
+      ]
     },
     {
       "en": "Sometimes I fall, sometimes I try,",
       "zh": "有时我会跌倒，有时我会再尝试，",
-      "keys": []
+      "keys": [
+        "sometimes",
+        "fall",
+        "try"
+      ]
     },
     {
       "en": "I keep my dreams up in the sky.",
       "zh": "我让自己的梦想继续高飞。",
-      "keys": []
+      "keys": [
+        "keep",
+        "dreams"
+      ]
     },
     {
       "en": "Step by step, I learn and grow,",
       "zh": "一步一步，我学习，我成长，",
-      "keys": []
+      "keys": [
+        "step",
+        "learn",
+        "grow"
+      ]
     },
     {
       "en": "There is so much I can know.",
       "zh": "还有许多知识等着我去了解。",
-      "keys": []
+      "keys": [
+        "know"
+      ]
     },
     {
       "en": "A little stronger every day,",
       "zh": "每天都变得更强一点，",
-      "keys": []
+      "keys": [
+        "stronger"
+      ]
     },
     {
       "en": "I find my own and happy way.",
       "zh": "我找到属于自己的快乐道路。",
-      "keys": []
+      "keys": [
+        "find",
+        "own"
+      ]
     },
     {
       "en": "A challenge helps me become strong,",
       "zh": "挑战帮助我变得坚强，",
-      "keys": []
+      "keys": [
+        "challenge",
+        "helps",
+        "become",
+        "strong"
+      ]
     },
     {
       "en": "I may make mistakes, but I move along.",
       "zh": "我可能犯错，但我继续向前。",
-      "keys": []
+      "keys": [
+        "mistakes",
+        "move",
+        "along"
+      ]
     },
     {
       "en": "I respect the people who help me,",
       "zh": "我尊重那些帮助我的人，",
-      "keys": []
+      "keys": [
+        "respect",
+        "people",
+        "help"
+      ]
     },
     {
       "en": "And build the person I want to be.",
       "zh": "也努力成为自己想成为的人。",
-      "keys": []
+      "keys": [
+        "build",
+        "person",
+        "want"
+      ]
     },
     {
       "en": "Childhood memories help me see,",
       "zh": "童年的回忆帮助我看见，",
-      "keys": []
+      "keys": [
+        "childhood",
+        "memories",
+        "help"
+      ]
     },
     {
       "en": "The hope and dreams inside of me.",
       "zh": "藏在我心中的希望与梦想。",
-      "keys": []
+      "keys": [
+        "hope",
+        "dreams",
+        "inside"
+      ]
     },
     {
       "en": "I am young, with time to grow,",
       "zh": "我还年轻，还有时间成长，",
-      "keys": []
+      "keys": [
+        "young",
+        "grow"
+      ]
     },
     {
       "en": "A brighter future starts to show.",
       "zh": "更光明的未来正在向我展开。",
-      "keys": []
+      "keys": [
+        "brighter",
+        "future",
+        "starts",
+        "show"
+      ]
     },
     {
       "en": "Step by step, I learn and grow,",
       "zh": "一步一步，我学习，我成长，",
-      "keys": []
+      "keys": [
+        "step",
+        "learn",
+        "grow"
+      ]
     },
     {
       "en": "There is so much I can know.",
       "zh": "还有许多知识等着我去了解。",
-      "keys": []
+      "keys": [
+        "know"
+      ]
     },
     {
       "en": "With hope and courage every day,",
       "zh": "每天带着希望与勇气，",
-      "keys": []
+      "keys": [
+        "hope",
+        "courage"
+      ]
     },
     {
       "en": "I grow in my own special way.",
       "zh": "我用自己的方式慢慢长大。",
-      "keys": []
+      "keys": [
+        "grow",
+        "own",
+        "special"
+      ]
     }
   ],
   "timeline": [
@@ -192,6 +262,297 @@
     {
       "start": 100.26,
       "end": 104.26
+    }
+  ],
+  "vocab": [
+    {
+      "en": "growing",
+      "ipa": "/ɡrəʊɪŋ/",
+      "zh": "成长"
+    },
+    {
+      "en": "new",
+      "ipa": "/njuː/",
+      "zh": "新的"
+    },
+    {
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "zh": "学习；得知"
+    },
+    {
+      "en": "along",
+      "ipa": "/əˈlɒŋ/",
+      "zh": "沿着；向前"
+    },
+    {
+      "en": "sometimes",
+      "ipa": "/ˈsʌmtaɪmz/",
+      "zh": "有时"
+    },
+    {
+      "en": "fall",
+      "ipa": "/fɔːl/",
+      "zh": "跌倒"
+    },
+    {
+      "en": "try",
+      "ipa": "/traɪ/",
+      "zh": "尝试"
+    },
+    {
+      "en": "keep",
+      "ipa": "/kiːp/",
+      "zh": "守住"
+    },
+    {
+      "en": "dreams",
+      "ipa": "/driːmz/",
+      "zh": "梦想"
+    },
+    {
+      "en": "grow",
+      "ipa": "/ɡrəʊ/",
+      "zh": "生长；种植；变得"
+    },
+    {
+      "en": "step",
+      "ipa": "/step/",
+      "zh": "一步"
+    },
+    {
+      "en": "know",
+      "ipa": "/nəʊ/",
+      "zh": "知道；认识；了解"
+    },
+    {
+      "en": "stronger",
+      "ipa": "/ˈstrɒŋɡə(r)/",
+      "zh": "更强壮的"
+    },
+    {
+      "en": "find",
+      "ipa": "/faɪnd/",
+      "zh": "找到"
+    },
+    {
+      "en": "own",
+      "ipa": "/əʊn/",
+      "zh": "自己的"
+    },
+    {
+      "en": "challenge",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "zh": "挑战(性)"
+    },
+    {
+      "en": "helps",
+      "ipa": "/helps/",
+      "zh": "帮助"
+    },
+    {
+      "en": "become",
+      "ipa": "/bɪˈkʌm/",
+      "zh": "成为"
+    },
+    {
+      "en": "strong",
+      "ipa": "/strɒŋ/",
+      "zh": "强壮的"
+    },
+    {
+      "en": "mistakes",
+      "ipa": "/mɪˈsteɪks/",
+      "zh": "错误"
+    },
+    {
+      "en": "move",
+      "ipa": "/muːv/",
+      "zh": "前进"
+    },
+    {
+      "en": "respect",
+      "ipa": "/rɪˈspekt/",
+      "zh": "&"
+    },
+    {
+      "en": "people",
+      "ipa": "/ˈpiːpəl/",
+      "zh": "人们"
+    },
+    {
+      "en": "help",
+      "ipa": "/help/",
+      "zh": "帮助"
+    },
+    {
+      "en": "build",
+      "ipa": "/bɪld/",
+      "zh": "建造，搭建"
+    },
+    {
+      "en": "person",
+      "ipa": "/ˈpɜːsn/",
+      "zh": "人"
+    },
+    {
+      "en": "want",
+      "ipa": "/wɒnt/",
+      "zh": "想要"
+    },
+    {
+      "en": "childhood",
+      "ipa": "/ˈtʃaɪldhʊd/",
+      "zh": "幼年时"
+    },
+    {
+      "en": "memories",
+      "ipa": "/ˈmeməˌriz/",
+      "zh": "回忆"
+    },
+    {
+      "en": "hope",
+      "ipa": "/həʊp/",
+      "zh": "&n.希望 I hope you will get better soon.（2"
+    },
+    {
+      "en": "inside",
+      "ipa": "/ˌɪnˈsaɪd/",
+      "zh": "在…里面"
+    },
+    {
+      "en": "young",
+      "ipa": "/jʌŋ/",
+      "zh": "年轻的"
+    },
+    {
+      "en": "brighter",
+      "ipa": "/ˈbraɪtə(r)/",
+      "zh": "更明亮的"
+    },
+    {
+      "en": "future",
+      "ipa": "/ˈfjuːtʃə(r)/",
+      "zh": "未来"
+    },
+    {
+      "en": "starts",
+      "ipa": "/stɑːts/",
+      "zh": "开始"
+    },
+    {
+      "en": "show",
+      "ipa": "/ʃəʊ/",
+      "zh": "演出；节目"
+    },
+    {
+      "en": "courage",
+      "ipa": "/ˈkʌrɪdʒ/",
+      "zh": "勇气"
+    },
+    {
+      "en": "special",
+      "ipa": "/ˈspeʃl/",
+      "zh": "特别的"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 持续成长",
+      "items": [
+        {
+          "en": "learn new things",
+          "zh": "学习新事物"
+        },
+        {
+          "en": "growing every day",
+          "zh": "每天都在成长"
+        },
+        {
+          "en": "along the way",
+          "zh": "一路上"
+        },
+        {
+          "en": "Sometimes I fall",
+          "zh": "有时我会跌倒"
+        },
+        {
+          "en": "keep my dreams",
+          "zh": "守住梦想"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 一步一步",
+      "items": [
+        {
+          "en": "Step by step",
+          "zh": "一步一步"
+        },
+        {
+          "en": "I learn and grow",
+          "zh": "我学习、成长"
+        },
+        {
+          "en": "A little stronger",
+          "zh": "更强一点"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 从挑战中学习",
+      "items": [
+        {
+          "en": "move along",
+          "zh": "继续向前"
+        },
+        {
+          "en": "become strong",
+          "zh": "变得坚强"
+        },
+        {
+          "en": "A challenge helps me",
+          "zh": "挑战帮助我"
+        },
+        {
+          "en": "I may make mistakes",
+          "zh": "我也会犯错"
+        },
+        {
+          "en": "I respect the people",
+          "zh": "我尊重他人"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 我的未来",
+      "items": [
+        {
+          "en": "A brighter future",
+          "zh": "更光明的未来"
+        },
+        {
+          "en": "Childhood memories",
+          "zh": "童年回忆"
+        },
+        {
+          "en": "with time to grow",
+          "zh": "有时间成长"
+        }
+      ]
+    },
+    {
+      "group": "Final Chorus · 一步一步",
+      "items": [
+        {
+          "en": "With hope and courage",
+          "zh": "带着希望与勇气"
+        },
+        {
+          "en": "in my own special way",
+          "zh": "用我独特的方式"
+        }
+      ]
     }
   ]
 }

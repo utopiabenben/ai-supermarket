@@ -14,27 +14,45 @@
     {
       "en": "This is my city, big and bright,",
       "zh": "这是我的城市，宽广又明亮，",
-      "keys": []
+      "keys": [
+        "city",
+        "bright"
+      ]
     },
     {
       "en": "With busy streets and buildings in sight.",
       "zh": "繁忙的街道和建筑映入眼帘。",
-      "keys": []
+      "keys": [
+        "streets",
+        "buildings",
+        "sight"
+      ]
     },
     {
       "en": "There is a museum, a park, and a square,",
       "zh": "这里有博物馆、公园和广场，",
-      "keys": []
+      "keys": [
+        "museum",
+        "park",
+        "square"
+      ]
     },
     {
       "en": "A bridge that takes us everywhere.",
       "zh": "还有一座桥带我们通往各处。",
-      "keys": []
+      "keys": [
+        "bridge",
+        "takes",
+        "everywhere"
+      ]
     },
     {
       "en": "My city, my home, my place to be,",
       "zh": "我的城市，我的家，我生活的地方，",
-      "keys": []
+      "keys": [
+        "city",
+        "home"
+      ]
     },
     {
       "en": "So many wonderful things to see.",
@@ -44,57 +62,98 @@
     {
       "en": "People, places, old and new,",
       "zh": "这里有不同的人和新旧交织的地方，",
-      "keys": []
+      "keys": [
+        "people",
+        "places"
+      ]
     },
     {
       "en": "I love my city through and through.",
       "zh": "我深深地热爱我的城市。",
-      "keys": []
+      "keys": [
+        "city",
+        "through"
+      ]
     },
     {
       "en": "We visit the library and the town,",
       "zh": "我们去图书馆和小镇走走，",
-      "keys": []
+      "keys": [
+        "visit",
+        "library",
+        "town"
+      ]
     },
     {
       "en": "The tower is tall, looking down.",
       "zh": "高高的塔楼俯瞰着四周。",
-      "keys": []
+      "keys": [
+        "tower",
+        "tall",
+        "looking"
+      ]
     },
     {
       "en": "A restaurant welcomes us inside,",
       "zh": "餐馆热情地欢迎我们进去，",
-      "keys": []
+      "keys": [
+        "restaurant",
+        "welcomes",
+        "inside"
+      ]
     },
     {
       "en": "A fountain sparkles with water bright.",
       "zh": "喷泉闪烁着明亮的水花。",
-      "keys": []
+      "keys": [
+        "fountain",
+        "sparkles",
+        "water",
+        "bright"
+      ]
     },
     {
       "en": "A factory works from day to night,",
       "zh": "工厂从白天一直工作到夜晚，",
-      "keys": []
+      "keys": [
+        "factory",
+        "works",
+        "night"
+      ]
     },
     {
       "en": "A church stands calm in morning light.",
       "zh": "教堂在晨光中安静地伫立。",
-      "keys": []
+      "keys": [
+        "church",
+        "stands",
+        "calm",
+        "morning"
+      ]
     },
     {
       "en": "We build our future, you and me,",
       "zh": "你和我一起建设未来，",
-      "keys": []
+      "keys": [
+        "build",
+        "future"
+      ]
     },
     {
       "en": "A better city for all to see.",
       "zh": "让每个人都能看见更美好的城市。",
-      "keys": []
+      "keys": [
+        "better",
+        "city"
+      ]
     },
     {
       "en": "My city, my home, my place to be,",
       "zh": "我的城市，我的家，我生活的地方，",
-      "keys": []
+      "keys": [
+        "city",
+        "home"
+      ]
     },
     {
       "en": "So many wonderful things to see.",
@@ -104,7 +163,11 @@
     {
       "en": "Take care of every street and tree,",
       "zh": "爱护每一条街道和每一棵树，",
-      "keys": []
+      "keys": [
+        "care",
+        "street",
+        "tree"
+      ]
     },
     {
       "en": "A lovely place for you and me.",
@@ -192,6 +255,311 @@
     {
       "start": 103.58,
       "end": 107.58
+    }
+  ],
+  "vocab": [
+    {
+      "en": "city",
+      "ipa": "/ˈsɪti/",
+      "zh": "城市"
+    },
+    {
+      "en": "bright",
+      "ipa": "/braɪt/",
+      "zh": "明亮的"
+    },
+    {
+      "en": "streets",
+      "ipa": "/striːts/",
+      "zh": "街道"
+    },
+    {
+      "en": "buildings",
+      "ipa": "/ˈbɪldɪŋz/",
+      "zh": "建筑物"
+    },
+    {
+      "en": "sight",
+      "ipa": "/saɪt/",
+      "zh": "视力；风景；看见"
+    },
+    {
+      "en": "museum",
+      "ipa": "/mjuˈziːəm/",
+      "zh": "博物馆"
+    },
+    {
+      "en": "square",
+      "ipa": "/skweə(r)/",
+      "zh": "广场"
+    },
+    {
+      "en": "park",
+      "ipa": "/pɑːk/",
+      "zh": "公园"
+    },
+    {
+      "en": "bridge",
+      "ipa": "/brɪdʒ/",
+      "zh": "桥"
+    },
+    {
+      "en": "takes",
+      "ipa": "/teɪks/",
+      "zh": "带去"
+    },
+    {
+      "en": "everywhere",
+      "ipa": "/ˈevriweə(r)/",
+      "zh": "每个角落"
+    },
+    {
+      "en": "home",
+      "ipa": "/həʊm/",
+      "zh": "家"
+    },
+    {
+      "en": "people",
+      "ipa": "/ˈpiːpəl/",
+      "zh": "人们"
+    },
+    {
+      "en": "places",
+      "ipa": "/ˈpleɪsɪz/",
+      "zh": "地方"
+    },
+    {
+      "en": "through",
+      "ipa": "/θruː/",
+      "zh": "穿过"
+    },
+    {
+      "en": "town",
+      "ipa": "/taʊn/",
+      "zh": ")"
+    },
+    {
+      "en": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "zh": "参观；拜访"
+    },
+    {
+      "en": "library",
+      "ipa": "/ˈlaɪbrəri/",
+      "zh": "图书馆"
+    },
+    {
+      "en": "tower",
+      "ipa": "/ˈtaʊə(r)/",
+      "zh": "塔"
+    },
+    {
+      "en": "tall",
+      "ipa": "/tɔːl/",
+      "zh": "高高的"
+    },
+    {
+      "en": "looking",
+      "ipa": "/ˈlʊkɪŋ/",
+      "zh": "望向"
+    },
+    {
+      "en": "restaurant",
+      "ipa": "/ˈrestərɒnt/",
+      "zh": "餐馆，饭店"
+    },
+    {
+      "en": "welcomes",
+      "ipa": "/ˈwelkʌmz/",
+      "zh": "欢迎"
+    },
+    {
+      "en": "inside",
+      "ipa": "/ˌɪnˈsaɪd/",
+      "zh": "在…里面"
+    },
+    {
+      "en": "fountain",
+      "ipa": "/ˈfaʊntɪn/",
+      "zh": "喷泉"
+    },
+    {
+      "en": "sparkles",
+      "ipa": "/ˈspɑːkəlz/",
+      "zh": "闪闪发光"
+    },
+    {
+      "en": "water",
+      "ipa": "/ˈwɔːtə(r)/",
+      "zh": "水"
+    },
+    {
+      "en": "factory",
+      "ipa": "/ˈfæktri/",
+      "zh": "工厂"
+    },
+    {
+      "en": "works",
+      "ipa": "/wɜːks/",
+      "zh": "运转"
+    },
+    {
+      "en": "night",
+      "ipa": "/naɪt/",
+      "zh": "夜晚"
+    },
+    {
+      "en": "church",
+      "ipa": "/tʃɜːtʃ/",
+      "zh": "教堂"
+    },
+    {
+      "en": "stands",
+      "ipa": "/stændz/",
+      "zh": "矗立"
+    },
+    {
+      "en": "calm",
+      "ipa": "/kɑːm/",
+      "zh": "宁静的"
+    },
+    {
+      "en": "morning",
+      "ipa": "/ˈmɔːnɪŋ/",
+      "zh": "早晨"
+    },
+    {
+      "en": "build",
+      "ipa": "/bɪld/",
+      "zh": "建造，搭建"
+    },
+    {
+      "en": "future",
+      "ipa": "/ˈfjuːtʃə(r)/",
+      "zh": "未来"
+    },
+    {
+      "en": "better",
+      "ipa": "/ˈbetə(r)/",
+      "zh": "更好的"
+    },
+    {
+      "en": "care",
+      "ipa": "/keə(r)/",
+      "zh": "关心"
+    },
+    {
+      "en": "street",
+      "ipa": "/striːt/",
+      "zh": "街道"
+    },
+    {
+      "en": "tree",
+      "ipa": "/triː/",
+      "zh": "树"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 我的城市",
+      "items": [
+        {
+          "en": "my city",
+          "zh": "我的城市"
+        },
+        {
+          "en": "busy streets",
+          "zh": "繁忙的街道"
+        },
+        {
+          "en": "big and bright",
+          "zh": "又大又明亮"
+        },
+        {
+          "en": "buildings in sight",
+          "zh": "建筑映入眼帘"
+        },
+        {
+          "en": "a park, and a square",
+          "zh": "公园和广场"
+        },
+        {
+          "en": "takes us everywhere",
+          "zh": "带我们去各处"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 美丽的城市",
+      "items": [
+        {
+          "en": "my place to be",
+          "zh": "我的归属"
+        },
+        {
+          "en": "wonderful things to see",
+          "zh": "许多美景可看"
+        },
+        {
+          "en": "old and new",
+          "zh": "新与旧"
+        },
+        {
+          "en": "through and through",
+          "zh": "彻彻底底"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 值得参观的地方",
+      "items": [
+        {
+          "en": "visit the library",
+          "zh": "参观图书馆"
+        },
+        {
+          "en": "The tower is tall",
+          "zh": "高高的塔"
+        },
+        {
+          "en": "welcomes us inside",
+          "zh": "欢迎我们进去"
+        },
+        {
+          "en": "sparkles with water",
+          "zh": "水花闪闪"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 我们的城市",
+      "items": [
+        {
+          "en": "from day to night",
+          "zh": "从早到晚"
+        },
+        {
+          "en": "in morning light",
+          "zh": "在晨光里"
+        },
+        {
+          "en": "build our future",
+          "zh": "建设我们的未来"
+        }
+      ]
+    },
+    {
+      "group": "Final Chorus · 美丽的城市",
+      "items": [
+        {
+          "en": "Take care of every street",
+          "zh": "爱护每条街"
+        },
+        {
+          "en": "A lovely place",
+          "zh": "可爱的地方"
+        }
+      ]
     }
   ]
 }

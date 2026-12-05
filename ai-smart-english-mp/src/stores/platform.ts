@@ -6,10 +6,9 @@ import {
   loginWithPassword,
   loginWithWeChat,
   logout as platformLogout,
-  saveSession,
   type PlatformSession,
 } from '@/services/platform/client'
-import { demoEmail, demoPassword, gateStrict } from '@/services/platform/config'
+import { demoEmail, demoLoginEnabled, demoPassword, gateStrict } from '@/services/platform/config'
 import type { PlatformEntitlement } from '@/services/platform/types'
 
 export const usePlatformStore = defineStore('platform', () => {
@@ -24,20 +23,14 @@ export const usePlatformStore = defineStore('platform', () => {
     () => session.value?.displayName || session.value?.accountId || '',
   )
   const hasLearning = computed(() => {
-    if (
-      entitlements.value.some(
-        (e) => e.code === 'learning.basic' && !e.revokedAt,
-      )
-    ) {
-      return true
-    }
-    // When gate is not strict, any active entitlement counts as pass.
-    if (!gateStrict()) {
-      return (
-        entitlements.value.some((e) => !e.revokedAt) || isLoggedIn.value
-      )
-    }
-    return entitlements.value.some((e) => !e.revokedAt)
+    const hasBasic = entitlements.value.some(
+      (e) => e.code === 'learning.basic' && !e.revokedAt,
+    )
+    if (hasBasic) return true
+    // Strict production gate: only learning.basic unlocks learning pages.
+    if (gateStrict()) return false
+    // Dev / non-strict: any entitlement or logged-in session is enough to demo.
+    return entitlements.value.some((e) => !e.revokedAt) || isLoggedIn.value
   })
 
   function hydrate() {
@@ -47,9 +40,12 @@ export const usePlatformStore = defineStore('platform', () => {
   async function refreshEntitlements() {
     try {
       entitlements.value = await fetchEntitlements()
+      // 同步本地会话（可能在 ensureTenantContext 后更新了 token）
+      session.value = loadSession()
+      lastError.value = null
     } catch (e) {
       lastError.value = e instanceof Error ? e.message : String(e)
-      entitlements.value = []
+      // 刷新失败时保留旧权益，避免「刚开通却被清空成未订阅」
     }
   }
 
@@ -68,7 +64,8 @@ export const usePlatformStore = defineStore('platform', () => {
     }
   }
 
-  async function loginWeChatOrDemo() {
+  /** Production path: WeChat only. Never silently falls back to demo. */
+  async function loginWeChat() {
     busy.value = true
     lastError.value = null
     try {
@@ -79,27 +76,31 @@ export const usePlatformStore = defineStore('platform', () => {
         await refreshEntitlements()
         return { mode: 'wechat' as const }
       }
-      // Dev fallback: demo password after capturing wx code
-      await loginWithPassword({
-        email: demoEmail(),
-        password: demoPassword(),
-      })
-      session.value = loadSession()
-      if (lastWxCode.value) {
-        const s = loadSession()
-        if (s) {
-          s.wxOpenIdHint = lastWxCode.value.slice(0, 8)
-          saveSession(s)
-          session.value = s
-        }
-      }
-      await refreshEntitlements()
-      return { mode: 'fallback-password' as const, jsCode: lastWxCode.value }
+      throw new Error('微信登录失败：未拿到有效会话，请检查中台 AppID/Secret 与合法域名')
     } catch (e) {
       lastError.value = e instanceof Error ? e.message : String(e)
       throw e
     } finally {
       busy.value = false
+    }
+  }
+
+  /** Explicit demo login (dev only). */
+  async function loginDemo() {
+    if (!demoLoginEnabled()) {
+      throw new Error('演示登录未启用')
+    }
+    return login(demoEmail(), demoPassword())
+  }
+
+  /** @deprecated Prefer loginWeChat + loginDemo. Kept for older callers. */
+  async function loginWeChatOrDemo() {
+    try {
+      return await loginWeChat()
+    } catch (e) {
+      if (!demoLoginEnabled()) throw e
+      await loginDemo()
+      return { mode: 'fallback-password' as const, jsCode: lastWxCode.value }
     }
   }
 
@@ -124,6 +125,8 @@ export const usePlatformStore = defineStore('platform', () => {
     hasLearning,
     hydrate,
     login,
+    loginWeChat,
+    loginDemo,
     loginWeChatOrDemo,
     logout,
     refreshEntitlements,

@@ -14,102 +14,181 @@
     {
       "en": "People around me, near and far,",
       "zh": "我身边的人，有远也有近，",
-      "keys": []
+      "keys": [
+        "people",
+        "around",
+        "far"
+      ]
     },
     {
       "en": "Everyone shines just like a star.",
       "zh": "每个人都像星星一样闪亮。",
-      "keys": []
+      "keys": [
+        "shines",
+        "like",
+        "star"
+      ]
     },
     {
       "en": "Neighbors smile and friends say hi,",
       "zh": "邻居微笑，朋友说你好，",
-      "keys": []
+      "keys": [
+        "neighbors",
+        "smile",
+        "friends"
+      ]
     },
     {
       "en": "We share our stories, you and I.",
       "zh": "你和我分享彼此的故事。",
-      "keys": []
+      "keys": [
+        "share"
+      ]
     },
     {
       "en": "Side by side, we laugh and play,",
       "zh": "肩并着肩，我们欢笑玩耍，",
-      "keys": []
+      "keys": [
+        "side",
+        "laugh",
+        "play"
+      ]
     },
     {
       "en": "Helping each other every day.",
       "zh": "每天都互相帮助。",
-      "keys": []
+      "keys": [
+        "helping",
+        "other"
+      ]
     },
     {
       "en": "Share a smile, lend a hand,",
       "zh": "分享一个微笑，伸出一只手，",
-      "keys": []
+      "keys": [
+        "share",
+        "smile",
+        "lend",
+        "hand"
+      ]
     },
     {
       "en": "Friendship makes our world so grand.",
       "zh": "友谊让我们的世界更加美好。",
-      "keys": []
+      "keys": [
+        "friendship",
+        "makes",
+        "world",
+        "grand"
+      ]
     },
     {
       "en": "A friendly neighbor waves hello,",
       "zh": "友善的邻居挥手问好，",
-      "keys": []
+      "keys": [
+        "friendly",
+        "neighbor",
+        "waves",
+        "hello"
+      ]
     },
     {
       "en": "A helping hand can make love grow.",
       "zh": "一只帮助别人的手能让爱生长。",
-      "keys": []
+      "keys": [
+        "helping",
+        "hand",
+        "grow"
+      ]
     },
     {
       "en": "We work together, we take turns,",
       "zh": "我们一起合作，学会轮流，",
-      "keys": []
+      "keys": [
+        "work",
+        "together",
+        "turns"
+      ]
     },
     {
       "en": "There is so much our heart can learn.",
       "zh": "我们的心可以学会很多东西。",
-      "keys": []
+      "keys": [
+        "heart",
+        "learn"
+      ]
     },
     {
       "en": "When someone needs a little care,",
       "zh": "当有人需要一点关心，",
-      "keys": []
+      "keys": [
+        "someone",
+        "needs",
+        "care"
+      ]
     },
     {
       "en": "We give our time and gladly share.",
       "zh": "我们愿意付出时间，乐于分享。",
-      "keys": []
+      "keys": [
+        "give",
+        "gladly",
+        "share"
+      ]
     },
     {
       "en": "A kind word makes a sunny day,",
       "zh": "一句温暖的话让日子充满阳光，",
-      "keys": []
+      "keys": [
+        "kind",
+        "word",
+        "makes",
+        "sunny"
+      ]
     },
     {
       "en": "A little love goes a long way.",
       "zh": "一点点爱也能带来很大的改变。",
-      "keys": []
+      "keys": [
+        "goes"
+      ]
     },
     {
       "en": "Side by side, we laugh and play,",
       "zh": "肩并着肩，我们欢笑玩耍，",
-      "keys": []
+      "keys": [
+        "side",
+        "laugh",
+        "play"
+      ]
     },
     {
       "en": "Helping each other every day.",
       "zh": "每天都互相帮助。",
-      "keys": []
+      "keys": [
+        "helping",
+        "other"
+      ]
     },
     {
       "en": "Share a smile, lend a hand,",
       "zh": "分享一个微笑，伸出一只手，",
-      "keys": []
+      "keys": [
+        "share",
+        "smile",
+        "lend",
+        "hand"
+      ]
     },
     {
       "en": "Friendship makes our world so grand.",
       "zh": "友谊让我们的世界更加美好。",
-      "keys": []
+      "keys": [
+        "friendship",
+        "makes",
+        "world",
+        "grand"
+      ]
     }
   ],
   "timeline": [
@@ -192,6 +271,298 @@
     {
       "start": 130.92,
       "end": 134.92
+    }
+  ],
+  "vocab": [
+    {
+      "en": "people",
+      "ipa": "/ˈpiːpəl/",
+      "zh": "人们"
+    },
+    {
+      "en": "around",
+      "ipa": "/əˈraʊnd/",
+      "zh": "在…周围"
+    },
+    {
+      "en": "far",
+      "ipa": "/fɑː(r)/",
+      "zh": "远方"
+    },
+    {
+      "en": "shines",
+      "ipa": "/ʃaɪnz/",
+      "zh": "闪耀"
+    },
+    {
+      "en": "like",
+      "ipa": "/laɪk/",
+      "zh": "像"
+    },
+    {
+      "en": "star",
+      "ipa": "/stɑː(r)/",
+      "zh": "星星"
+    },
+    {
+      "en": "smile",
+      "ipa": "/smaɪl/",
+      "zh": "微笑"
+    },
+    {
+      "en": "neighbors",
+      "ipa": "/ˈneɪbəz/",
+      "zh": "邻居"
+    },
+    {
+      "en": "friends",
+      "ipa": "/frendz/",
+      "zh": "朋友"
+    },
+    {
+      "en": "share",
+      "ipa": "/ʃeə(r)/",
+      "zh": "分享"
+    },
+    {
+      "en": "side",
+      "ipa": "/saɪd/",
+      "zh": "旁边"
+    },
+    {
+      "en": "laugh",
+      "ipa": "/lɑːf/",
+      "zh": "大笑"
+    },
+    {
+      "en": "play",
+      "ipa": "/pleɪ/",
+      "zh": "玩；玩耍"
+    },
+    {
+      "en": "helping",
+      "ipa": "/ˈhelpɪŋ/",
+      "zh": "帮助"
+    },
+    {
+      "en": "other",
+      "ipa": "/ˈʌðə(r)/",
+      "zh": "彼此"
+    },
+    {
+      "en": "lend",
+      "ipa": "/lend/",
+      "zh": "借出"
+    },
+    {
+      "en": "hand",
+      "ipa": "/hænd/",
+      "zh": "手；传递"
+    },
+    {
+      "en": "friendship",
+      "ipa": "/ˈfrendʃɪp/",
+      "zh": "友谊"
+    },
+    {
+      "en": "makes",
+      "ipa": "/meɪks/",
+      "zh": "使；制作"
+    },
+    {
+      "en": "world",
+      "ipa": "/wɜːld/",
+      "zh": "世界"
+    },
+    {
+      "en": "grand",
+      "ipa": "/ɡrænd/",
+      "zh": "宏伟的"
+    },
+    {
+      "en": "neighbor",
+      "ipa": "/ˈneɪbə(r)/",
+      "zh": "邻居"
+    },
+    {
+      "en": "friendly",
+      "ipa": "/ˈfrendli/",
+      "zh": "友好的"
+    },
+    {
+      "en": "waves",
+      "ipa": "/weɪvz/",
+      "zh": "挥手"
+    },
+    {
+      "en": "hello",
+      "ipa": "/həˈləʊ/",
+      "zh": ")"
+    },
+    {
+      "en": "grow",
+      "ipa": "/ɡrəʊ/",
+      "zh": "生长；种植；变得"
+    },
+    {
+      "en": "together",
+      "ipa": "/təˈɡeðə(r)/",
+      "zh": "一起"
+    },
+    {
+      "en": "work",
+      "ipa": "/wɜːk/",
+      "zh": "工作；运转"
+    },
+    {
+      "en": "turns",
+      "ipa": "/tɜːnz/",
+      "zh": "轮流"
+    },
+    {
+      "en": "heart",
+      "ipa": "/hɑːt/",
+      "zh": "心；内心"
+    },
+    {
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "zh": "学习；得知"
+    },
+    {
+      "en": "care",
+      "ipa": "/keə(r)/",
+      "zh": "关心"
+    },
+    {
+      "en": "someone",
+      "ipa": "/ˈsʌmwɒn/",
+      "zh": "有人"
+    },
+    {
+      "en": "needs",
+      "ipa": "/niːdz/",
+      "zh": "需要"
+    },
+    {
+      "en": "give",
+      "ipa": "/ɡɪv/",
+      "zh": "给予"
+    },
+    {
+      "en": "gladly",
+      "ipa": "/ˈɡlædli/",
+      "zh": "乐意地"
+    },
+    {
+      "en": "kind",
+      "ipa": "/kaɪnd/",
+      "zh": "友善的"
+    },
+    {
+      "en": "word",
+      "ipa": "/wɜːd/",
+      "zh": "话语"
+    },
+    {
+      "en": "sunny",
+      "ipa": "/ˈsʌni/",
+      "zh": "晴朗的"
+    },
+    {
+      "en": "goes",
+      "ipa": "/ɡəʊz/",
+      "zh": "行进"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 我身边的人",
+      "items": [
+        {
+          "en": "People around me",
+          "zh": "我身边的人"
+        },
+        {
+          "en": "near and far",
+          "zh": "无论远近"
+        },
+        {
+          "en": "say hi",
+          "zh": "打招呼"
+        },
+        {
+          "en": "share our stories",
+          "zh": "分享我们的故事"
+        },
+        {
+          "en": "just like a star",
+          "zh": "像星星一样"
+        },
+        {
+          "en": "Neighbors smile",
+          "zh": "邻居们微笑"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 一起微笑",
+      "items": [
+        {
+          "en": "Side by side",
+          "zh": "肩并着肩"
+        },
+        {
+          "en": "lend a hand",
+          "zh": "伸出援手"
+        },
+        {
+          "en": "Helping each other",
+          "zh": "互相帮助"
+        },
+        {
+          "en": "Share a smile",
+          "zh": "分享微笑"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 朋友和邻居",
+      "items": [
+        {
+          "en": "work together",
+          "zh": "一起合作"
+        },
+        {
+          "en": "take turns",
+          "zh": "轮流"
+        },
+        {
+          "en": "A friendly neighbor",
+          "zh": "友善的邻居"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 分享与关爱",
+      "items": [
+        {
+          "en": "give our time",
+          "zh": "付出时间"
+        },
+        {
+          "en": "A kind word",
+          "zh": "一句友善的话"
+        },
+        {
+          "en": "goes a long way",
+          "zh": "意义深远"
+        },
+        {
+          "en": "a sunny day",
+          "zh": "晴朗的一天"
+        }
+      ]
     }
   ]
 }

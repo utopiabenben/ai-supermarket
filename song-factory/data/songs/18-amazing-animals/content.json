@@ -14,77 +14,133 @@
     {
       "en": "Animals live on land and sea,",
       "zh": "动物生活在陆地和海洋，",
-      "keys": []
+      "keys": [
+        "animals",
+        "live",
+        "land",
+        "sea"
+      ]
     },
     {
       "en": "In the forest, wild and free.",
       "zh": "在森林里自由自在地生活。",
-      "keys": []
+      "keys": [
+        "forest",
+        "wild",
+        "free"
+      ]
     },
     {
       "en": "A lion roars, a bird can fly,",
       "zh": "狮子发出吼声，小鸟展翅飞翔，",
-      "keys": []
+      "keys": [
+        "lion",
+        "roars",
+        "bird",
+        "fly"
+      ]
     },
     {
       "en": "A whale swims deep beneath the sky.",
       "zh": "鲸鱼在天空下的深海中游动。",
-      "keys": []
+      "keys": [
+        "whale",
+        "swims",
+        "deep",
+        "beneath"
+      ]
     },
     {
       "en": "Amazing animals, big and small,",
       "zh": "奇妙的动物，有大有小，",
-      "keys": []
+      "keys": [
+        "amazing",
+        "animals",
+        "small"
+      ]
     },
     {
       "en": "We love and care for one and all.",
       "zh": "我们喜爱并关心每一个生命。",
-      "keys": []
+      "keys": [
+        "care"
+      ]
     },
     {
       "en": "Wings and tails, paws and feet,",
       "zh": "翅膀和尾巴，爪子和脚，",
-      "keys": []
+      "keys": [
+        "wings",
+        "tails",
+        "paws",
+        "feet"
+      ]
     },
     {
       "en": "The animal world is full of things to meet.",
       "zh": "动物世界充满了等待我们发现的惊喜。",
-      "keys": []
+      "keys": [
+        "animal",
+        "world",
+        "full",
+        "meet"
+      ]
     },
     {
       "en": "An elephant walks with a gentle pace,",
       "zh": "大象迈着温和的步伐行走，",
-      "keys": []
+      "keys": [
+        "elephant",
+        "walks",
+        "gentle",
+        "pace"
+      ]
     },
     {
       "en": "A monkey swings from place to place.",
       "zh": "猴子从一处荡到另一处。",
-      "keys": []
+      "keys": [
+        "monkey",
+        "swings"
+      ]
     },
     {
       "en": "A tiger moves with golden eyes,",
       "zh": "老虎有着金色的眼睛，",
-      "keys": []
+      "keys": [
+        "tiger",
+        "moves",
+        "golden",
+        "eyes"
+      ]
     },
     {
       "en": "A penguin waddles where the cold wind lies.",
       "zh": "企鹅在寒冷的风中摇摇摆摆地走。",
-      "keys": []
+      "keys": [
+        "penguin"
+      ]
     },
     {
       "en": "A butterfly dances in the sun,",
       "zh": "蝴蝶在阳光下翩翩起舞，",
-      "keys": []
+      "keys": [
+        "butterfly"
+      ]
     },
     {
       "en": "A bee works hard, its day is fun.",
       "zh": "蜜蜂勤劳地工作，度过快乐的一天。",
-      "keys": []
+      "keys": [
+        "bee"
+      ]
     },
     {
       "en": "A panda eats bamboo so green,",
       "zh": "熊猫吃着绿油油的竹子，",
-      "keys": []
+      "keys": [
+        "panda"
+      ]
     },
     {
       "en": "Let's keep their homes safe and clean.",
@@ -94,22 +150,33 @@
     {
       "en": "Amazing animals, big and small,",
       "zh": "奇妙的动物，有大有小，",
-      "keys": []
+      "keys": [
+        "amazing",
+        "animals",
+        "small"
+      ]
     },
     {
       "en": "We love and care for one and all.",
       "zh": "我们喜爱并关心每一个生命。",
-      "keys": []
+      "keys": [
+        "care"
+      ]
     },
     {
       "en": "On land, in water, everywhere,",
       "zh": "无论在陆地、水中还是任何地方，",
-      "keys": []
+      "keys": [
+        "land"
+      ]
     },
     {
       "en": "Let's protect the animals with care.",
       "zh": "让我们用心保护动物。",
-      "keys": []
+      "keys": [
+        "animals",
+        "care"
+      ]
     }
   ],
   "timeline": [
@@ -192,6 +259,323 @@
     {
       "start": 82.96,
       "end": 86.96
+    }
+  ],
+  "vocab": [
+    {
+      "en": "animals",
+      "ipa": "/ˈænɪməlz/",
+      "zh": "动物"
+    },
+    {
+      "en": "live",
+      "ipa": "/lɪv/",
+      "zh": "居住"
+    },
+    {
+      "en": "land",
+      "ipa": "/lænd/",
+      "zh": "陆地；土地"
+    },
+    {
+      "en": "sea",
+      "ipa": "/siː/",
+      "zh": "海洋"
+    },
+    {
+      "en": "forest",
+      "ipa": "/ˈfɒrɪst/",
+      "zh": "森林"
+    },
+    {
+      "en": "wild",
+      "ipa": "/waɪld/",
+      "zh": "野生的"
+    },
+    {
+      "en": "free",
+      "ipa": "/friː/",
+      "zh": "自由的"
+    },
+    {
+      "en": "lion",
+      "ipa": "/ˈlaɪən/",
+      "zh": "狮子"
+    },
+    {
+      "en": "bird",
+      "ipa": "/bɜːd/",
+      "zh": "鸟"
+    },
+    {
+      "en": "roars",
+      "ipa": "/rɔːz/",
+      "zh": "吼叫"
+    },
+    {
+      "en": "fly",
+      "ipa": "/flaɪ/",
+      "zh": "飞翔"
+    },
+    {
+      "en": "whale",
+      "ipa": "/weɪl/",
+      "zh": "鲸"
+    },
+    {
+      "en": "swims",
+      "ipa": "/swɪmz/",
+      "zh": "游动"
+    },
+    {
+      "en": "deep",
+      "ipa": "/diːp/",
+      "zh": "深深地"
+    },
+    {
+      "en": "beneath",
+      "ipa": "/bɪˈniːθ/",
+      "zh": "在…下方"
+    },
+    {
+      "en": "amazing",
+      "ipa": "/əˈmeɪzɪŋ/",
+      "zh": "了不起的"
+    },
+    {
+      "en": "small",
+      "ipa": "/smɔːl/",
+      "zh": "小小的"
+    },
+    {
+      "en": "care",
+      "ipa": "/keə(r)/",
+      "zh": "关心"
+    },
+    {
+      "en": "wings",
+      "ipa": "/wɪŋz/",
+      "zh": "翅膀"
+    },
+    {
+      "en": "tails",
+      "ipa": "/teɪlz/",
+      "zh": "尾巴"
+    },
+    {
+      "en": "paws",
+      "ipa": "/pɔːz/",
+      "zh": "爪子"
+    },
+    {
+      "en": "feet",
+      "ipa": "/fiːt/",
+      "zh": "双脚"
+    },
+    {
+      "en": "animal",
+      "ipa": "/ˈænɪməl/",
+      "zh": "动物"
+    },
+    {
+      "en": "world",
+      "ipa": "/wɜːld/",
+      "zh": "世界"
+    },
+    {
+      "en": "full",
+      "ipa": "/fʊl/",
+      "zh": "充满的"
+    },
+    {
+      "en": "meet",
+      "ipa": "/miːt/",
+      "zh": "遇见；会面"
+    },
+    {
+      "en": "elephant",
+      "ipa": "/ˈelɪfənt/",
+      "zh": "大象"
+    },
+    {
+      "en": "walks",
+      "ipa": "/wɔːks/",
+      "zh": "行走"
+    },
+    {
+      "en": "gentle",
+      "ipa": "/ˈdʒentl/",
+      "zh": "温和的"
+    },
+    {
+      "en": "pace",
+      "ipa": "/peɪs/",
+      "zh": "步伐"
+    },
+    {
+      "en": "monkey",
+      "ipa": "/ˈmʌŋki/",
+      "zh": "猴子"
+    },
+    {
+      "en": "swings",
+      "ipa": "/swɪŋz/",
+      "zh": "荡来荡去"
+    },
+    {
+      "en": "tiger",
+      "ipa": "/ˈtaɪɡə(r)/",
+      "zh": "老虎"
+    },
+    {
+      "en": "moves",
+      "ipa": "/muːvz/",
+      "zh": "移动"
+    },
+    {
+      "en": "golden",
+      "ipa": "/ˈɡəʊldən/",
+      "zh": "金色的"
+    },
+    {
+      "en": "eyes",
+      "ipa": "/aɪz/",
+      "zh": "眼睛"
+    },
+    {
+      "en": "penguin",
+      "ipa": "/ˈpeŋɡwɪn/",
+      "zh": "企鹅"
+    },
+    {
+      "en": "butterfly",
+      "ipa": "/ˈbʌtəflaɪ/",
+      "zh": "蝴蝶"
+    },
+    {
+      "en": "bee",
+      "ipa": "/biː/",
+      "zh": ". 蜜蜂"
+    },
+    {
+      "en": "panda",
+      "ipa": "/ˈpændə/",
+      "zh": "熊猫"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 我们身边的动物",
+      "items": [
+        {
+          "en": "live on land",
+          "zh": "生活在陆地上"
+        },
+        {
+          "en": "In the forest",
+          "zh": "在森林里"
+        },
+        {
+          "en": "land and sea",
+          "zh": "陆地与海洋"
+        },
+        {
+          "en": "wild and free",
+          "zh": "野性又自由"
+        },
+        {
+          "en": "A lion roars",
+          "zh": "狮子吼叫"
+        },
+        {
+          "en": "a bird can fly",
+          "zh": "鸟儿会飞"
+        },
+        {
+          "en": "swims deep",
+          "zh": "深深地游"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 野外动物",
+      "items": [
+        {
+          "en": "a gentle pace",
+          "zh": "温和的步伐"
+        },
+        {
+          "en": "with a gentle pace",
+          "zh": "步履温和"
+        },
+        {
+          "en": "from place to place",
+          "zh": "从一处到另一处"
+        },
+        {
+          "en": "with golden eyes",
+          "zh": "金色眼睛"
+        },
+        {
+          "en": "A penguin waddles",
+          "zh": "企鹅摇摆地走"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 爱护动物",
+      "items": [
+        {
+          "en": "keep their homes safe",
+          "zh": "保护它们的家园"
+        },
+        {
+          "en": "dances in the sun",
+          "zh": "在阳光下起舞"
+        },
+        {
+          "en": "works hard",
+          "zh": "辛勤工作"
+        },
+        {
+          "en": "eats bamboo",
+          "zh": "吃竹子"
+        },
+        {
+          "en": "safe and clean",
+          "zh": "安全又干净"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 奇妙的动物",
+      "items": [
+        {
+          "en": "big and small",
+          "zh": "大大小小"
+        },
+        {
+          "en": "care for one and all",
+          "zh": "关爱每一个"
+        },
+        {
+          "en": "Wings and tails",
+          "zh": "翅膀与尾巴"
+        },
+        {
+          "en": "paws and feet",
+          "zh": "爪子与脚"
+        }
+      ]
+    },
+    {
+      "group": "Final Chorus · 奇妙的动物",
+      "items": [
+        {
+          "en": "protect the animals",
+          "zh": "保护动物"
+        }
+      ]
     }
   ]
 }

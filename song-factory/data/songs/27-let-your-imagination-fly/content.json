@@ -14,47 +14,81 @@
     {
       "en": "Pick up a pencil, draw a line,",
       "zh": "拿起铅笔，画下一条线，",
-      "keys": []
+      "keys": [
+        "pick",
+        "pencil",
+        "draw"
+      ]
     },
     {
       "en": "A little picture can shine and shine.",
       "zh": "一幅小小的图画也能闪耀光彩。",
-      "keys": []
+      "keys": [
+        "picture",
+        "shine"
+      ]
     },
     {
       "en": "Paint a rainbow, play a tune,",
       "zh": "画一道彩虹，弹奏一支曲子，",
-      "keys": []
+      "keys": [
+        "rainbow",
+        "play",
+        "tune"
+      ]
     },
     {
       "en": "Let your dreams dance with the moon.",
       "zh": "让梦想伴着月亮翩翩起舞。",
-      "keys": []
+      "keys": [
+        "dance",
+        "moon"
+      ]
     },
     {
       "en": "A poem can whisper, a novel can sing,",
       "zh": "诗歌可以轻声诉说，小说也能歌唱，",
-      "keys": []
+      "keys": [
+        "poem",
+        "whisper",
+        "novel",
+        "sing"
+      ]
     },
     {
       "en": "A story can make your spirit spring.",
       "zh": "一个故事能让心灵自由飞翔。",
-      "keys": []
+      "keys": [
+        "story",
+        "spirit",
+        "spring"
+      ]
     },
     {
       "en": "A writer creates with words and art,",
       "zh": "作家用文字和艺术创造，",
-      "keys": []
+      "keys": [
+        "writer",
+        "creates",
+        "art"
+      ]
     },
     {
       "en": "A song can speak straight to the heart.",
       "zh": "一首歌能直接唱进心房。",
-      "keys": []
+      "keys": [
+        "song",
+        "straight",
+        "heart"
+      ]
     },
     {
       "en": "With every colour, sound and rhyme,",
       "zh": "每一种色彩、声音与韵律，",
-      "keys": []
+      "keys": [
+        "colour",
+        "sound"
+      ]
     },
     {
       "en": "Imagination grows with time.",
@@ -69,52 +103,81 @@
     {
       "en": "The world has room for art from you.",
       "zh": "世界为你的艺术留有天地。",
-      "keys": []
+      "keys": [
+        "art"
+      ]
     },
     {
       "en": "A photo keeps a moment bright,",
       "zh": "照片留住闪亮的瞬间，",
-      "keys": []
+      "keys": [
+        "photo"
+      ]
     },
     {
       "en": "A painting fills the room with light.",
       "zh": "一幅画让房间充满光彩。",
-      "keys": []
+      "keys": [
+        "painting"
+      ]
     },
     {
       "en": "A piano, violin, guitar can play,",
       "zh": "钢琴、小提琴和吉他都能演奏，",
-      "keys": []
+      "keys": [
+        "piano",
+        "violin",
+        "guitar",
+        "play"
+      ]
     },
     {
       "en": "Each instrument has its own way.",
       "zh": "每种乐器都有自己的声音。",
-      "keys": []
+      "keys": [
+        "instrument"
+      ]
     },
     {
       "en": "A symbol, a sentence, a word we write,",
       "zh": "一个符号、一句话、一个写下的词，",
-      "keys": []
+      "keys": [
+        "symbol",
+        "sentence",
+        "word"
+      ]
     },
     {
       "en": "A language gives our thoughts their flight.",
       "zh": "语言让思想展翅飞翔。",
-      "keys": []
+      "keys": [
+        "language"
+      ]
     },
     {
       "en": "A poet writes; an artist can design,",
       "zh": "诗人写诗，艺术家设计创造，",
-      "keys": []
+      "keys": [
+        "poet",
+        "artist",
+        "design"
+      ]
     },
     {
       "en": "A novel and literature help stories shine.",
       "zh": "小说与文学让故事更加闪耀。",
-      "keys": []
+      "keys": [
+        "novel",
+        "literature",
+        "shine"
+      ]
     },
     {
       "en": "A background sets the scene just right,",
       "zh": "背景为画面营造恰当氛围，",
-      "keys": []
+      "keys": [
+        "background"
+      ]
     },
     {
       "en": "Our creative world is full of light.",
@@ -210,6 +273,340 @@
     {
       "start": 102.66,
       "end": 106.66
+    }
+  ],
+  "vocab": [
+    {
+      "en": "draw",
+      "ipa": "/drɔː/",
+      "zh": "画画；拉"
+    },
+    {
+      "en": "pick",
+      "ipa": "/pɪk/",
+      "zh": "拿起"
+    },
+    {
+      "en": "pencil",
+      "ipa": "/ˈpensl/",
+      "zh": "铅笔"
+    },
+    {
+      "en": "picture",
+      "ipa": "/ˈpɪktʃə(r)/",
+      "zh": "图片；图画"
+    },
+    {
+      "en": "shine",
+      "ipa": "/ʃaɪn/",
+      "zh": "照耀；发光"
+    },
+    {
+      "en": "rainbow",
+      "ipa": "/ˈreɪnbəʊ/",
+      "zh": "彩虹"
+    },
+    {
+      "en": "play",
+      "ipa": "/pleɪ/",
+      "zh": "玩；玩耍"
+    },
+    {
+      "en": "tune",
+      "ipa": "/tjuːn/",
+      "zh": "曲调"
+    },
+    {
+      "en": "dance",
+      "ipa": "/dɑːns/",
+      "zh": "跳舞"
+    },
+    {
+      "en": "moon",
+      "ipa": "/muːn/",
+      "zh": "月亮"
+    },
+    {
+      "en": "poem",
+      "ipa": "/pəʊɪm/",
+      "zh": "诗歌"
+    },
+    {
+      "en": "novel",
+      "ipa": "/ˈnɒvl/",
+      "zh": "小说"
+    },
+    {
+      "en": "whisper",
+      "ipa": "/ˈwɪspə(r)/",
+      "zh": "低语"
+    },
+    {
+      "en": "sing",
+      "ipa": "/sɪŋ/",
+      "zh": "唱歌"
+    },
+    {
+      "en": "story",
+      "ipa": "/ˈstɔːri/",
+      "zh": "故事"
+    },
+    {
+      "en": "spirit",
+      "ipa": "/ˈspɪrɪt/",
+      "zh": "心灵"
+    },
+    {
+      "en": "spring",
+      "ipa": "/sprɪŋ/",
+      "zh": "雀跃"
+    },
+    {
+      "en": "writer",
+      "ipa": "/ˈraɪtə(r)/",
+      "zh": "作家"
+    },
+    {
+      "en": "creates",
+      "ipa": "/kriˈeɪts/",
+      "zh": "创作"
+    },
+    {
+      "en": "art",
+      "ipa": "/ɑːt/",
+      "zh": "艺术"
+    },
+    {
+      "en": "song",
+      "ipa": "/sɒŋ/",
+      "zh": "歌曲"
+    },
+    {
+      "en": "straight",
+      "ipa": "/streɪt/",
+      "zh": "直抵"
+    },
+    {
+      "en": "heart",
+      "ipa": "/hɑːt/",
+      "zh": "心；内心"
+    },
+    {
+      "en": "colour",
+      "ipa": "/ˈkʌlə(r)/",
+      "zh": "色彩"
+    },
+    {
+      "en": "sound",
+      "ipa": "/saʊnd/",
+      "zh": "声响"
+    },
+    {
+      "en": "photo",
+      "ipa": "/ˈfəʊtəʊ/",
+      "zh": "照片"
+    },
+    {
+      "en": "painting",
+      "ipa": "/ˈpeɪntɪŋ/",
+      "zh": "绘画；油画"
+    },
+    {
+      "en": "guitar",
+      "ipa": "/ɡɪˈtɑː(r)/",
+      "zh": "吉他"
+    },
+    {
+      "en": "piano",
+      "ipa": "/pɪˈænəʊ/",
+      "zh": "钢琴"
+    },
+    {
+      "en": "violin",
+      "ipa": "/ˌvaɪəˈlɪn/",
+      "zh": "小提琴"
+    },
+    {
+      "en": "instrument",
+      "ipa": "/ˈɪnstrəmənt/",
+      "zh": "乐器；仪器"
+    },
+    {
+      "en": "word",
+      "ipa": "/wɜːd/",
+      "zh": "单词；话语"
+    },
+    {
+      "en": "symbol",
+      "ipa": "/ˈsɪmbl/",
+      "zh": "象征；符号"
+    },
+    {
+      "en": "sentence",
+      "ipa": "/ˈsentəns/",
+      "zh": "句子"
+    },
+    {
+      "en": "language",
+      "ipa": "/ˈlæŋɡwɪdʒ/",
+      "zh": "语言"
+    },
+    {
+      "en": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "zh": "设计；设计方案"
+    },
+    {
+      "en": "poet",
+      "ipa": "/pəʊɪt/",
+      "zh": "诗人"
+    },
+    {
+      "en": "artist",
+      "ipa": "/ˈɑːtɪst/",
+      "zh": "艺术家；画家"
+    },
+    {
+      "en": "literature",
+      "ipa": "/ˈlɪtrətʃə(r)/",
+      "zh": "文学"
+    },
+    {
+      "en": "background",
+      "ipa": "/ˈbækɡraʊnd/",
+      "zh": "背景"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 画一条线",
+      "items": [
+        {
+          "en": "Pick up a pencil",
+          "zh": "拿起铅笔"
+        },
+        {
+          "en": "Paint a rainbow",
+          "zh": "画一道彩虹"
+        },
+        {
+          "en": "play a tune",
+          "zh": "弹奏一支曲子"
+        },
+        {
+          "en": "draw a line",
+          "zh": "画一条线"
+        },
+        {
+          "en": "A little picture can shine and shine",
+          "zh": "小小的画会闪闪发亮"
+        },
+        {
+          "en": "Let your dreams dance with the moon",
+          "zh": "让梦想与月亮共舞"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 诗与故事",
+      "items": [
+        {
+          "en": "A poem can whisper",
+          "zh": "一首诗会低语"
+        },
+        {
+          "en": "a novel can sing",
+          "zh": "小说会歌唱"
+        },
+        {
+          "en": "A story can make your spirit spring",
+          "zh": "故事让心灵雀跃"
+        },
+        {
+          "en": "A writer creates with words and art",
+          "zh": "作家用文字与艺术创作"
+        },
+        {
+          "en": "A song can speak straight to the heart",
+          "zh": "歌声直抵心底"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 想象力生长",
+      "items": [
+        {
+          "en": "With every colour, sound and rhyme",
+          "zh": "用色彩、声音与韵律"
+        },
+        {
+          "en": "Imagination grows with time",
+          "zh": "想象力随时间生长"
+        },
+        {
+          "en": "Make something lovely",
+          "zh": "做点美好的东西"
+        },
+        {
+          "en": "The world has room for art from you",
+          "zh": "世界留有你的作品"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 照片与乐器",
+      "items": [
+        {
+          "en": "A photo keeps a moment bright",
+          "zh": "照片留住明亮一刻"
+        },
+        {
+          "en": "A painting fills the room with light",
+          "zh": "画作让房间满是光"
+        },
+        {
+          "en": "A piano, violin, guitar can play",
+          "zh": "钢琴、小提琴、吉他都会响"
+        },
+        {
+          "en": "Each instrument has its own way",
+          "zh": "每种乐器各有特色"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 文字与语言",
+      "items": [
+        {
+          "en": "A symbol, a sentence, a word we write",
+          "zh": "符号、句子、写下的词"
+        },
+        {
+          "en": "A language gives our thoughts their flight",
+          "zh": "语言让思想起飞"
+        },
+        {
+          "en": "A poet writes",
+          "zh": "诗人写诗"
+        },
+        {
+          "en": "an artist can design",
+          "zh": "艺术家会设计"
+        }
+      ]
+    },
+    {
+      "group": "Verse 5 · 创意世界",
+      "items": [
+        {
+          "en": "A background sets the scene just right",
+          "zh": "背景把场景铺好"
+        },
+        {
+          "en": "Our creative world is full of light",
+          "zh": "创意世界充满光辉"
+        }
+      ]
     }
   ]
 }

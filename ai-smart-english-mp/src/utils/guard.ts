@@ -5,7 +5,17 @@ import { usePlatformStore } from '@/stores/platform'
 const REQUIRE_LOGIN = new Set([
   '/pages/home/home',
   '/pages/learn/learn',
+  '/pages/learn/textbook',
+  '/pages/learn/assessment',
+  '/pages/learn/week-plan',
+  '/pages/learn/level-map',
+  '/pages/learn/report',
+  '/pages/learn/word-game',
+  '/pages/learn/listen',
+  '/pages/learn/reader',
+  '/pages/learn/speaking',
   '/pages/parent/parent',
+  '/pages/parent/weekly',
   '/pages/songs/list',
   '/pages/songs/player',
 ])
@@ -13,9 +23,33 @@ const REQUIRE_LOGIN = new Set([
 /** Pages that require learning entitlement when gate is strict. */
 const REQUIRE_LEARNING = new Set([
   '/pages/learn/learn',
+  '/pages/learn/textbook',
+  '/pages/learn/assessment',
+  '/pages/learn/week-plan',
+  '/pages/learn/level-map',
+  '/pages/learn/report',
+  '/pages/learn/word-game',
+  '/pages/learn/listen',
+  '/pages/learn/reader',
+  '/pages/learn/speaking',
   '/pages/songs/list',
   '/pages/songs/player',
 ])
+
+const PAGE_LABEL: Record<string, string> = {
+  '/pages/songs/list': '歌曲乐园',
+  '/pages/songs/player': '歌曲播放',
+  '/pages/learn/textbook': '课本枢纽',
+  '/pages/learn/learn': '学习大厅',
+  '/pages/learn/assessment': '能力测评',
+  '/pages/learn/week-plan': '周计划',
+  '/pages/learn/level-map': '成长地图',
+  '/pages/learn/report': '学习报告',
+  '/pages/learn/word-game': '单词游戏',
+  '/pages/learn/listen': '听力跟读',
+  '/pages/learn/reader': '绘本阅读',
+  '/pages/learn/speaking': '口语跟读',
+}
 
 export async function ensureAccess(path: string): Promise<boolean> {
   const platform = usePlatformStore()
@@ -32,15 +66,30 @@ export async function ensureAccess(path: string): Promise<boolean> {
     return false
   }
 
-  if (platform.isLoggedIn && !platform.entitlements.length) {
+  // 每次进受保护页都刷新权益，避免「后台已开通、本地仍是空」
+  if (platform.isLoggedIn && needLearning) {
     await platform.refreshEntitlements()
   }
 
   if (gateStrict() && needLearning && !platform.hasLearning) {
-    uni.showToast({ title: '无学习权益，请先订阅', icon: 'none' })
-    uni.switchTab
-      ? uni.navigateTo({ url: '/pages/home/home' })
-      : uni.reLaunch({ url: '/pages/home/home' })
+    const label = PAGE_LABEL[path] || '该功能'
+    const netHint = platform.lastError
+      ? `\n\n同步失败：${platform.lastError.slice(0, 80)}`
+      : ''
+    // 不要静默 reLaunch 到家长页，否则用户会以为「歌曲乐园」点成了「家长小屋」
+    const goParent = await new Promise<boolean>((resolve) => {
+      uni.showModal({
+        title: '需要学习权益',
+        content: `「${label}」需要开通学习权益后才能进入。是否前往家长小屋订阅？${netHint}`,
+        confirmText: '去开通',
+        cancelText: '先看看',
+        success: (res) => resolve(!!res.confirm),
+        fail: () => resolve(false),
+      })
+    })
+    if (goParent) {
+      uni.navigateTo({ url: '/pages/parent/parent' })
+    }
     return false
   }
 

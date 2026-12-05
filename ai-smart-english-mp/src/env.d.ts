@@ -8,9 +8,11 @@ interface ImportMetaEnv {
   readonly VITE_PLATFORM_APPLICATION_KEY?: string
   readonly VITE_PLATFORM_DEMO_EMAIL?: string
   readonly VITE_PLATFORM_DEMO_PASSWORD?: string
+  readonly VITE_PLATFORM_DEMO_LOGIN?: string
   readonly VITE_PLATFORM_GATE_STRICT?: string
   readonly VITE_PLATFORM_BFF_URL?: string
   readonly VITE_SONG_BASE_URL?: string
+  readonly VITE_SPEECH_API_URL?: string
 }
 
 interface ImportMeta {
@@ -19,7 +21,7 @@ interface ImportMeta {
 
 declare module '*.vue' {
   import { DefineComponent } from 'vue'
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any, @typescript-eslint/ban-types
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const component: DefineComponent<{}, {}, any>
   export default component
 }

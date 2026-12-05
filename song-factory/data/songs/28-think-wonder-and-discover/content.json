@@ -19,87 +19,148 @@
     {
       "en": "A world of answers can be found.",
       "zh": "答案也许就在身边等候。",
-      "keys": []
+      "keys": [
+        "world",
+        "answers",
+        "found"
+      ]
     },
     {
       "en": "Think for a moment, use your mind,",
       "zh": "静下心来，运用你的头脑，",
-      "keys": []
+      "keys": [
+        "think",
+        "moment",
+        "use",
+        "mind"
+      ]
     },
     {
       "en": "A hidden reason you may find.",
       "zh": "也许就能找到隐藏的缘由。",
-      "keys": []
+      "keys": [
+        "hidden",
+        "reason"
+      ]
     },
     {
       "en": "Imagine what could possibly be,",
       "zh": "想象还有哪些可能，",
-      "keys": []
+      "keys": [
+        "imagine",
+        "possibly"
+      ]
     },
     {
       "en": "Consider each fact carefully.",
       "zh": "仔细思考每一个事实。",
-      "keys": []
+      "keys": [
+        "consider",
+        "fact",
+        "carefully"
+      ]
     },
     {
       "en": "Sometimes we guess, sometimes we doubt,",
       "zh": "有时我们猜测，有时我们怀疑，",
-      "keys": []
+      "keys": [
+        "guess",
+        "doubt"
+      ]
     },
     {
       "en": "Wisdom grows when we work it out.",
       "zh": "当我们认真推理，智慧就会增长。",
-      "keys": []
+      "keys": [
+        "wisdom",
+        "work"
+      ]
     },
     {
       "en": "Remember, wonder, learn and explore,",
       "zh": "记住、好奇、学习并探索，",
-      "keys": []
+      "keys": [
+        "remember",
+        "wonder",
+        "learn",
+        "explore"
+      ]
     },
     {
       "en": "Each new thought can open a door.",
       "zh": "每一个新想法都能打开一扇门。",
-      "keys": []
+      "keys": [
+        "thought",
+        "open",
+        "door"
+      ]
     },
     {
       "en": "Keep asking why, keep seeking more,",
       "zh": "继续追问为什么，继续寻找，",
-      "keys": []
+      "keys": [
+        "asking",
+        "seeking"
+      ]
     },
     {
       "en": "The curious mind can always soar.",
       "zh": "好奇的心灵总能飞得更高。",
-      "keys": []
+      "keys": [
+        "curious",
+        "mind",
+        "soar"
+      ]
     },
     {
       "en": "A memory helps us not forget,",
       "zh": "记忆帮助我们不轻易忘记，",
-      "keys": []
+      "keys": [
+        "memory",
+        "forget"
+      ]
     },
     {
       "en": "Suppose a secret is not clear yet.",
       "zh": "假如一个秘密还没有弄清，",
-      "keys": []
+      "keys": [
+        "suppose",
+        "secret",
+        "clear",
+        "yet"
+      ]
     },
     {
       "en": "Maybe we wish, but hesitate,",
       "zh": "也许我们心怀愿望，却又犹豫，",
-      "keys": []
+      "keys": [
+        "maybe",
+        "wish",
+        "hesitate"
+      ]
     },
     {
       "en": "We ask what causes this debate.",
       "zh": "我们追问是什么引起了争议。",
-      "keys": []
+      "keys": [
+        "causes"
+      ]
     },
     {
       "en": "Be aware, and think things through,",
       "zh": "保持觉察，把事情想清楚，",
-      "keys": []
+      "keys": [
+        "aware",
+        "think"
+      ]
     },
     {
       "en": "A curious mind can start anew.",
       "zh": "好奇的头脑总能重新出发。",
-      "keys": []
+      "keys": [
+        "curious",
+        "mind"
+      ]
     }
   ],
   "timeline": [
@@ -174,6 +235,327 @@
     {
       "start": 103.96,
       "end": 107.96
+    }
+  ],
+  "vocab": [
+    {
+      "en": "world",
+      "ipa": "/wɜːld/",
+      "zh": "世界"
+    },
+    {
+      "en": "answers",
+      "ipa": "/ˈɑːnsəz/",
+      "zh": "答案"
+    },
+    {
+      "en": "found",
+      "ipa": "/faʊnd/",
+      "zh": "找到"
+    },
+    {
+      "en": "think",
+      "ipa": "/θɪŋk/",
+      "zh": "思考；认为"
+    },
+    {
+      "en": "mind",
+      "ipa": "/maɪnd/",
+      "zh": "头脑；想法"
+    },
+    {
+      "en": "moment",
+      "ipa": "/ˈməʊmənt/",
+      "zh": "片刻；瞬间"
+    },
+    {
+      "en": "use",
+      "ipa": "/juːs/",
+      "zh": "善用"
+    },
+    {
+      "en": "hidden",
+      "ipa": "/ˈhɪdn/",
+      "zh": "藏着的"
+    },
+    {
+      "en": "reason",
+      "ipa": "/ˈriːzn/",
+      "zh": "原因，理由"
+    },
+    {
+      "en": "possibly",
+      "ipa": "/ˈpɒsəbli/",
+      "zh": "可能地"
+    },
+    {
+      "en": "imagine",
+      "ipa": "/ɪˈmædʒɪn/",
+      "zh": "想象"
+    },
+    {
+      "en": "consider",
+      "ipa": "/kəˈnsɪdə(r)/",
+      "zh": "考虑；认为"
+    },
+    {
+      "en": "fact",
+      "ipa": "/fækt/",
+      "zh": "事实"
+    },
+    {
+      "en": "carefully",
+      "ipa": "/ˈkeəfəli/",
+      "zh": "仔细地"
+    },
+    {
+      "en": "guess",
+      "ipa": "/ɡes/",
+      "zh": "猜测"
+    },
+    {
+      "en": "doubt",
+      "ipa": "/daʊt/",
+      "zh": "怀疑；疑惑"
+    },
+    {
+      "en": "wisdom",
+      "ipa": "/ˈwɪsdəm/",
+      "zh": "智慧"
+    },
+    {
+      "en": "work",
+      "ipa": "/wɜːk/",
+      "zh": "工作；运转"
+    },
+    {
+      "en": "remember",
+      "ipa": "/rɪˈmembə(r)/",
+      "zh": "记得；记住"
+    },
+    {
+      "en": "wonder",
+      "ipa": "/ˈwʌndə(r)/",
+      "zh": "奇妙"
+    },
+    {
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "zh": "学习；得知"
+    },
+    {
+      "en": "explore",
+      "ipa": "/ɪkˈsplɔː(r)/",
+      "zh": "探险；探索"
+    },
+    {
+      "en": "thought",
+      "ipa": "/θɔːt/",
+      "zh": "想法；思考"
+    },
+    {
+      "en": "open",
+      "ipa": "/ˈəʊpən/",
+      "zh": "打开"
+    },
+    {
+      "en": "door",
+      "ipa": "/dɔː(r)/",
+      "zh": "门口"
+    },
+    {
+      "en": "asking",
+      "ipa": "/ˈɑːskɪŋ/",
+      "zh": "不断提问"
+    },
+    {
+      "en": "seeking",
+      "ipa": "/ˈsiːkɪŋ/",
+      "zh": "追寻"
+    },
+    {
+      "en": "curious",
+      "ipa": "/ˈkjʊəriəs/",
+      "zh": "好奇的"
+    },
+    {
+      "en": "soar",
+      "ipa": "/sɔː(r)/",
+      "zh": "高飞"
+    },
+    {
+      "en": "memory",
+      "ipa": "/ˈmeməri/",
+      "zh": "记忆；回忆"
+    },
+    {
+      "en": "forget",
+      "ipa": "/fəˈɡet/",
+      "zh": "忘记"
+    },
+    {
+      "en": "suppose",
+      "ipa": "/sʌˈpəʊz/",
+      "zh": "认为；假定"
+    },
+    {
+      "en": "secret",
+      "ipa": "/ˈsiːkrət/",
+      "zh": "秘密；秘密的"
+    },
+    {
+      "en": "clear",
+      "ipa": "/klɪə(r)/",
+      "zh": "清晰的"
+    },
+    {
+      "en": "yet",
+      "ipa": "/jet/",
+      "zh": "尚未"
+    },
+    {
+      "en": "maybe",
+      "ipa": "/ˈmeɪbiː/",
+      "zh": "也许；大概"
+    },
+    {
+      "en": "wish",
+      "ipa": "/wɪʃ/",
+      "zh": "愿望；希望"
+    },
+    {
+      "en": "hesitate",
+      "ipa": "/ˈhezɪteɪt/",
+      "zh": "犹豫"
+    },
+    {
+      "en": "causes",
+      "ipa": "/ˈkɔːzɪz/",
+      "zh": "引发"
+    },
+    {
+      "en": "aware",
+      "ipa": "/əˈweə(r)/",
+      "zh": "意识到的；知道的"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 提出问题",
+      "items": [
+        {
+          "en": "Ask a question",
+          "zh": "提出问题"
+        },
+        {
+          "en": "use your mind",
+          "zh": "运用你的头脑"
+        },
+        {
+          "en": "look around",
+          "zh": "环顾四周"
+        },
+        {
+          "en": "A world of answers can be found",
+          "zh": "答案的世界等着发现"
+        },
+        {
+          "en": "Think for a moment",
+          "zh": "想一想"
+        },
+        {
+          "en": "A hidden reason you may find",
+          "zh": "你会发现藏着的道理"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 设想与推敲",
+      "items": [
+        {
+          "en": "Consider each fact",
+          "zh": "思考每一个事实"
+        },
+        {
+          "en": "work it out",
+          "zh": "弄明白；解决"
+        },
+        {
+          "en": "Imagine what could possibly be",
+          "zh": "想象一切可能"
+        },
+        {
+          "en": "Consider each fact carefully",
+          "zh": "仔细斟酌每个事实"
+        },
+        {
+          "en": "Sometimes we guess, sometimes we doubt",
+          "zh": "有时猜想，有时怀疑"
+        },
+        {
+          "en": "Wisdom grows when we work it out",
+          "zh": "想明白就长了智慧"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 好奇的心",
+      "items": [
+        {
+          "en": "Keep asking why",
+          "zh": "不断追问为什么"
+        },
+        {
+          "en": "Remember, wonder, learn and explore",
+          "zh": "记忆、好奇、学习与探索"
+        },
+        {
+          "en": "Each new thought can open a door",
+          "zh": "每个新念头都打开一扇门"
+        },
+        {
+          "en": "keep seeking more",
+          "zh": "不断追寻更多"
+        },
+        {
+          "en": "The curious mind can always soar",
+          "zh": "好奇的心总能高飞"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 记忆与猜想",
+      "items": [
+        {
+          "en": "A memory helps us not forget",
+          "zh": "记忆帮我们不忘记"
+        },
+        {
+          "en": "Suppose a secret is not clear yet",
+          "zh": "假如秘密还没解开"
+        },
+        {
+          "en": "Maybe we wish, but hesitate",
+          "zh": "也许想做却犹豫"
+        },
+        {
+          "en": "We ask what causes this debate",
+          "zh": "我们追问缘由"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 把事想透",
+      "items": [
+        {
+          "en": "Be aware, and think things through",
+          "zh": "保持觉察，把事想透"
+        },
+        {
+          "en": "A curious mind can start anew",
+          "zh": "好奇的心重新出发"
+        }
+      ]
     }
   ]
 }

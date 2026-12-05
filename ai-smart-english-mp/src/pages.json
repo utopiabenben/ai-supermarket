@@ -3,8 +3,7 @@
     {
       "path": "pages/login/login",
       "style": {
-        "navigationBarTitleText": "登录",
-        "navigationBarBackgroundColor": "#e8f4ff"
+        "navigationBarTitleText": "欢迎"
       }
     },
     {
@@ -20,9 +19,45 @@
       }
     },
     {
+      "path": "pages/learn/textbook",
+      "style": {
+        "navigationBarTitleText": "课本枢纽"
+      }
+    },
+    {
+      "path": "pages/learn/assessment",
+      "style": {
+        "navigationBarTitleText": "能力测评"
+      }
+    },
+    {
+      "path": "pages/learn/week-plan",
+      "style": {
+        "navigationBarTitleText": "周计划"
+      }
+    },
+    {
+      "path": "pages/learn/level-map",
+      "style": {
+        "navigationBarTitleText": "成长地图"
+      }
+    },
+    {
+      "path": "pages/learn/report",
+      "style": {
+        "navigationBarTitleText": "学习报告"
+      }
+    },
+    {
       "path": "pages/parent/parent",
       "style": {
         "navigationBarTitleText": "家长中心"
+      }
+    },
+    {
+      "path": "pages/parent/weekly",
+      "style": {
+        "navigationBarTitleText": "学习周报"
       }
     },
     {
@@ -36,12 +71,36 @@
       "style": {
         "navigationBarTitleText": "歌曲播放"
       }
+    },
+    {
+      "path": "pages/learn/word-game",
+      "style": {
+        "navigationBarTitleText": "单词连连看"
+      }
+    },
+    {
+      "path": "pages/learn/listen",
+      "style": {
+        "navigationBarTitleText": "听力跟读"
+      }
+    },
+    {
+      "path": "pages/learn/reader",
+      "style": {
+        "navigationBarTitleText": "绘本阅读"
+      }
+    },
+    {
+      "path": "pages/learn/speaking",
+      "style": {
+        "navigationBarTitleText": "口语跟读"
+      }
     }
   ],
   "globalStyle": {
     "navigationBarTextStyle": "black",
     "navigationBarTitleText": "AI Smart English",
-    "navigationBarBackgroundColor": "#F8F8F8",
-    "backgroundColor": "#F8F8F8"
+    "navigationBarBackgroundColor": "#8fd4ff",
+    "backgroundColor": "#eef9ff"
   }
 }

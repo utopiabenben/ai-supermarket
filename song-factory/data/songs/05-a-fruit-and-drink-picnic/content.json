@@ -14,37 +14,57 @@
     {
       "en": "An apple, a pear, a grape so sweet,",
       "zh": "一个苹果，一个梨，一串甜甜的葡萄，",
-      "keys": []
+      "keys": [
+        "apple",
+        "pear",
+        "grape"
+      ]
     },
     {
       "en": "A strawberry makes a lovely treat.",
       "zh": "草莓也能带来美好的味道。",
-      "keys": []
+      "keys": [
+        "strawberry"
+      ]
     },
     {
       "en": "Banana, lemon, melon too,",
       "zh": "还有香蕉、柠檬和甜瓜，",
-      "keys": []
+      "keys": [
+        "banana",
+        "lemon",
+        "melon"
+      ]
     },
     {
       "en": "Watermelon and pineapple—for me and you!",
       "zh": "西瓜和菠萝，与你我一起分享！",
-      "keys": []
+      "keys": [
+        "watermelon",
+        "pineapple"
+      ]
     },
     {
       "en": "Pick some fruit and wash it well,",
       "zh": "挑选一些水果，把它们洗干净，",
-      "keys": []
+      "keys": [
+        "fruit"
+      ]
     },
     {
       "en": "At the bakery, there's a happy smell.",
       "zh": "面包店里飘来快乐的香气。",
-      "keys": []
+      "keys": [
+        "bakery"
+      ]
     },
     {
       "en": "Spread some jam, pour out the juice,",
       "zh": "抹上一点果酱，倒出一些果汁，",
-      "keys": []
+      "keys": [
+        "jam",
+        "juice"
+      ]
     },
     {
       "en": "Let's make a picnic, what's the use?",
@@ -54,107 +74,158 @@
     {
       "en": "Would you like tea, warm in a cup?",
       "zh": "你想喝一杯温热的茶吗？",
-      "keys": []
+      "keys": [
+        "tea"
+      ]
     },
     {
       "en": "Fresh milk is here, so drink it up.",
       "zh": "新鲜牛奶就在这里，喝一点吧。",
-      "keys": []
+      "keys": [
+        "milk",
+        "drink"
+      ]
     },
     {
       "en": "Coffee is listed upon the menu,",
       "zh": "菜单上也列着咖啡，",
-      "keys": []
+      "keys": [
+        "coffee",
+        "menu"
+      ]
     },
     {
       "en": "But milk and juice are good for you!",
       "zh": "不过牛奶和果汁也很适合你！",
-      "keys": []
+      "keys": [
+        "milk",
+        "juice"
+      ]
     },
     {
       "en": "When we're hungry, it's time to eat,",
       "zh": "肚子饿了，我们就该吃东西，",
-      "keys": []
+      "keys": [
+        "hungry",
+        "eat"
+      ]
     },
     {
       "en": "We share a meal and take our seat.",
       "zh": "大家分享一餐，一起坐下来。",
-      "keys": []
+      "keys": [
+        "meal"
+      ]
     },
     {
       "en": "At lunch we smile and pass the plate,",
       "zh": "午餐时间，我们微笑着传递餐盘，",
-      "keys": []
+      "keys": [
+        "lunch"
+      ]
     },
     {
       "en": "A little snack can help us wait.",
       "zh": "一点小零食能帮我们耐心等待。",
-      "keys": []
+      "keys": [
+        "snack"
+      ]
     },
     {
       "en": "Add a little oil, a pinch of salt,",
       "zh": "加一点油，再放一小撮盐，",
-      "keys": []
+      "keys": [
+        "oil",
+        "salt"
+      ]
     },
     {
       "en": "Mix the soup—that's not so hard.",
       "zh": "搅拌汤汁，其实并不难。",
-      "keys": []
+      "keys": [
+        "mix",
+        "soup"
+      ]
     },
     {
       "en": "Pepper gives a special taste,",
       "zh": "胡椒能带来特别的味道，",
-      "keys": []
+      "keys": [
+        "pepper"
+      ]
     },
     {
       "en": "Heat the pan; make a fried egg with care.",
       "zh": "把锅加热，小心地煎一个鸡蛋。",
-      "keys": []
+      "keys": [
+        "heat",
+        "fried"
+      ]
     },
     {
       "en": "An onion sizzles in the pan,",
       "zh": "洋葱在锅里滋滋作响，",
-      "keys": []
+      "keys": [
+        "onion"
+      ]
     },
     {
       "en": "Roast the seafood, if we can.",
       "zh": "如果可以，就烤一些海鲜。",
-      "keys": []
+      "keys": [
+        "roast",
+        "seafood"
+      ]
     },
     {
       "en": "Choose a sauce and make it right,",
       "zh": "选一种酱汁，把味道调好，",
-      "keys": []
+      "keys": [
+        "sauce"
+      ]
     },
     {
       "en": "Our dinner smells so good tonight!",
       "zh": "今晚的晚餐闻起来真香！",
-      "keys": []
+      "keys": [
+        "dinner"
+      ]
     },
     {
       "en": "If you're thirsty, drink some water,",
       "zh": "如果你口渴了，就喝点水，",
-      "keys": []
+      "keys": [
+        "thirsty",
+        "drink"
+      ]
     },
     {
       "en": "Boil it first, then share with others.",
       "zh": "先把水煮沸，再和大家分享。",
-      "keys": []
+      "keys": [
+        "boil"
+      ]
     },
     {
       "en": "A yummy supper, warm and bright,",
       "zh": "一顿美味又温暖的晚餐，",
-      "keys": []
+      "keys": [
+        "supper"
+      ]
     },
     {
       "en": "Good food can satisfy us tonight!",
       "zh": "今晚的食物让我们心满意足！",
-      "keys": []
+      "keys": [
+        "satisfy"
+      ]
     },
     {
       "en": "Choose a balanced diet every day.",
       "zh": "每天都选择均衡的饮食。",
-      "keys": []
+      "keys": [
+        "diet"
+      ]
     }
   ],
   "timeline": [
@@ -273,6 +344,325 @@
     {
       "start": 116.84,
       "end": 120.84
+    }
+  ],
+  "vocab": [
+    {
+      "en": "grape",
+      "ipa": "/ɡreɪp/",
+      "zh": "葡萄"
+    },
+    {
+      "en": "pear",
+      "ipa": "/peə(r)/",
+      "zh": "梨"
+    },
+    {
+      "en": "apple",
+      "ipa": "/ˈæpəl/",
+      "zh": "苹果"
+    },
+    {
+      "en": "strawberry",
+      "ipa": "/ˈstrɔːbəri/",
+      "zh": "草莓"
+    },
+    {
+      "en": "melon",
+      "ipa": "/ˈmelən/",
+      "zh": "甜瓜"
+    },
+    {
+      "en": "banana",
+      "ipa": "/bəˈnɑːnə/",
+      "zh": "香蕉"
+    },
+    {
+      "en": "lemon",
+      "ipa": "/ˈlemən/",
+      "zh": "柠檬"
+    },
+    {
+      "en": "watermelon",
+      "ipa": "/ˈwɔːtəˌmelən/",
+      "zh": "西瓜"
+    },
+    {
+      "en": "pineapple",
+      "ipa": "/ˈpaɪnˌæpəl/",
+      "zh": "菠萝"
+    },
+    {
+      "en": "fruit",
+      "ipa": "/fruːt/",
+      "zh": "水果"
+    },
+    {
+      "en": "bakery",
+      "ipa": "/ˈbeɪkəri/",
+      "zh": "面包店"
+    },
+    {
+      "en": "juice",
+      "ipa": "/dʒuːs/",
+      "zh": "果汁"
+    },
+    {
+      "en": "jam",
+      "ipa": "/dʒæm/",
+      "zh": "果酱"
+    },
+    {
+      "en": "tea",
+      "ipa": "/tiː/",
+      "zh": "茶"
+    },
+    {
+      "en": "milk",
+      "ipa": "/mɪlk/",
+      "zh": "牛奶"
+    },
+    {
+      "en": "drink",
+      "ipa": "/drɪŋk/",
+      "zh": "喝；饮料"
+    },
+    {
+      "en": "menu",
+      "ipa": "/ˈmenjuː/",
+      "zh": "菜单"
+    },
+    {
+      "en": "coffee",
+      "ipa": "/ˈkɒfi/",
+      "zh": "咖啡"
+    },
+    {
+      "en": "eat",
+      "ipa": "/iːt/",
+      "zh": "吃"
+    },
+    {
+      "en": "hungry",
+      "ipa": "/ˈhʌŋɡri/",
+      "zh": "饥饿的"
+    },
+    {
+      "en": "meal",
+      "ipa": "/miːl/",
+      "zh": "一餐；饭"
+    },
+    {
+      "en": "lunch",
+      "ipa": "/lʌntʃ/",
+      "zh": "午餐"
+    },
+    {
+      "en": "snack",
+      "ipa": "/snæk/",
+      "zh": "小吃；零食"
+    },
+    {
+      "en": "oil",
+      "ipa": "/ɔɪl/",
+      "zh": "油"
+    },
+    {
+      "en": "salt",
+      "ipa": "/sɒlt/",
+      "zh": "盐"
+    },
+    {
+      "en": "soup",
+      "ipa": "/suːp/",
+      "zh": "汤"
+    },
+    {
+      "en": "mix",
+      "ipa": "/mɪks/",
+      "zh": "混合；搅拌"
+    },
+    {
+      "en": "pepper",
+      "ipa": "/ˈpepə(r)/",
+      "zh": "胡椒粉；甜椒"
+    },
+    {
+      "en": "fried",
+      "ipa": "/fraɪd/",
+      "zh": "油煎的"
+    },
+    {
+      "en": "heat",
+      "ipa": "/hiːt/",
+      "zh": "热；加热"
+    },
+    {
+      "en": "onion",
+      "ipa": "/ˈʌniən/",
+      "zh": "洋葱"
+    },
+    {
+      "en": "roast",
+      "ipa": "/rəʊst/",
+      "zh": "烧烤；烘焙"
+    },
+    {
+      "en": "seafood",
+      "ipa": "/ˈsiːfuːd/",
+      "zh": "海鲜"
+    },
+    {
+      "en": "sauce",
+      "ipa": "/sɔːs/",
+      "zh": "酱汁"
+    },
+    {
+      "en": "dinner",
+      "ipa": "/ˈdɪnə(r)/",
+      "zh": "晚餐"
+    },
+    {
+      "en": "thirsty",
+      "ipa": "/ˈθɜːsti/",
+      "zh": "口渴的"
+    },
+    {
+      "en": "boil",
+      "ipa": "/bɔɪl/",
+      "zh": "煮沸"
+    },
+    {
+      "en": "supper",
+      "ipa": "/ˈsʌpə(r)/",
+      "zh": "晚餐"
+    },
+    {
+      "en": "satisfy",
+      "ipa": "/ˈsætɪsfaɪ/",
+      "zh": "使满意"
+    },
+    {
+      "en": "diet",
+      "ipa": "/daɪət/",
+      "zh": "饮食"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 桌上的水果",
+      "items": [
+        {
+          "en": "a pear",
+          "zh": "一个梨"
+        },
+        {
+          "en": "a grape so sweet",
+          "zh": "一串甜甜的葡萄"
+        },
+        {
+          "en": "a lovely treat",
+          "zh": "美味的小点心"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 缤纷野餐",
+      "items": [
+        {
+          "en": "Pick some fruit",
+          "zh": "挑选一些水果"
+        },
+        {
+          "en": "wash it well",
+          "zh": "把它洗干净"
+        },
+        {
+          "en": "At the bakery",
+          "zh": "在面包店"
+        },
+        {
+          "en": "Spread some jam",
+          "zh": "抹上一些果酱"
+        },
+        {
+          "en": "pour out the juice",
+          "zh": "倒出果汁"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 喝点什么？",
+      "items": [
+        {
+          "en": "warm in a cup",
+          "zh": "装在杯子里，温热的"
+        },
+        {
+          "en": "listed upon the menu",
+          "zh": "列在菜单上"
+        }
+      ]
+    },
+    {
+      "group": "Verse 4 · 一起吃午餐",
+      "items": [
+        {
+          "en": "share a meal",
+          "zh": "分享一餐"
+        },
+        {
+          "en": "pass the plate",
+          "zh": "传递餐盘"
+        },
+        {
+          "en": "A little snack",
+          "zh": "一点小零食"
+        }
+      ]
+    },
+    {
+      "group": "Verse 5 · 厨房里",
+      "items": [
+        {
+          "en": "a pinch of salt",
+          "zh": "一小撮盐"
+        },
+        {
+          "en": "Mix the soup",
+          "zh": "搅拌汤"
+        },
+        {
+          "en": "Heat the pan",
+          "zh": "加热平底锅"
+        }
+      ]
+    },
+    {
+      "group": "Verse 6 · 晚餐时间",
+      "items": [
+        {
+          "en": "Roast the seafood",
+          "zh": "烤海鲜"
+        },
+        {
+          "en": "Choose a sauce",
+          "zh": "选择一种酱汁"
+        }
+      ]
+    },
+    {
+      "group": "Verse 7 · 晚餐歌",
+      "items": [
+        {
+          "en": "Boil it first",
+          "zh": "先把它煮沸"
+        },
+        {
+          "en": "a balanced diet",
+          "zh": "均衡的饮食"
+        }
+      ]
     }
   ]
 }

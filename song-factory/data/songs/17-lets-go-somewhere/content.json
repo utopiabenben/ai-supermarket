@@ -14,102 +14,175 @@
     {
       "en": "Let's go somewhere, near or far,",
       "zh": "让我们去某个地方，无论远近，",
-      "keys": []
+      "keys": [
+        "somewhere",
+        "far"
+      ]
     },
     {
       "en": "We can travel by bus or car.",
       "zh": "我们可以乘公交车或汽车出行。",
-      "keys": []
+      "keys": [
+        "travel",
+        "bus",
+        "car"
+      ]
     },
     {
       "en": "Take a train and watch it go,",
       "zh": "坐上火车，看它向前行驶，",
-      "keys": []
+      "keys": [
+        "train",
+        "watch"
+      ]
     },
     {
       "en": "Or fly by plane above the snow.",
       "zh": "或者乘飞机飞越雪地上空。",
-      "keys": []
+      "keys": [
+        "fly",
+        "plane",
+        "above",
+        "snow"
+      ]
     },
     {
       "en": "Go, go, let's travel today,",
       "zh": "出发吧，今天就去旅行，",
-      "keys": []
+      "keys": [
+        "travel",
+        "today"
+      ]
     },
     {
       "en": "By bike, by ship, or far away.",
       "zh": "骑自行车、坐轮船，去更远的地方。",
-      "keys": []
+      "keys": [
+        "bike",
+        "ship",
+        "far",
+        "away"
+      ]
     },
     {
       "en": "Follow the road, follow the track,",
       "zh": "沿着道路，跟着铁轨，",
-      "keys": []
+      "keys": [
+        "follow",
+        "road",
+        "track"
+      ]
     },
     {
       "en": "The world is waiting, let's explore the map.",
       "zh": "世界正在等待我们去探索。",
-      "keys": []
+      "keys": [
+        "world",
+        "waiting",
+        "explore",
+        "map"
+      ]
     },
     {
       "en": "At the station, people wait,",
       "zh": "人们在车站等待，",
-      "keys": []
+      "keys": [
+        "station",
+        "people",
+        "wait"
+      ]
     },
     {
       "en": "A train arrives, we are not late.",
       "zh": "火车到站了，我们没有迟到。",
-      "keys": []
+      "keys": [
+        "train",
+        "arrives",
+        "late"
+      ]
     },
     {
       "en": "At the airport, planes take flight,",
       "zh": "在机场，飞机飞向天空，",
-      "keys": []
+      "keys": [
+        "airport",
+        "planes",
+        "flight"
+      ]
     },
     {
       "en": "The traffic moves from day to night.",
       "zh": "交通从白天一直繁忙到夜晚。",
-      "keys": []
+      "keys": [
+        "traffic",
+        "moves",
+        "night"
+      ]
     },
     {
       "en": "A driver takes us down the street,",
       "zh": "司机载着我们穿过街道，",
-      "keys": []
+      "keys": [
+        "driver",
+        "street"
+      ]
     },
     {
       "en": "A bicycle makes travel sweet.",
       "zh": "骑自行车让出行变得轻松。",
-      "keys": []
+      "keys": [
+        "bicycle",
+        "travel"
+      ]
     },
     {
       "en": "A taxi, subway, ferry, too,",
       "zh": "还有出租车、地铁和渡船，",
-      "keys": []
+      "keys": [
+        "taxi",
+        "subway",
+        "ferry"
+      ]
     },
     {
       "en": "So many ways to travel through.",
       "zh": "我们可以用许多方式到达目的地。",
-      "keys": []
+      "keys": [
+        "travel"
+      ]
     },
     {
       "en": "Go, go, let's travel today,",
       "zh": "出发吧，今天就去旅行，",
-      "keys": []
+      "keys": [
+        "travel",
+        "today"
+      ]
     },
     {
       "en": "By bike, by ship, or far away.",
       "zh": "骑自行车、坐轮船，去更远的地方。",
-      "keys": []
+      "keys": [
+        "bike",
+        "ship",
+        "far",
+        "away"
+      ]
     },
     {
       "en": "Take a road or railway line,",
       "zh": "沿着公路，或搭乘铁路，",
-      "keys": []
+      "keys": [
+        "road",
+        "railway"
+      ]
     },
     {
       "en": "A journey makes the world shine.",
       "zh": "每一次旅程都让世界更加精彩。",
-      "keys": []
+      "keys": [
+        "world"
+      ]
     }
   ],
   "timeline": [
@@ -192,6 +265,327 @@
     {
       "start": 92.94,
       "end": 96.94
+    }
+  ],
+  "vocab": [
+    {
+      "en": "somewhere",
+      "ipa": "/ˈsʌmweə(r)/",
+      "zh": "某个地方"
+    },
+    {
+      "en": "far",
+      "ipa": "/fɑː(r)/",
+      "zh": "远方"
+    },
+    {
+      "en": "bus",
+      "ipa": "/bʌs/",
+      "zh": "公交车"
+    },
+    {
+      "en": "travel",
+      "ipa": "/ˈtrævəl/",
+      "zh": "旅行"
+    },
+    {
+      "en": "car",
+      "ipa": "/kɑː(r)/",
+      "zh": "汽车"
+    },
+    {
+      "en": "train",
+      "ipa": "/treɪn/",
+      "zh": "火车；训练"
+    },
+    {
+      "en": "watch",
+      "ipa": "/wɒtʃ/",
+      "zh": "观看"
+    },
+    {
+      "en": "plane",
+      "ipa": "/pleɪn/",
+      "zh": "飞机"
+    },
+    {
+      "en": "fly",
+      "ipa": "/flaɪ/",
+      "zh": "飞翔"
+    },
+    {
+      "en": "above",
+      "ipa": "/əˈbʌv/",
+      "zh": "在…上方"
+    },
+    {
+      "en": "snow",
+      "ipa": "/snəʊ/",
+      "zh": "雪原"
+    },
+    {
+      "en": "today",
+      "ipa": "/təˈdeɪ/",
+      "zh": "今天"
+    },
+    {
+      "en": "bike",
+      "ipa": "/baɪk/",
+      "zh": "自行车"
+    },
+    {
+      "en": "ship",
+      "ipa": "/ʃɪp/",
+      "zh": "轮船"
+    },
+    {
+      "en": "away",
+      "ipa": "/əˈweɪ/",
+      "zh": "远方"
+    },
+    {
+      "en": "road",
+      "ipa": "/rəʊd/",
+      "zh": "马路，道路"
+    },
+    {
+      "en": "follow",
+      "ipa": "/ˈfɒləʊ/",
+      "zh": "沿着"
+    },
+    {
+      "en": "track",
+      "ipa": "/træk/",
+      "zh": "轨道"
+    },
+    {
+      "en": "world",
+      "ipa": "/wɜːld/",
+      "zh": "世界"
+    },
+    {
+      "en": "waiting",
+      "ipa": "/ˈweɪtɪŋ/",
+      "zh": "等待"
+    },
+    {
+      "en": "explore",
+      "ipa": "/ɪkˈsplɔː(r)/",
+      "zh": "探险；探索"
+    },
+    {
+      "en": "map",
+      "ipa": "/mæp/",
+      "zh": "地图"
+    },
+    {
+      "en": "station",
+      "ipa": "/ˈsteɪʃn/",
+      "zh": "站，所，车站；"
+    },
+    {
+      "en": "people",
+      "ipa": "/ˈpiːpəl/",
+      "zh": "人们"
+    },
+    {
+      "en": "wait",
+      "ipa": "/weɪt/",
+      "zh": "等候"
+    },
+    {
+      "en": "arrives",
+      "ipa": "/əˈraɪvz/",
+      "zh": "到达"
+    },
+    {
+      "en": "late",
+      "ipa": "/leɪt/",
+      "zh": "迟到"
+    },
+    {
+      "en": "airport",
+      "ipa": "/ˈeəpɔːt/",
+      "zh": "飞机场"
+    },
+    {
+      "en": "flight",
+      "ipa": "/flaɪt/",
+      "zh": ")"
+    },
+    {
+      "en": "planes",
+      "ipa": "/pleɪnz/",
+      "zh": "飞机"
+    },
+    {
+      "en": "traffic",
+      "ipa": "/ˈtræfɪk/",
+      "zh": "交通，来往车"
+    },
+    {
+      "en": "moves",
+      "ipa": "/muːvz/",
+      "zh": "移动"
+    },
+    {
+      "en": "night",
+      "ipa": "/naɪt/",
+      "zh": "夜晚"
+    },
+    {
+      "en": "street",
+      "ipa": "/striːt/",
+      "zh": "街道"
+    },
+    {
+      "en": "driver",
+      "ipa": "/ˈdraɪvə(r)/",
+      "zh": "司机"
+    },
+    {
+      "en": "bicycle",
+      "ipa": "/ˈbaɪsɪkl/",
+      "zh": "自行车 （n.圆圈）"
+    },
+    {
+      "en": "subway",
+      "ipa": "/ˈsʌbweɪ/",
+      "zh": "地铁"
+    },
+    {
+      "en": "taxi",
+      "ipa": "/ˈtæksi/",
+      "zh": "出租车"
+    },
+    {
+      "en": "ferry",
+      "ipa": "/ˈferi/",
+      "zh": "渡船"
+    },
+    {
+      "en": "railway",
+      "ipa": "/ˈreɪlweɪ/",
+      "zh": "铁路"
+    }
+  ],
+  "phrases": [
+    {
+      "group": "Verse 1 · 不同的出行方式",
+      "items": [
+        {
+          "en": "go somewhere",
+          "zh": "去某个地方"
+        },
+        {
+          "en": "travel by bus",
+          "zh": "乘公交车出行"
+        },
+        {
+          "en": "Take a train",
+          "zh": "乘火车"
+        },
+        {
+          "en": "fly by plane",
+          "zh": "乘飞机"
+        },
+        {
+          "en": "near or far",
+          "zh": "无论远近"
+        },
+        {
+          "en": "above the snow",
+          "zh": "在雪原之上"
+        }
+      ]
+    },
+    {
+      "group": "Verse 2 · 在车站",
+      "items": [
+        {
+          "en": "At the station",
+          "zh": "在车站"
+        },
+        {
+          "en": "At the airport",
+          "zh": "在机场"
+        },
+        {
+          "en": "people wait",
+          "zh": "人们在等候"
+        },
+        {
+          "en": "we are not late",
+          "zh": "我们没有迟到"
+        },
+        {
+          "en": "planes take flight",
+          "zh": "飞机起飞"
+        },
+        {
+          "en": "from day to night",
+          "zh": "从早到晚"
+        }
+      ]
+    },
+    {
+      "group": "Chorus · 出发啦",
+      "items": [
+        {
+          "en": "Follow the road",
+          "zh": "沿着道路"
+        },
+        {
+          "en": "let's travel today",
+          "zh": "今天出发吧"
+        },
+        {
+          "en": "By bike, by ship",
+          "zh": "骑车、乘船"
+        },
+        {
+          "en": "or far away",
+          "zh": "或去远方"
+        },
+        {
+          "en": "follow the track",
+          "zh": "沿着轨道"
+        },
+        {
+          "en": "The world is waiting",
+          "zh": "世界在等着"
+        },
+        {
+          "en": "explore the map",
+          "zh": "探索地图"
+        }
+      ]
+    },
+    {
+      "group": "Verse 3 · 多种交通方式",
+      "items": [
+        {
+          "en": "down the street",
+          "zh": "沿街而行"
+        },
+        {
+          "en": "makes travel sweet",
+          "zh": "让旅途甜美"
+        },
+        {
+          "en": "So many ways",
+          "zh": "这么多方式"
+        }
+      ]
+    },
+    {
+      "group": "Final Chorus · 出发啦",
+      "items": [
+        {
+          "en": "railway line",
+          "zh": "铁路线"
+        }
+      ]
     }
   ]
 }
