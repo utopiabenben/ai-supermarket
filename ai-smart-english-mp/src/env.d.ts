@@ -12,6 +12,8 @@ interface ImportMetaEnv {
   readonly VITE_PLATFORM_GATE_STRICT?: string
   readonly VITE_PLATFORM_BFF_URL?: string
   readonly VITE_SONG_BASE_URL?: string
+  /** 歌词 JSON / worksheet 等，默认 https://api.sharedao.site */
+  readonly VITE_SONG_API_BASE_URL?: string
   readonly VITE_SPEECH_API_URL?: string
 }
 

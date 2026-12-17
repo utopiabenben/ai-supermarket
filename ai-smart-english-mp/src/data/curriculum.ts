@@ -8,7 +8,12 @@ import type {
   MpRouteName,
   WeeklyReport,
 } from '@/types/learning'
+import { listenContentIdForDay } from '@/data/learning'
 import { CHILD } from '@/data/profile'
+import {
+  storybooksContentId,
+  storybooksForLevel,
+} from '@/services/storybooks/catalog'
 
 export const LEVEL_ORDER: LevelId[] = ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7', 'L8']
 
@@ -133,16 +138,21 @@ function act(
   }
 }
 
+function primaryStorybookContentId(levelId: LevelId): string {
+  const book = storybooksForLevel(levelId)[0]
+  return book ? storybooksContentId(book.id) : storybooksContentId('0008')
+}
+
 /** Simplified 7-day plan aligned with H5 categories. */
 export function buildWeekPlan(levelId: LevelId): LearningActivity[] {
   const theme = LEVELS.find((l) => l.levelId === levelId)?.weekTheme || levelId
   return [
-    act(levelId, 1, `听 · ${theme}`, 'listen', 'listening', `listen_${levelId.toLowerCase()}`, 'listen'),
+    act(levelId, 1, `听 · ${theme}`, 'listen', 'listening', listenContentIdForDay(levelId, 1), 'listen'),
     act(levelId, 2, `词汇 · ${levelId}`, 'game', 'vocab', `vocab_${levelId.toLowerCase()}`, 'word-game'),
-    act(levelId, 3, `绘本 · ${theme}`, 'read', 'reading', `book_${levelId.toLowerCase()}`, 'reader'),
+    act(levelId, 3, `绘本 · ${theme}`, 'read', 'reading', primaryStorybookContentId(levelId), 'reader'),
     act(levelId, 4, `口语 · ${levelId}`, 'speak', 'speaking', `speak_${levelId.toLowerCase()}`, 'speaking'),
-    act(levelId, 5, `歌曲跟唱`, 'song', 'listening', `song_${levelId.toLowerCase()}`, 'songs'),
-    act(levelId, 6, `听辨巩固`, 'listen', 'listening', `listen_${levelId.toLowerCase()}_2`, 'listen'),
+    act(levelId, 5, `歌曲乐园`, 'song', 'listening', `song_${levelId.toLowerCase()}`, 'songs'),
+    act(levelId, 6, `听辨巩固`, 'listen', 'listening', listenContentIdForDay(levelId, 2), 'listen'),
     act(levelId, 7, `本周小复盘`, 'review', 'vocab', `review_${levelId.toLowerCase()}`, 'word-game'),
   ]
 }
@@ -320,11 +330,15 @@ export function buildWeeklyReport(
 export function activityRoute(activity: LearningActivity): string {
   switch (activity.routeName) {
     case 'listen':
-      return '/pages/learn/listen'
+      return `/pages/learn/listen?contentId=${encodeURIComponent(activity.contentId)}`
     case 'speaking':
       return '/pages/learn/speaking'
-    case 'reader':
-      return '/pages/learn/reader'
+    case 'reader': {
+      const id = activity.contentId.replace(/^storybooks_/, '')
+      return id
+        ? `/pages/learn/reader?id=${encodeURIComponent(id)}`
+        : '/pages/learn/reader'
+    }
     case 'word-game':
       return '/pages/learn/word-game'
     case 'songs':
@@ -332,6 +346,6 @@ export function activityRoute(activity: LearningActivity): string {
     case 'assessment':
       return '/pages/learn/assessment'
     default:
-      return '/pages/learn/learn'
+      return '/pages/learn/textbook'
   }
 }

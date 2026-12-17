@@ -106,18 +106,18 @@ async function completeSandboxCheckout(checkoutUrl: string) {
       timeout: 15000,
       success: (res) => {
         if ((res.statusCode || 0) >= 200 && (res.statusCode || 0) < 300) resolve()
-        else reject(new Error(`沙箱确认失败 HTTP ${res.statusCode}`))
+        else reject(new Error(`开通确认失败 HTTP ${res.statusCode}`))
       },
-      fail: (e) => reject(new Error(e.errMsg || '沙箱确认网络错误')),
+      fail: (e) => reject(new Error(e.errMsg || '开通确认网络错误')),
     })
   })
 }
 
 /**
- * Sandbox-first subscribe for mini-program demo:
- * 1) POST /subscriptions (instant paid)
- * 2) else POST /billing/checkout + hit sandbox complete URL
- * Then verify learning.basic entitlement exists.
+ * 开通学习权益：
+ * 1) POST /subscriptions
+ * 2) else POST /billing/checkout（微信或完成页）
+ * 最后校验 learning.basic 是否到账
  */
 export async function checkoutAndActivate(planCode = 'starter'): Promise<{
   ok: boolean
@@ -192,10 +192,10 @@ export async function checkoutAndActivate(planCode = 'starter'): Promise<{
           })
           lastErr = null
         } else {
-          throw new Error('微信商户号未就绪，当前无法真支付。请使用沙箱即时开通。')
+          throw new Error('在线支付暂不可用，请稍后再试或联系客服开通。')
         }
       } else {
-        throw lastErr || new Error(`未知支付提供方：${checkout.provider}`)
+        throw lastErr || new Error('暂无法完成开通，请稍后再试')
       }
     } catch (e2) {
       throw e2 instanceof Error ? e2 : lastErr || new Error(String(e2))
@@ -214,7 +214,7 @@ export async function checkoutAndActivate(planCode = 'starter'): Promise<{
 
   return {
     ok: true,
-    message: provider === 'sandbox' ? '沙箱订阅已开通，可以去歌曲乐园啦' : '订阅已开通',
+    message: '学习权益已开通，可以去歌曲乐园和学习课程啦',
     provider,
   }
 }

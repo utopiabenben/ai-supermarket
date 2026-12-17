@@ -26,10 +26,10 @@ npm run dev:mp-weixin
 
 ### 合法域名
 
-生产需在小程序后台配置 request/downloadFile：
+生产需在小程序后台配置：
 
-- `https://api.sharedao.site`
-- `https://song.sharedao.site`
+- request：`https://api.sharedao.site`（中台、歌词 JSON、语音）
+- downloadFile：`https://api.sharedao.site` + `https://sharedao-1256864225.cos.ap-shanghai.myqcloud.com`（音频/封面/绘本）
 
 ## 环境变量
 

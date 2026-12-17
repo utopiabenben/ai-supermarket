@@ -14,6 +14,7 @@ import type {
   ActivityAttempt,
   AssessmentItem,
   AssessmentResult,
+  ChildProfile,
   EnglishGoal,
   LearningActivity,
   LevelDefinition,
@@ -21,7 +22,40 @@ import type {
   TaskStatus,
 } from '@/types/learning'
 
-const STORAGE_KEY = 'aise.mp.learning.v1'
+function normalizeChild(raw?: ChildProfile | null): ChildProfile {
+  const base = { ...CHILD, ...(raw || {}) }
+  // 清掉历史演示昵称
+  if (!base.nick || base.nick === '豆芽' || base.childId === 'child_mp_demo') {
+    base.nick = base.nick && base.nick !== '豆芽' ? base.nick : '小朋友'
+    base.childId = 'child_default'
+  }
+  if (base.consentStatus !== 'guardian_agreed' && base.consentStatus !== 'pending') {
+    base.consentStatus = 'guardian_agreed'
+  }
+  return base
+}
+
+const STORAGE_KEY = 'aise.mp.learning.v2'
+
+/** 旧周计划 contentId（emoji 绘本 / 未对齐听力课）迁移到当前课表，保留按天进度 */
+function normalizeActivities(
+  list: LearningActivity[] | undefined,
+  levelId: LevelId,
+): LearningActivity[] {
+  const fresh = buildWeekPlan(levelId)
+  if (!list?.length) return fresh
+  const stale = list.some(
+    (a) =>
+      a.contentId.startsWith('book_') ||
+      /^listen_l\d+$/i.test(a.contentId) ||
+      /^listen_l\d+_2$/i.test(a.contentId),
+  )
+  if (!stale && list.length === fresh.length) return list
+  return fresh.map((f) => {
+    const old = list.find((a) => a.dayIndex === f.dayIndex && a.routeName === f.routeName)
+    return old ? { ...f, status: old.status, activityId: old.activityId } : f
+  })
+}
 
 function uid(prefix: string) {
   return `${prefix}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 7)}`
@@ -33,6 +67,7 @@ type Persisted = {
   assessment: AssessmentResult | null
   goal: EnglishGoal
   levels: LevelDefinition[]
+  child?: ChildProfile
 }
 
 function loadRaw(): Persisted | null {
@@ -68,11 +103,11 @@ function hydrateLevels(savedLevels?: LevelDefinition[] | null): LevelDefinition[
 
 export const useLearningStore = defineStore('learning', () => {
   const saved = loadRaw()
-  const child = ref({ ...CHILD })
+  const child = ref(normalizeChild(saved?.child))
   const goal = ref<EnglishGoal>(saved?.goal ?? { ...GOAL })
   const levels = ref<LevelDefinition[]>(hydrateLevels(saved?.levels))
   const activities = ref<LearningActivity[]>(
-    saved?.activities?.length ? saved.activities : buildWeekPlan(goal.value.currentLevel),
+    normalizeActivities(saved?.activities, goal.value.currentLevel),
   )
   const attempts = ref<ActivityAttempt[]>(saved?.attempts ?? [])
   const assessment = ref<AssessmentResult | null>(saved?.assessment ?? null)
@@ -149,6 +184,7 @@ export const useLearningStore = defineStore('learning', () => {
       assessment: assessment.value,
       goal: goal.value,
       levels: levels.value,
+      child: child.value,
     }
     uni.setStorageSync(STORAGE_KEY, JSON.stringify(payload))
   }
@@ -372,7 +408,13 @@ export const useLearningStore = defineStore('learning', () => {
     return result
   }
 
-  function resetDemo() {
+  function setChildNick(nick: string) {
+    const cleaned = String(nick || '').trim().slice(0, 12) || '小朋友'
+    child.value = { ...child.value, nick: cleaned }
+    persist()
+  }
+
+  function resetProgress() {
     levels.value = cloneLevels()
     goal.value = { ...GOAL }
     child.value = { ...CHILD }
@@ -406,7 +448,8 @@ export const useLearningStore = defineStore('learning', () => {
     confirmLevelUpgrade,
     switchToLevel,
     submitAssessment,
-    resetDemo,
+    setChildNick,
+    resetProgress,
     persist,
   }
 })

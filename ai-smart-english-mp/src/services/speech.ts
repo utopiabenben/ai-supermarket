@@ -52,9 +52,7 @@ export function assessSpeech(
     formData.mode = 'listen'
   }
 
-  // Listen-only: no audio file — use request JSON fallback via upload of empty not allowed;
-  // call assess with a tiny silent workaround: POST multipart without file using uni.request is hard,
-  // so we upload a 1x1 placeholder by using request to a listen endpoint shape.
+  // 听读参与：无录音文件，走 JSON 评测接口
   if (opts.listenOnly || !tempFilePath) {
     return new Promise((resolve) => {
       uni.request({

@@ -1,10 +1,10 @@
 /**
- * Proven WeChat path for this project:
- * download remote mp3 → play local temp file.
- * Poll currentTime because onTimeUpdate is flaky for local files.
+ * Playback strategy:
+ * 1) local cache hit → play file
+ * 2) else stream remote URL immediately (COS supports Range), warm cache in background
  *
- * Important: call controller.play() inside the user tap handler only after
- * download finished (audioReady). Do not play() after an await in the tap path.
+ * Poll currentTime because onTimeUpdate is flaky for local files.
+ * Prefer calling play() in the user tap path once the controller is returned.
  */
 
 type AudioHandlers = {
@@ -29,6 +29,23 @@ export type SongAudioController = {
   get ready(): boolean
 }
 
+declare const wx: { env?: { USER_DATA_PATH?: string } }
+
+function userDataRoot(): string {
+  try {
+    if (typeof wx !== 'undefined' && wx.env?.USER_DATA_PATH) return wx.env.USER_DATA_PATH
+  } catch {
+    /* ignore */
+  }
+  try {
+    // @ts-expect-error uni env
+    if (uni.env?.USER_DATA_PATH) return uni.env.USER_DATA_PATH as string
+  } catch {
+    /* ignore */
+  }
+  return ''
+}
+
 function applyGlobalAudioOptions() {
   try {
     const opts: Record<string, unknown> = {
@@ -39,6 +56,66 @@ function applyGlobalAudioOptions() {
   } catch {
     /* ignore */
   }
+}
+
+function hashUrl(url: string): string {
+  let h = 2166136261
+  for (let i = 0; i < url.length; i++) {
+    h ^= url.charCodeAt(i)
+    h = Math.imul(h, 16777619)
+  }
+  return (h >>> 0).toString(16)
+}
+
+function cachePathFor(url: string): string {
+  const root = userDataRoot()
+  if (!root) return ''
+  return `${root}/aise_songs/song_${hashUrl(url)}.mp3`
+}
+
+function fileExists(path: string): boolean {
+  if (!path) return false
+  try {
+    const fs = uni.getFileSystemManager()
+    fs.accessSync(path)
+    return true
+  } catch {
+    return false
+  }
+}
+
+function ensureCacheDir(): void {
+  const root = userDataRoot()
+  if (!root) return
+  const dir = `${root}/aise_songs`
+  try {
+    const fs = uni.getFileSystemManager()
+    try {
+      fs.accessSync(dir)
+    } catch {
+      fs.mkdirSync(dir, true)
+    }
+  } catch {
+    /* ignore */
+  }
+}
+
+function saveToCache(tempPath: string, cachePath: string): Promise<string> {
+  if (!cachePath) return Promise.resolve(tempPath)
+  ensureCacheDir()
+  return new Promise((resolve) => {
+    try {
+      const fs = uni.getFileSystemManager()
+      fs.copyFile({
+        srcPath: tempPath,
+        destPath: cachePath,
+        success: () => resolve(cachePath),
+        fail: () => resolve(tempPath),
+      })
+    } catch {
+      resolve(tempPath)
+    }
+  })
 }
 
 function downloadToTemp(url: string, onProgress?: (pct: number) => void): Promise<string> {
@@ -67,11 +144,7 @@ function ensureMp3Path(tempPath: string): Promise<string> {
   return new Promise((resolve) => {
     try {
       const fs = uni.getFileSystemManager()
-      const root =
-        (typeof wx !== 'undefined' && wx.env && wx.env.USER_DATA_PATH) ||
-        // @ts-expect-error uni env
-        uni.env?.USER_DATA_PATH ||
-        ''
+      const root = userDataRoot()
       if (!root) {
         resolve(tempPath)
         return
@@ -89,7 +162,24 @@ function ensureMp3Path(tempPath: string): Promise<string> {
   })
 }
 
-declare const wx: { env?: { USER_DATA_PATH?: string } }
+/** Resolve local cached path or download+cache. */
+async function resolveLocalAudio(
+  remoteUrl: string,
+  onProgress?: (pct: number) => void,
+): Promise<string> {
+  const cached = cachePathFor(remoteUrl)
+  if (cached && fileExists(cached)) {
+    onProgress?.(100)
+    return cached
+  }
+
+  const downloaded = await downloadToTemp(remoteUrl, onProgress)
+  const asMp3 = await ensureMp3Path(downloaded)
+  if (cached) {
+    return saveToCache(asMp3, cached)
+  }
+  return asMp3
+}
 
 export async function createSongAudio(
   remoteUrl: string,
@@ -100,21 +190,30 @@ export async function createSongAudio(
   applyGlobalAudioOptions()
   handlers.onProgress?.(0)
 
-  const downloaded = await downloadToTemp(remoteUrl, handlers.onProgress)
-  handlers.onProgress?.(100)
-  const localPath = await ensureMp3Path(downloaded)
+  const cachedPath = cachePathFor(remoteUrl)
+  const useCache = !!(cachedPath && fileExists(cachedPath))
+  // 有缓存播本地；无缓存直接播远端（COS 可 Range），后台再落盘
+  const initialSrc = useCache ? cachedPath : remoteUrl
+  if (useCache) handlers.onProgress?.(100)
+  else handlers.onProgress?.(15)
 
   const ctx = uni.createInnerAudioContext()
   ctx.volume = 1
   ctx.obeyMuteSwitch = false
   ctx.autoplay = false
-  ctx.src = localPath
+  ctx.src = initialSrc
 
   let ready = false
   let destroyed = false
   let tickTimer: ReturnType<typeof setInterval> | null = null
   let lastEmitted = -1
-  let remoteFallbackTried = false
+  let downloadFallbackTried = false
+
+  if (!useCache) {
+    void resolveLocalAudio(remoteUrl, handlers.onProgress).catch(() => {
+      /* 后台缓存失败不影响当前流式播放 */
+    })
+  }
 
   const emitTime = (force = false) => {
     if (destroyed) return
@@ -144,8 +243,8 @@ export async function createSongAudio(
   }
 
   ctx.onCanplay(markReady)
-  setTimeout(() => markReady(), 300)
-  setTimeout(() => markReady(), 1000)
+  setTimeout(() => markReady(), 200)
+  setTimeout(() => markReady(), 800)
 
   ctx.onPlay(() => {
     handlers.onPlay?.()
@@ -167,16 +266,25 @@ export async function createSongAudio(
   ctx.onTimeUpdate(() => emitTime())
   ctx.onError((err) => {
     const msg = err.errMsg || `播放错误 ${err.errCode ?? ''}`.trim()
-    // One fallback to remote URL if local path fails.
-    if (!remoteFallbackTried && remoteUrl) {
-      remoteFallbackTried = true
-      try {
-        ctx.src = remoteUrl
-        markReady()
-        return
-      } catch {
-        /* fall through */
-      }
+    // 远端流失败时再退回「下完再播」
+    if (!downloadFallbackTried && !useCache && remoteUrl) {
+      downloadFallbackTried = true
+      void resolveLocalAudio(remoteUrl, handlers.onProgress)
+        .then((localPath) => {
+          if (destroyed) return
+          try {
+            ctx.src = localPath
+            markReady()
+          } catch {
+            stopTick()
+            handlers.onError?.(msg)
+          }
+        })
+        .catch(() => {
+          stopTick()
+          handlers.onError?.(msg)
+        })
+      return
     }
     stopTick()
     handlers.onError?.(msg)

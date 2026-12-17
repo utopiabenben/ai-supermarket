@@ -4,12 +4,12 @@
     <view class="cloud c2" />
 
     <view class="brand-block">
-      <text class="brand">AI Smart English</text>
-      <text class="tagline">每天唱一唱，英语变好玩</text>
+      <text class="brand">AI英语无痛学习库</text>
+      <text class="tagline">英语小岛 · 每天一点点</text>
     </view>
 
     <view class="stage">
-      <image class="mascot" src="/static/cartoon/mascot-owl.jpg" mode="aspectFill" />
+      <image class="mascot" src="/static/library/owl.png" mode="aspectFill" />
       <view class="pillars">
         <view class="pillar p1"><text>🎧 听</text></view>
         <view class="pillar p2"><text>🎤 说</text></view>
@@ -35,19 +35,29 @@
       >
         演示账号登录
       </button>
-      <text class="agree">登录即表示同意用户协议与隐私政策</text>
+
+      <view class="agree-row" @tap="agreed = !agreed">
+        <view class="check" :class="{ on: agreed }">{{ agreed ? '✓' : '' }}</view>
+        <view class="agree-txt">
+          <text class="agree-plain">我已阅读并同意</text>
+          <text class="agree-link" @tap.stop="openLegal('terms')">《用户协议》</text>
+          <text class="agree-plain">与</text>
+          <text class="agree-link" @tap.stop="openLegal('privacy')">《隐私政策》</text>
+        </view>
+      </view>
     </view>
   </view>
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { onShow } from '@dcloudio/uni-app'
 import { demoLoginEnabled } from '@/services/platform/config'
 import { usePlatformStore } from '@/stores/platform'
 
 const platform = usePlatformStore()
 const showDemo = computed(() => demoLoginEnabled())
+const agreed = ref(false)
 
 onShow(() => {
   platform.hydrate()
@@ -56,7 +66,23 @@ onShow(() => {
   }
 })
 
+function openLegal(type: 'terms' | 'privacy') {
+  uni.navigateTo({ url: `/pages/legal/legal?type=${type}` })
+}
+
+function ensureAgreed(): boolean {
+  if (agreed.value) return true
+  uni.showModal({
+    title: '请先同意协议',
+    content: '登录前请阅读并勾选同意《用户协议》与《隐私政策》。',
+    confirmText: '去勾选',
+    showCancel: false,
+  })
+  return false
+}
+
 async function onWeChat() {
+  if (!ensureAgreed()) return
   try {
     await platform.loginWeChat()
     uni.showToast({ title: '出发啦！', icon: 'success' })
@@ -68,6 +94,7 @@ async function onWeChat() {
 }
 
 async function onDemo() {
+  if (!ensureAgreed()) return
   try {
     await platform.loginDemo()
     uni.showToast({ title: '演示登录成功', icon: 'success' })
@@ -112,17 +139,17 @@ async function onDemo() {
 }
 .brand {
   display: block;
-  font-size: 48rpx;
-  font-weight: 900;
+  font-size: 44rpx;
+  font-weight: 750;
   color: var(--c-ink);
-  letter-spacing: -1rpx;
+  letter-spacing: 0.4rpx;
 }
 .tagline {
   display: block;
   margin-top: 12rpx;
   font-size: 28rpx;
-  font-weight: 700;
-  color: #1f6fad;
+  font-weight: 650;
+  color: #347da6;
 }
 .stage {
   position: relative;
@@ -185,13 +212,44 @@ async function onDemo() {
   margin-top: 18rpx;
   width: 100%;
 }
-.agree {
-  display: block;
-  margin-top: 20rpx;
+.agree-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12rpx;
+  margin-top: 22rpx;
+  padding: 0 8rpx;
+}
+.check {
+  width: 36rpx;
+  height: 36rpx;
+  margin-top: 2rpx;
+  border-radius: 8rpx;
+  border: 3rpx solid #9bb4d0;
+  background: #fff;
+  color: #fff;
+  font-size: 22rpx;
+  font-weight: 900;
+  line-height: 32rpx;
   text-align: center;
+  flex-shrink: 0;
+}
+.check.on {
+  border-color: #58cc02;
+  background: #58cc02;
+}
+.agree-txt {
+  flex: 1;
+  line-height: 1.5;
+}
+.agree-plain {
   font-size: 22rpx;
   color: var(--c-muted);
   font-weight: 600;
+}
+.agree-link {
+  font-size: 22rpx;
+  color: #1a78e0;
+  font-weight: 800;
 }
 @keyframes bob {
   0%,

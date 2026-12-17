@@ -1,6 +1,6 @@
 <template>
   <view class="page">
-    <text class="chip">听力跟读</text>
+    <text class="chip">听力练习</text>
     <text class="h1">{{ lesson.title }}</text>
     <text class="sub">先听示范，再一句一句读，读完回答小问题</text>
 
@@ -58,7 +58,12 @@
       <text class="h1">学完一课啦</text>
       <text class="sub">{{ lesson.title }}</text>
       <view class="picks">
-        <button v-for="l in LISTEN_LESSONS" :key="l.contentId" :class="{ act: l.contentId === lesson.contentId }" @click="choose(l)">
+        <button
+          v-for="l in levelLessons"
+          :key="l.contentId"
+          :class="{ act: l.contentId === lesson.contentId }"
+          @click="choose(l)"
+        >
           <text class="n">{{ l.title }}</text>
         </button>
       </view>
@@ -67,9 +72,14 @@
 </template>
 
 <script setup lang="ts">
-import { ref, watch } from 'vue'
-import { onHide, onShow, onUnload } from '@dcloudio/uni-app'
-import { LISTEN_LESSONS, type ListenLesson } from '@/data/learning'
+import { computed, ref, watch } from 'vue'
+import { onHide, onLoad, onShow, onUnload } from '@dcloudio/uni-app'
+import {
+  LISTEN_LESSONS,
+  listenLessonByContentId,
+  listenLessonsForLevel,
+  type ListenLesson,
+} from '@/data/learning'
 import { speakEnglish, stopSpeakEnglish } from '@/services/tts-audio'
 import { ensureAccess } from '@/utils/guard'
 import { useLearningStore } from '@/stores/learning'
@@ -78,11 +88,27 @@ const learning = useLearningStore()
 
 const stage = ref<'learn' | 'quiz' | 'done'>('learn')
 const lineIdx = ref(0)
-const lesson = ref<ListenLesson>(LISTEN_LESSONS[0])
+const lesson = ref<ListenLesson>(
+  listenLessonsForLevel(learning.goal.currentLevel)[0] || LISTEN_LESSONS[0],
+)
 const picked = ref<string | null>(null)
 const answered = ref(false)
 const audioLoading = ref(false)
 const audioErr = ref('')
+const levelLessons = computed(() => listenLessonsForLevel(learning.goal.currentLevel))
+
+onLoad((query) => {
+  const contentId = typeof query?.contentId === 'string' ? decodeURIComponent(query.contentId) : ''
+  const byId = contentId ? listenLessonByContentId(contentId) : null
+  const fallback = listenLessonsForLevel(learning.goal.currentLevel)[0]
+  if (byId || fallback) {
+    lesson.value = byId || fallback
+    stage.value = 'learn'
+    lineIdx.value = 0
+    picked.value = null
+    answered.value = false
+  }
+})
 
 onShow(async () => {
   await ensureAccess('/pages/learn/listen')

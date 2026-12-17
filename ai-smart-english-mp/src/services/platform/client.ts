@@ -202,10 +202,7 @@ export async function loginWithPassword(input: {
 }
 
 /**
- * WeChat login placeholder:
- * 1) wx.login → js_code
- * 2) POST BFF /auth/wechat (to be implemented on platform) → JWT
- * Until backend exists, falls back to demo password login after capturing code.
+ * 微信登录：wx.login → 中台 /auth/wechat 换会话。
  */
 export async function loginWithWeChat(): Promise<{
   mode: 'wechat' | 'fallback-password'

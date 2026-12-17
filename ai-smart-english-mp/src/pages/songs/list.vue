@@ -1,9 +1,7 @@
 <template>
   <view class="page">
-    <view class="head">
-      <text class="h1">歌曲乐园</text>
-      <text class="note">🎶</text>
-    </view>
+    <text class="hello">英语学习库</text>
+    <text class="h1">歌曲乐园</text>
     <text class="sub">共 {{ items.length }} 首 · 点封面开始跟唱</text>
 
     <view v-if="error" class="err">{{ error }}</view>
@@ -64,14 +62,12 @@ function open(id: string) {
 </script>
 
 <style scoped>
-.head {
-  display: flex;
-  align-items: center;
-  gap: 12rpx;
-}
-.note {
-  font-size: 40rpx;
-  animation: bob 2.2s ease-in-out infinite;
+.hello {
+  display: block;
+  color: #347da6;
+  font-weight: 600;
+  font-size: 26rpx;
+  margin-bottom: 6rpx;
 }
 .list {
   margin-top: 28rpx;

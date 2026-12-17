@@ -29,7 +29,7 @@ export const usePlatformStore = defineStore('platform', () => {
     if (hasBasic) return true
     // Strict production gate: only learning.basic unlocks learning pages.
     if (gateStrict()) return false
-    // Dev / non-strict: any entitlement or logged-in session is enough to demo.
+    // 非严格门禁：登录即可浏览；严格模式仍要求学习权益。
     return entitlements.value.some((e) => !e.revokedAt) || isLoggedIn.value
   })
 

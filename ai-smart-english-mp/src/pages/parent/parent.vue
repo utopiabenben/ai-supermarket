@@ -1,10 +1,8 @@
 <template>
   <view class="page">
-    <view class="head">
-      <text class="h1">家长小屋</text>
-      <text class="house">🏠</text>
-    </view>
-    <text class="sub">给星星盖章 · 确认升等 · 管理订阅</text>
+    <text class="hello">英语测评 · 家长中心</text>
+    <text class="h1">认知测评</text>
+    <text class="sub">家长英语认知 · 复核盖章 · 升等订阅</text>
 
     <view class="card profile">
       <view class="row">
@@ -52,21 +50,43 @@
     </view>
 
     <view class="card">
+      <text class="section">学员信息</text>
+      <view class="row">
+        <text class="label">昵称</text>
+        <input
+          class="nick-input"
+          type="text"
+          maxlength="12"
+          :value="learning.child.nick"
+          placeholder="给孩子起个昵称"
+          @input="onNickInput"
+        />
+      </view>
+      <text class="pay-hint">用于首页问候与学习周报展示</text>
+    </view>
+
+    <view class="card">
       <text class="section">订阅服务</text>
-      <view v-if="!activeEntitlements.length" class="empty">暂无订阅</view>
+      <view v-if="!activeEntitlements.length" class="empty">暂未开通学习权益</view>
       <view v-for="e in activeEntitlements" :key="e.id" class="ent-row">
         <view class="dot" />
         <text class="ent-name">{{ entitlementName(e.code) }}</text>
         <text class="ent-status">有效</text>
       </view>
       <button class="btn-primary pay" :loading="paying" @click="onCheckout">
-        {{ platform.hasLearning ? '续费 / 换方案' : '订阅学习权益' }}
+        {{ platform.hasLearning ? '续费学习权益' : '开通学习权益' }}
       </button>
-      <text class="pay-hint">沙箱可即时开通；微信商户号就绪后走真支付</text>
+      <text class="pay-hint">开通后可使用歌曲乐园、测评与全部课程</text>
     </view>
 
     <button class="btn-ghost nav" @click="goWeekly">查看学习周报</button>
     <button class="btn-ghost nav" @click="refresh">刷新订阅状态</button>
+
+    <view class="legal-links">
+      <text class="legal-link" @tap="openLegal('terms')">用户协议</text>
+      <text class="legal-sep">·</text>
+      <text class="legal-link" @tap="openLegal('privacy')">隐私政策</text>
+    </view>
   </view>
 </template>
 
@@ -111,6 +131,15 @@ function upgrade() {
 
 function goWeekly() {
   uni.navigateTo({ url: '/pages/parent/weekly' })
+}
+
+function openLegal(type: 'terms' | 'privacy') {
+  uni.navigateTo({ url: `/pages/legal/legal?type=${type}` })
+}
+
+function onNickInput(e: { detail?: { value?: string } }) {
+  const nick = String(e?.detail?.value ?? '').trim() || '小朋友'
+  learning.setChildNick(nick)
 }
 
 async function refresh() {
@@ -164,13 +193,12 @@ async function onCheckout() {
 </script>
 
 <style scoped>
-.head {
-  display: flex;
-  align-items: center;
-  gap: 12rpx;
-}
-.house {
-  font-size: 44rpx;
+.hello {
+  display: block;
+  color: #347da6;
+  font-weight: 600;
+  font-size: 26rpx;
+  margin-bottom: 6rpx;
 }
 .profile .row {
   display: flex;
@@ -292,9 +320,34 @@ async function onCheckout() {
   border-radius: 999rpx;
   padding: 4rpx 14rpx;
 }
+.nick-input {
+  flex: 1;
+  text-align: right;
+  font-size: 28rpx;
+  font-weight: 800;
+  color: var(--c-ink);
+  min-height: 48rpx;
+}
 .pay,
 .nav {
   margin-top: 16rpx;
   width: 100%;
+}
+.legal-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12rpx;
+  margin-top: 28rpx;
+  padding-bottom: 12rpx;
+}
+.legal-link {
+  font-size: 22rpx;
+  font-weight: 700;
+  color: #1a78e0;
+}
+.legal-sep {
+  font-size: 22rpx;
+  color: var(--c-muted);
 }
 </style>

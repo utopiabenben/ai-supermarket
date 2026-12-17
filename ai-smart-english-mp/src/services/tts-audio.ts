@@ -45,7 +45,7 @@ function resolveTtsUrl(text: string, lang: string): Promise<string> {
   })
 }
 
-/** Stop any in-flight demo audio. */
+/** 停止当前 TTS 播放。 */
 export function stopSpeakEnglish() {
   speakToken += 1
   if (active) {

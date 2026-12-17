@@ -1,6 +1,6 @@
 <template>
   <view class="page">
-    <text class="chip">🗓 七天闯关</text>
+    <text class="chip">周计划</text>
     <text class="h1">{{ learning.goal.currentLevel }} · {{ learning.currentLevelMeta?.weekTheme }}</text>
     <text class="sub">通关后交给家长盖章复核哦</text>
 
@@ -25,8 +25,9 @@
 <script setup lang="ts">
 import { onShow } from '@dcloudio/uni-app'
 import { activityRoute } from '@/data/curriculum'
-import type { LearningActivity, TaskStatus } from '@/types/learning'
+import type { LearningActivity } from '@/types/learning'
 import { ensureAccess } from '@/utils/guard'
+import { statusLabel } from '@/utils/labels'
 import { useLearningStore } from '@/stores/learning'
 
 const learning = useLearningStore()
@@ -34,17 +35,6 @@ const learning = useLearningStore()
 onShow(async () => {
   await ensureAccess('/pages/learn/week-plan')
 })
-
-function statusLabel(s: TaskStatus) {
-  const map: Record<TaskStatus, string> = {
-    not_started: '未开始',
-    in_progress: '进行中',
-    completed_unverified: '待复核',
-    needs_review: '需再练',
-    mastered: '已掌握',
-  }
-  return map[s]
-}
 
 function open(a: LearningActivity) {
   if (a.status === 'not_started') learning.setActivityStatus(a.activityId, 'in_progress')

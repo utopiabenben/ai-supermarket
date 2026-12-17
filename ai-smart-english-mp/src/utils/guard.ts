@@ -40,15 +40,16 @@ const PAGE_LABEL: Record<string, string> = {
   '/pages/songs/list': '歌曲乐园',
   '/pages/songs/player': '歌曲播放',
   '/pages/learn/textbook': '课本枢纽',
-  '/pages/learn/learn': '学习大厅',
+  '/pages/learn/learn': '课本枢纽',
   '/pages/learn/assessment': '能力测评',
   '/pages/learn/week-plan': '周计划',
   '/pages/learn/level-map': '成长地图',
-  '/pages/learn/report': '学习报告',
-  '/pages/learn/word-game': '单词游戏',
-  '/pages/learn/listen': '听力跟读',
+  '/pages/learn/report': '学习周报',
+  '/pages/parent/weekly': '学习周报',
+  '/pages/learn/word-game': '单词连连看',
+  '/pages/learn/listen': '听力练习',
   '/pages/learn/reader': '绘本阅读',
-  '/pages/learn/speaking': '口语跟读',
+  '/pages/learn/speaking': '口语练习',
 }
 
 export async function ensureAccess(path: string): Promise<boolean> {

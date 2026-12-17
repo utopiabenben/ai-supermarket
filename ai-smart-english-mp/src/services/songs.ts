@@ -49,17 +49,40 @@ export type SongContent = {
   phrases: SongPhraseGroup[]
 }
 
-function songBase() {
+/** 音频/封面/绘本图等静态资源（COS 直连） */
+function songStaticBase() {
   return (
     import.meta.env.VITE_SONG_BASE_URL ||
-    'https://song.sharedao.site'
+    'https://sharedao-1256864225.cos.ap-shanghai.myqcloud.com'
+  ).replace(/\/$/, '')
+}
+
+/**
+ * 歌词 content.json / catalog / worksheet 等 API 与 JSON。
+ * 必须走 api.sharedao.site：COS 域名常未配进小程序 request 合法域名，
+ * 且 /api/songs 只在源站 nginx，不在桶里。
+ */
+function songApiBase() {
+  return (
+    import.meta.env.VITE_SONG_API_BASE_URL ||
+    'https://api.sharedao.site'
   ).replace(/\/$/, '')
 }
 
 export function songAssetUrl(path: string) {
   if (!path) return ''
   if (/^https?:\/\//i.test(path)) return path
-  return `${songBase()}${path.startsWith('/') ? path : `/${path}`}`
+  return `${songStaticBase()}${path.startsWith('/') ? path : `/${path}`}`
+}
+
+function parseJsonBody<T>(data: unknown): T {
+  if (typeof data === 'string') {
+    return JSON.parse(data) as T
+  }
+  if (data && typeof data === 'object') {
+    return data as T
+  }
+  throw new Error('响应不是 JSON')
 }
 
 const CATALOG_TTL_MS = 10 * 60 * 1000
@@ -80,13 +103,17 @@ export async function loadSongCatalog(): Promise<SongCatalog> {
 
   inflight = new Promise<SongCatalog>((resolve, reject) => {
     uni.request({
-      url: `${songBase()}/api/catalog`,
+      url: `${songApiBase()}/api/catalog`,
       timeout: 10000,
       success: (res) => {
         if ((res.statusCode || 0) >= 200 && (res.statusCode || 0) < 300) {
-          cached = res.data as SongCatalog
-          cachedAt = Date.now()
-          resolve(cached)
+          try {
+            cached = parseJsonBody<SongCatalog>(res.data)
+            cachedAt = Date.now()
+            resolve(cached)
+          } catch (e) {
+            reject(e instanceof Error ? e : new Error('catalog parse fail'))
+          }
         } else reject(new Error(`catalog ${res.statusCode}`))
       },
       fail: (e) => reject(new Error(e.errMsg || 'catalog fail')),
@@ -100,17 +127,22 @@ export async function loadSongCatalog(): Promise<SongCatalog> {
 export async function loadSongContent(id: string): Promise<SongContent> {
   return new Promise((resolve, reject) => {
     uni.request({
-      url: `${songBase()}/songs/${encodeURIComponent(id)}/content.json`,
+      url: `${songApiBase()}/songs/${encodeURIComponent(id)}/content.json`,
+      timeout: 20000,
       success: (res) => {
         if ((res.statusCode || 0) >= 200 && (res.statusCode || 0) < 300) {
-          const raw = res.data as Partial<SongContent>
-          resolve({
-            meta: (raw.meta || {}) as Record<string, unknown>,
-            lyrics: raw.lyrics || [],
-            timeline: raw.timeline || [],
-            vocab: raw.vocab || [],
-            phrases: raw.phrases || [],
-          })
+          try {
+            const raw = parseJsonBody<Partial<SongContent>>(res.data)
+            resolve({
+              meta: (raw.meta || {}) as Record<string, unknown>,
+              lyrics: raw.lyrics || [],
+              timeline: raw.timeline || [],
+              vocab: raw.vocab || [],
+              phrases: raw.phrases || [],
+            })
+          } catch (e) {
+            reject(e instanceof Error ? e : new Error('content parse fail'))
+          }
         } else reject(new Error(`content ${res.statusCode}`))
       },
       fail: (e) => reject(new Error(e.errMsg || 'content fail')),
@@ -162,7 +194,7 @@ export function worksheetPdfUrl(
   sections: WorksheetSection[] = ['vocab', 'phrases', 'blanks'],
 ) {
   const qs = encodeURIComponent(sections.join(','))
-  return `${songBase()}/api/songs/${encodeURIComponent(songId)}/worksheet.pdf?sections=${qs}`
+  return `${songApiBase()}/api/songs/${encodeURIComponent(songId)}/worksheet.pdf?sections=${qs}`
 }
 
 /** Download practice PDF and open system preview (share / print from there). */

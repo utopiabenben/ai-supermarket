@@ -1,244 +1,171 @@
 <template>
   <view class="page home">
-    <!-- 顶部问候 + 成就条（Babilala / Duo 式） -->
-    <view class="topbar">
-      <view class="greet">
-        <text class="hi">嗨，{{ displayName }}</text>
-        <text class="brand">英语小岛</text>
-      </view>
-      <view class="stats">
-        <view class="stat s-star">
-          <text class="stat-ico">⭐</text>
-          <text class="stat-n">{{ starCount }}</text>
+    <view class="content">
+      <view class="greeting">
+        <view class="greet-left">
+          <text class="hello">嗨，欢迎回来</text>
+          <text class="title">英语小岛</text>
         </view>
-        <view class="stat s-fire">
-          <text class="stat-ico">🔥</text>
-          <text class="stat-n">{{ streakDays }}</text>
+        <view class="switch" role="group">
+          <view
+            class="switch-btn"
+            :class="{ on: stage === 'preschool' }"
+            @tap="setStage('preschool')"
+          >低幼</view>
+          <view
+            class="switch-btn"
+            :class="{ on: stage === 'primary' }"
+            @tap="setStage('primary')"
+          >小学</view>
         </view>
       </view>
-    </view>
 
-    <!-- 主英雄区：IP + 气泡 + 继续学习（口语剧场 / 伴鱼主入口） -->
-    <view class="hero-scene">
-      <image class="mascot" src="/static/cartoon/mascot-owl.jpg" mode="aspectFill" />
-      <view class="hero-side">
-        <view class="bubble">
-          <text class="bubble-txt">{{ bubbleText }}</text>
+      <view class="resume" @tap="openPrimary">
+        <image class="owl" src="/static/library/owl.png" mode="aspectFill" />
+        <view class="resume-text">
+          <view class="bubble">继续刚才的学习吧～</view>
+          <text class="topic">{{ stageCfg.topic }}</text>
+          <text class="sub">{{ lastLearnText }}</text>
+          <button class="green" type="button" @tap.stop="openPrimary">继续学习</button>
         </view>
-        <view class="level-bar">
-          <view class="level-meta">
-            <text class="lv">{{ learning.goal.currentLevel }}</text>
-            <text class="theme">{{ learning.currentLevelMeta?.weekTheme || '冒险周' }}</text>
+      </view>
+
+      <view class="feature" @tap="go('/pages/learn/word-game')">
+        <view class="feature-left">
+          <text class="eyebrow">词汇学习</text>
+          <text class="feature-h2">{{ stageCfg.vocabTitle }}</text>
+          <text class="feature-p">认一认 · 听一听 · 读一读</text>
+        </view>
+        <view class="start">开始</view>
+      </view>
+
+      <view class="section-head">
+        <text class="section-h2">英语学习库</text>
+        <text class="section-span">点一张卡片开玩</text>
+      </view>
+
+      <view class="tiles">
+        <view class="tile" @tap="go('/pages/learn/word-game')">
+          <image class="tile-image" src="/static/library/cards.png" mode="aspectFill" />
+          <view class="tile-copy">
+            <text class="tile-strong">英语卡片</text>
+            <text class="tile-small">{{ stageCfg.cardsSub }}</text>
           </view>
-          <view class="bar-track">
-            <view class="bar-fill" :style="{ width: progressPct + '%' }" />
-          </view>
-          <text class="bar-hint">本周进度 {{ doneCount }}/{{ totalCount }}</text>
         </view>
-        <button class="btn-primary continue" @click="openPrimary">
-          {{ primaryCta }}
-        </button>
+        <view class="tile music" @tap="go('/pages/songs/list')">
+          <image class="tile-image" src="/static/library/music.png" mode="aspectFill" />
+          <view class="tile-copy">
+            <text class="tile-strong">歌曲乐园</text>
+            <text class="tile-small">{{ stageCfg.musicSub }}</text>
+          </view>
+        </view>
       </view>
-    </view>
 
-    <!-- 今日主课大卡 -->
-    <view v-if="today" class="mission" @click="openToday">
-      <view class="mission-left">
-        <text class="mission-kicker">今日任务</text>
-        <text class="mission-title">{{ today.title }}</text>
-        <text class="mission-meta">约 {{ today.durationMin }} 分钟 · {{ statusLabel(today.status) }}</text>
-      </view>
-      <view class="mission-go">
-        <text class="mission-go-txt">开始</text>
-      </view>
-    </view>
-
-    <!-- 玩法岛：横向大卡（伴鱼岛屿分区） -->
-    <view class="sec-head">
-      <text class="section">玩法岛</text>
-      <text class="sec-sub">点一张卡片开玩</text>
-    </view>
-    <view class="islands">
       <view
-        v-for="m in modules.slice(0, 3)"
-        :key="m.path"
-        class="island"
-        :class="m.tone"
-        @click="go(m.path)"
+        v-if="stage === 'primary'"
+        class="textbook"
+        @tap="go('/pages/learn/textbook')"
       >
-        <image class="island-art" :src="m.icon" mode="aspectFill" />
-        <text class="island-title">{{ m.name }}</text>
-        <text class="island-sub">{{ m.desc }}</text>
+        <image class="tb-img" src="/static/library/textbook.png" mode="aspectFill" />
+        <view class="tb-mid">
+          <text class="tb-strong">课本枢纽</text>
+          <text class="tb-sub">单词 · 词组 · 跟读 · 跟唱 · 打印</text>
+        </view>
+        <text class="arrow">›</text>
       </view>
-    </view>
 
-    <!-- 快捷入口 2×2 -->
-    <view class="sec-head">
-      <text class="section">快捷入口</text>
-    </view>
-    <view class="quick">
-      <view class="qcard q-blue" @click="go('/pages/learn/assessment')">
-        <image class="q-ico" src="/static/cartoon/icon-assess.jpg" mode="aspectFill" />
-        <view class="q-copy">
-          <text class="q-title">能力测评</text>
-          <text class="q-sub">找起点</text>
+      <view class="section-head">
+        <text class="section-h2">英语测评</text>
+      </view>
+      <view class="assessments">
+        <view class="assessment" @tap="go('/pages/learn/assessment')">
+          <image class="a-img" src="/static/library/assess-ability.png" mode="aspectFill" />
+          <view class="a-mid">
+            <text class="a-strong">能力测评</text>
+            <text class="a-sub">学生英语水平</text>
+          </view>
+        </view>
+        <view class="assessment a2" @tap="go('/pages/parent/parent')">
+          <image class="a-img" src="/static/library/assess-parent.png" mode="aspectFill" />
+          <view class="a-mid">
+            <text class="a-strong">认知测评</text>
+            <text class="a-sub">家长英语认知</text>
+          </view>
         </view>
       </view>
-      <view class="qcard q-green" @click="go('/pages/learn/week-plan')">
-        <image class="q-ico" src="/static/cartoon/icon-week.jpg" mode="aspectFill" />
-        <view class="q-copy">
-          <text class="q-title">周计划</text>
-          <text class="q-sub">七天闯关</text>
-        </view>
-      </view>
-      <view class="qcard q-yellow" @click="go('/pages/learn/textbook')">
-        <image class="q-ico" src="/static/cartoon/icon-learn.jpg" mode="aspectFill" />
-        <view class="q-copy">
-          <text class="q-title">课本枢纽</text>
-          <text class="q-sub">听说词绘本</text>
-        </view>
-      </view>
-      <view class="qcard q-lilac" @click="go('/pages/learn/level-map')">
-        <image class="q-ico" src="/static/cartoon/icon-map.jpg" mode="aspectFill" />
-        <view class="q-copy">
-          <text class="q-title">成长地图</text>
-          <text class="q-sub">L1–L8</text>
-        </view>
-      </view>
-    </view>
 
-    <!-- 家长入口（次级） -->
-    <view class="parent-row" @click="go('/pages/parent/parent')">
-      <image class="parent-ico" src="/static/cartoon/icon-parent.jpg" mode="aspectFill" />
-      <view class="parent-copy">
-        <text class="parent-title">家长小屋</text>
-        <text class="parent-sub">复核 · 升等 · 订阅</text>
-      </view>
-      <text class="parent-arrow">›</text>
+      <text class="notice" @longpress="onLogout">AI英语无痛学习库</text>
     </view>
-
-    <view class="vip-row">
-      <text class="vip-label">学习权益</text>
-      <text class="chip" :class="platform.hasLearning ? 'green' : 'gray'">
-        {{ platform.hasLearning ? '已开通' : '未开通' }}
-      </text>
-    </view>
-
-    <text class="logout" @click="onLogout">退出登录</text>
   </view>
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { onShow } from '@dcloudio/uni-app'
 import { activityRoute } from '@/data/curriculum'
-import type { TaskStatus } from '@/types/learning'
 import { ensureAccess } from '@/utils/guard'
 import { useLearningStore } from '@/stores/learning'
 import { usePlatformStore } from '@/stores/platform'
 
+type Stage = 'preschool' | 'primary'
+const STAGE_KEY = 'english-library-stage'
+
 const platform = usePlatformStore()
 const learning = useLearningStore()
+const stage = ref<Stage>('primary')
 
-const modules = [
-  {
-    path: '/pages/songs/list',
-    name: '歌曲乐园',
-    desc: '30 首儿歌跟唱',
-    icon: '/static/cartoon/icon-songs.jpg',
-    tone: 'coral',
+const stageConfig = {
+  preschool: {
+    topic: '动物与我的朋友',
+    lastFallback: '上次学习：动物卡片',
+    vocabTitle: '低幼启蒙词汇',
+    cardsSub: '看图片 · 听发音',
+    musicSub: '英语启蒙儿歌',
   },
-  {
-    path: '/pages/learn/week-plan',
-    name: '周计划岛',
-    desc: '每天一小关',
-    icon: '/static/cartoon/icon-week.jpg',
-    tone: 'green',
+  primary: {
+    topic: '动物与我的朋友',
+    lastFallback: '上次学习：动物词汇',
+    vocabTitle: '小学考纲词汇',
+    cardsSub: '看图认词 · 单词发音',
+    musicSub: '30首儿歌跟唱',
   },
-  {
-    path: '/pages/learn/level-map',
-    name: '成长地图',
-    desc: 'L1 到 L8',
-    icon: '/static/cartoon/icon-map.jpg',
-    tone: 'lilac',
-  },
-  {
-    path: '/pages/learn/textbook',
-    name: '课本枢纽',
-    desc: '听说词绘本',
-    icon: '/static/cartoon/icon-learn.jpg',
-    tone: 'lemon',
-  },
-]
+} as const
 
-const displayName = computed(() => {
-  const raw = (platform.displayName || '').trim()
-  const cleaned = raw
-    .replace(/^(演示租户|Demo\s*Tenant)\s*\S*/i, '')
-    .replace(/\b(Admin|Owner)\b/i, '')
-    .trim()
-  return cleaned || learning.child.nick || '小朋友'
-})
-
-const today = computed(() => learning.todayActivity)
-const totalCount = computed(() => learning.activities.length || 7)
-const doneCount = computed(
-  () => learning.activities.filter((a) => a.status === 'mastered' || a.status === 'completed_unverified').length,
-)
-const progressPct = computed(() => {
-  if (!totalCount.value) return 8
-  return Math.max(8, Math.round((doneCount.value / totalCount.value) * 100))
-})
-const starCount = computed(() => learning.activities.filter((a) => a.status === 'mastered').length)
-const streakDays = computed(() => {
-  const set = new Set(
-    learning.activities
-      .filter((a) => a.status !== 'not_started')
-      .map((a) => a.dayIndex),
-  )
-  return Math.max(1, set.size)
-})
-const bubbleText = computed(() => {
-  if (!today.value) return '今天也来小岛玩一会儿吧！'
-  if (today.value.status === 'mastered') return '今天任务完成啦，去玩一首歌？'
-  if (today.value.status === 'in_progress') return '继续刚才的任务吧～'
-  return '准备好了吗？我们开始今日任务！'
-})
-const primaryCta = computed(() => {
-  if (!today.value) return '去学习大厅'
-  if (today.value.status === 'mastered') return '去歌曲乐园'
-  if (today.value.status === 'in_progress') return '继续学习'
-  return '开始今日任务'
+const stageCfg = computed(() => stageConfig[stage.value])
+const lastLearnText = computed(() => {
+  const a = learning.todayActivity
+  if (a?.title) return `上次学习：${a.title}`
+  return stageCfg.value.lastFallback
 })
 
 onShow(async () => {
+  const saved = uni.getStorageSync(STAGE_KEY)
+  if (saved === 'preschool' || saved === 'primary') stage.value = saved
   const ok = await ensureAccess('/pages/home/home')
   if (!ok) return
   await platform.refreshEntitlements()
 })
 
-function statusLabel(s: TaskStatus) {
-  const map: Record<TaskStatus, string> = {
-    not_started: '未开始',
-    in_progress: '进行中',
-    completed_unverified: '待复核',
-    needs_review: '需再练',
-    mastered: '已掌握',
+function setStage(s: Stage) {
+  stage.value = s
+  try {
+    uni.setStorageSync(STAGE_KEY, s)
+  } catch {
+    /* ignore */
   }
-  return map[s]
 }
 
 function openToday() {
-  const a = today.value
+  const a = learning.todayActivity
   if (!a) return
   if (a.status === 'not_started') learning.setActivityStatus(a.activityId, 'in_progress')
   uni.navigateTo({ url: activityRoute(a) })
 }
 
 function openPrimary() {
-  const a = today.value
+  const a = learning.todayActivity
   if (!a || a.status === 'mastered') {
-    go(a?.status === 'mastered' ? '/pages/songs/list' : '/pages/learn/textbook')
+    go(stage.value === 'preschool' ? '/pages/songs/list' : '/pages/learn/textbook')
     return
   }
   openToday()
@@ -264,367 +191,347 @@ function onLogout() {
 </script>
 
 <style scoped>
-.topbar {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  margin-bottom: 20rpx;
+/* 1:1 对齐 AI_English_Learning_Library.html（414 设计宽 → rpx≈px×1.81，取整） */
+.home {
+  color: #26394a;
+  padding: 0 !important;
+  background:
+    radial-gradient(ellipse at 98% 13%, #f8fdff 0%, transparent 29%),
+    radial-gradient(ellipse at 2% 11%, #d1e6c8 0%, transparent 25%),
+    linear-gradient(180deg, #a0dcfa 0%, #e3f4fb 53%, #edf8ef 100%) !important;
 }
-.hi {
-  display: block;
-  font-size: 26rpx;
-  font-weight: 700;
-  color: #1f6fad;
-}
-.brand {
-  display: block;
-  margin-top: 4rpx;
-  font-size: 44rpx;
-  font-weight: 900;
-  color: var(--c-ink);
-  letter-spacing: -1rpx;
-}
-.stats {
-  display: flex;
-  gap: 10rpx;
-}
-.stat {
-  display: flex;
-  align-items: center;
-  gap: 6rpx;
-  padding: 10rpx 16rpx;
-  border-radius: 999rpx;
-  background: rgba(255, 255, 255, 0.92);
-  box-shadow: 0 8rpx 20rpx rgba(39, 54, 79, 0.08);
-}
-.s-star {
-  background: #fff6cc;
-}
-.s-fire {
-  background: #ffe8e0;
-}
-.stat-ico {
-  font-size: 24rpx;
-}
-.stat-n {
-  font-size: 24rpx;
-  font-weight: 900;
-  color: var(--c-ink);
+.content {
+  padding: 29rpx 29rpx 44rpx;
+  box-sizing: border-box;
 }
 
-.hero-scene {
+.greeting {
   display: flex;
-  gap: 18rpx;
-  padding: 20rpx;
-  margin-bottom: 22rpx;
-  background: rgba(255, 255, 255, 0.92);
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 24rpx;
+  gap: 14rpx;
+}
+.hello {
+  color: #347da6;
+  font-weight: 600;
+  font-size: 24rpx;
+  margin-bottom: 5rpx;
+  display: block;
+}
+.title {
+  font-size: 45rpx;
+  line-height: 1.2;
+  margin: 0;
+  font-weight: 750;
+  letter-spacing: 0.7rpx;
+  display: block;
+  color: #26394a;
+}
+.switch {
+  display: flex;
+  align-items: center;
+  gap: 4rpx;
+  background: rgba(255, 255, 255, 0.68);
+  border: 2rpx solid #fff;
+  padding: 5rpx;
   border-radius: 40rpx;
-  box-shadow: 0 18rpx 40rpx rgba(39, 54, 79, 0.1);
-}
-.mascot {
-  width: 220rpx;
-  height: 260rpx;
-  border-radius: 32rpx;
+  white-space: nowrap;
   flex-shrink: 0;
-  background: #d9f1ff;
 }
-.hero-side {
-  flex: 1;
+.switch-btn {
+  background: transparent;
+  border-radius: 31rpx;
+  padding: 11rpx 18rpx;
+  font-size: 22rpx;
+  color: #587185;
+  font-weight: 600;
+}
+.switch-btn.on {
+  background: #fff;
+  color: #2879a6;
+  box-shadow: 0 4rpx 13rpx rgba(80, 127, 152, 0.114);
+}
+
+.resume {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  gap: 18rpx;
+  padding: 18rpx;
+  background: #fff;
+  border: 2rpx solid #fff;
+  border-radius: 43rpx;
+  box-shadow: 0 9rpx 27rpx rgba(99, 141, 165, 0.086);
+  align-items: stretch;
+}
+.owl {
+  width: 100%;
+  height: 100%;
+  min-height: 239rpx;
+  border-radius: 27rpx;
+  display: block;
+  background: #e8f4ff;
+}
+.resume-text {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 11rpx;
 }
 .bubble {
-  position: relative;
-  padding: 16rpx 18rpx;
-  background: #e5f4ff;
-  border-radius: 24rpx;
-}
-.bubble::after {
-  content: '';
-  position: absolute;
-  left: -10rpx;
-  top: 28rpx;
-  width: 0;
-  height: 0;
-  border-top: 10rpx solid transparent;
-  border-bottom: 10rpx solid transparent;
-  border-right: 12rpx solid #e5f4ff;
-}
-.bubble-txt {
+  background: #e4f3fc;
+  color: #347da6;
   font-size: 24rpx;
+  font-weight: 650;
+  padding: 16rpx 18rpx;
+  border-radius: 22rpx;
+}
+.topic {
   font-weight: 700;
-  color: #1f6fad;
-  line-height: 1.4;
+  font-size: 29rpx;
+  line-height: 1.35;
+  color: #26394a;
 }
-.level-bar {
-  margin: 14rpx 0 12rpx;
-}
-.level-meta {
-  display: flex;
-  align-items: baseline;
-  gap: 10rpx;
-  margin-bottom: 8rpx;
-}
-.lv {
-  font-size: 28rpx;
-  font-weight: 900;
-  color: var(--c-ink);
-}
-.theme {
+.sub {
   font-size: 22rpx;
-  font-weight: 700;
-  color: var(--c-muted);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  color: #74879a;
+  line-height: 1.4;
+  margin-top: 0;
+  font-weight: 400;
 }
-.bar-track {
-  height: 16rpx;
-  border-radius: 999rpx;
-  background: #e8eef6;
-  overflow: hidden;
-}
-.bar-fill {
-  height: 100%;
-  border-radius: 999rpx;
-  background: linear-gradient(90deg, #7ed957, #58cc02);
-}
-.bar-hint {
-  display: block;
-  margin-top: 8rpx;
-  font-size: 20rpx;
-  font-weight: 700;
-  color: var(--c-muted);
-}
-.continue {
+.green {
   width: 100%;
-  height: 72rpx;
-  line-height: 72rpx;
-  font-size: 28rpx;
-  margin: 0;
+  min-height: 69rpx;
+  line-height: 69rpx;
+  border-radius: 34rpx;
+  color: #fff;
+  background: linear-gradient(#82d44a, #49b600);
+  box-shadow: inset 0 -5rpx 0 #389800;
+  font-size: 27rpx;
+  font-weight: 750;
+  letter-spacing: 2rpx;
+  margin-top: 4rpx;
   padding: 0;
 }
+.green::after {
+  border: none;
+}
+.green:active {
+  transform: scale(0.985);
+}
 
-.mission {
+.feature {
+  margin-top: 22rpx;
+  background: linear-gradient(112deg, #ff9b43, #ff686c);
+  color: #fff;
+  border-radius: 38rpx;
+  min-height: 170rpx;
+  padding: 25rpx 27rpx;
   display: flex;
   align-items: center;
-  gap: 16rpx;
-  padding: 28rpx;
-  margin-bottom: 28rpx;
-  border-radius: 36rpx;
-  background: linear-gradient(135deg, #ff9f43 0%, #ff6b6b 100%);
-  box-shadow: 0 16rpx 32rpx rgba(255, 107, 107, 0.28);
-  color: #fff;
+  justify-content: space-between;
+  gap: 18rpx;
+  box-shadow: 0 13rpx 31rpx rgba(244, 139, 109, 0.157);
 }
-.mission-left {
-  flex: 1;
-  min-width: 0;
+.feature:active {
+  transform: scale(0.985);
 }
-.mission-kicker {
-  display: block;
+.eyebrow {
   font-size: 22rpx;
-  font-weight: 800;
-  opacity: 0.9;
-}
-.mission-title {
+  font-weight: 650;
+  opacity: 0.95;
+  margin-bottom: 9rpx;
   display: block;
-  margin-top: 8rpx;
+}
+.feature-h2 {
   font-size: 34rpx;
-  font-weight: 900;
-}
-.mission-meta {
+  line-height: 1.25;
+  margin: 0 0 7rpx;
+  font-weight: 750;
   display: block;
-  margin-top: 8rpx;
+}
+.feature-p {
   font-size: 22rpx;
-  font-weight: 700;
-  opacity: 0.92;
+  margin: 0;
+  opacity: 0.96;
+  display: block;
 }
-.mission-go {
-  padding: 16rpx 28rpx;
+.start {
+  border-radius: 45rpx;
   background: #fff;
-  border-radius: 999rpx;
-  box-shadow: 0 6rpx 0 rgba(0, 0, 0, 0.12);
-}
-.mission-go-txt {
-  font-size: 26rpx;
-  font-weight: 900;
-  color: #e85d2a;
+  color: #e57847;
+  padding: 18rpx 27rpx;
+  font-size: 25rpx;
+  font-weight: 750;
+  box-shadow: 0 5rpx 13rpx rgba(213, 99, 80, 0.149);
+  flex-shrink: 0;
 }
 
-.sec-head {
+.section-head {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  margin: 8rpx 0 16rpx;
-}
-.sec-sub {
-  font-size: 22rpx;
-  font-weight: 700;
-  color: var(--c-muted);
-}
-
-.islands {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
   gap: 14rpx;
-  margin-bottom: 28rpx;
+  margin: 31rpx 0 16rpx;
 }
-.island {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  padding: 0 0 16rpx;
-  border-radius: 28rpx;
-  box-sizing: border-box;
-  overflow: hidden;
-  box-shadow: 0 14rpx 28rpx rgba(39, 54, 79, 0.1);
+.section-h2 {
+  font-size: 33rpx;
+  margin: 0;
+  font-weight: 750;
+  color: #26394a;
 }
-.island.coral {
-  background: linear-gradient(160deg, #ffe8e8, #ffc9c9);
-}
-.island.green {
-  background: linear-gradient(160deg, #e5fbea, #c4f5d0);
-}
-.island.lilac {
-  background: linear-gradient(160deg, #eee9ff, #d9d0ff);
-}
-.island.lemon {
-  background: linear-gradient(160deg, #fff6cc, #ffe98a);
-}
-.island-art {
-  width: 100%;
-  height: 210rpx;
-  display: block;
-  background: #fff;
-}
-.island-title {
-  display: block;
-  margin-top: 12rpx;
-  padding: 0 12rpx;
-  font-size: 26rpx;
-  font-weight: 900;
-  color: var(--c-ink);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.island-sub {
-  display: block;
-  margin-top: 4rpx;
-  padding: 0 12rpx;
-  font-size: 20rpx;
-  font-weight: 700;
-  color: var(--c-muted);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+.section-span {
+  font-size: 22rpx;
+  color: #758a9c;
 }
 
-.quick {
+.tiles {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16rpx;
-  margin-bottom: 20rpx;
 }
-.qcard {
-  display: flex;
-  align-items: center;
-  gap: 14rpx;
-  padding: 18rpx;
-  border-radius: 28rpx;
-  box-shadow: 0 12rpx 24rpx rgba(39, 54, 79, 0.08);
+.tile {
+  text-align: left;
+  border-radius: 27rpx;
+  overflow: hidden;
+  padding: 0;
+  box-shadow: 0 9rpx 18rpx rgba(112, 138, 155, 0.082);
+  background: #f9e0b5;
+  display: block;
+  width: 100%;
+}
+.tile.music {
+  background: #fbd4d5;
+}
+.tile:active {
+  transform: scale(0.985);
+}
+.tile-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.65;
   background: #fff;
 }
-.qcard:active {
-  transform: scale(0.98);
-}
-.q-blue {
-  background: linear-gradient(135deg, #fff, #e5f4ff);
-}
-.q-green {
-  background: linear-gradient(135deg, #fff, #e5fbea);
-}
-.q-yellow {
-  background: linear-gradient(135deg, #fff, #fff6cc);
-}
-.q-lilac {
-  background: linear-gradient(135deg, #fff, #eee9ff);
-}
-.q-ico {
-  width: 72rpx;
-  height: 72rpx;
-  border-radius: 20rpx;
-  flex-shrink: 0;
-}
-.q-title {
+.tile-copy {
+  padding: 16rpx 18rpx 18rpx;
   display: block;
-  font-size: 26rpx;
-  font-weight: 900;
-  color: var(--c-ink);
 }
-.q-sub {
+.tile-strong {
   display: block;
-  margin-top: 4rpx;
-  font-size: 20rpx;
-  font-weight: 700;
-  color: var(--c-muted);
+  font-size: 27rpx;
+  line-height: 1.3;
+  margin-bottom: 5rpx;
+  font-weight: 750;
+  color: #26394a;
 }
-
-.parent-row {
-  display: flex;
-  align-items: center;
-  gap: 16rpx;
-  padding: 18rpx 20rpx;
-  margin-bottom: 16rpx;
-  background: linear-gradient(120deg, #e3fbf6, #fff);
-  border-radius: 28rpx;
-  box-shadow: 0 12rpx 24rpx rgba(39, 54, 79, 0.08);
-}
-.parent-ico {
-  width: 72rpx;
-  height: 72rpx;
-  border-radius: 20rpx;
-}
-.parent-copy {
-  flex: 1;
-}
-.parent-title {
+.tile-small {
   display: block;
-  font-size: 28rpx;
-  font-weight: 900;
-}
-.parent-sub {
-  display: block;
-  margin-top: 4rpx;
   font-size: 22rpx;
-  font-weight: 700;
-  color: var(--c-muted);
-}
-.parent-arrow {
-  font-size: 40rpx;
-  color: #b7c4d8;
-  font-weight: 300;
+  color: #78899a;
+  font-weight: 600;
 }
 
-.vip-row {
+.textbook {
+  margin-top: 16rpx;
+  border-radius: 27rpx;
+  background: linear-gradient(110deg, #fff5d8, #fff0ad);
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 8rpx 4rpx 4rpx;
+  gap: 20rpx;
+  width: 100%;
+  text-align: left;
+  padding: 18rpx;
+  box-sizing: border-box;
 }
-.vip-label {
-  font-size: 24rpx;
-  font-weight: 800;
-  color: var(--c-muted);
+.textbook:active {
+  transform: scale(0.985);
 }
-.logout {
+.tb-img {
+  width: 96rpx;
+  height: 96rpx;
+  object-fit: cover;
+  border-radius: 18rpx;
+  flex-shrink: 0;
+  background: #fff;
+}
+.tb-mid {
+  flex: 1;
+  min-width: 0;
+}
+.tb-strong {
   display: block;
-  margin-top: 18rpx;
-  text-align: center;
+  font-size: 27rpx;
+  margin-bottom: 5rpx;
+  font-weight: 750;
+  color: #26394a;
+}
+.tb-sub {
+  display: block;
+  font-size: 22rpx;
+  color: #74879a;
+  line-height: 1.4;
+}
+.arrow {
+  margin-left: auto;
+  color: #8b927e;
+  font-size: 40rpx;
+  line-height: 1;
+}
+
+.assessments {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+}
+.assessment {
+  background: rgba(248, 252, 255, 0.85);
+  display: flex;
+  align-items: center;
+  gap: 13rpx;
+  min-height: 105rpx;
+  padding: 16rpx;
+  border-radius: 27rpx;
+  text-align: left;
+  box-sizing: border-box;
+}
+.assessment.a2 {
+  background: #eff8e7;
+}
+.assessment:active {
+  transform: scale(0.985);
+}
+.a-img {
+  width: 63rpx;
+  height: 63rpx;
+  border-radius: 14rpx;
+  flex-shrink: 0;
+  background: #fff;
+}
+.a-mid {
+  min-width: 0;
+}
+.a-strong {
+  display: block;
   font-size: 24rpx;
-  font-weight: 700;
-  color: var(--c-muted);
+  white-space: nowrap;
+  font-weight: 750;
+  color: #26394a;
+  margin-bottom: 5rpx;
+}
+.a-sub {
+  display: block;
+  font-size: 20rpx;
+  color: #74879a;
+  line-height: 1.4;
+}
+
+.notice {
+  font-size: 20rpx;
+  color: #7f969e;
+  text-align: center;
+  margin: 27rpx 0 0;
+  display: block;
 }
 </style>

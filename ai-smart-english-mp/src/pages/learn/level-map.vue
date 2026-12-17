@@ -37,13 +37,18 @@ onShow(async () => {
 })
 
 function onTap(levelId: LevelId, unlocked: boolean) {
-  if (!unlocked && levelId !== learning.goal.currentLevel) {
-    uni.showToast({ title: `${levelId} 尚未解锁`, icon: 'none' })
+  if (!unlocked) {
+    uni.showToast({ title: `${levelId} 尚未解锁，请先完成当前等级`, icon: 'none' })
+    return
+  }
+  if (levelId === learning.goal.currentLevel) {
+    uni.navigateTo({ url: '/pages/learn/week-plan' })
     return
   }
   uni.showModal({
-    title: `进入 ${levelId}？`,
-    content: '将加载该等级一周任务（演示可切换）',
+    title: `切换到 ${levelId}？`,
+    content: '将加载该等级的一周学习任务。已解锁等级可以复习。',
+    confirmText: '进入',
     success: (res) => {
       if (!res.confirm) return
       const r = learning.switchToLevel(levelId)

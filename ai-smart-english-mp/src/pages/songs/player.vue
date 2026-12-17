@@ -31,7 +31,27 @@
             :disabled="!audioReady || singAssessing"
             @tap.stop="onSingTap"
           >
-            {{ singRecording ? '结束跟唱' : '开始跟唱' }}
+            {{ singMicLabel }}
+          </button>
+        </view>
+        <view class="controls-row mode-row">
+          <button
+            class="mode-chip"
+            type="button"
+            :class="{ on: singMode === 'follow' }"
+            :disabled="singRecording"
+            @tap.stop="singMode = 'follow'"
+          >
+            逐字跟唱
+          </button>
+          <button
+            class="mode-chip"
+            type="button"
+            :class="{ on: singMode === 'free' }"
+            :disabled="singRecording"
+            @tap.stop="singMode = 'free'"
+          >
+            伴奏自唱
           </button>
         </view>
         <view class="controls-row">
@@ -93,7 +113,7 @@
 
       <!-- 默认：跟唱 / 歌词 -->
       <view v-if="panel === 'sing'" class="panel">
-        <text class="follow-tip">点整句可重播；点单词可发音；跟唱会放背景音乐</text>
+        <text class="follow-tip">{{ singModeTip }}</text>
         <view v-if="loadingAudio && !audioReady" class="progress-wrap">
           <view class="progress-track">
             <view class="progress-fill" :style="{ width: downloadPct + '%' }" />
@@ -107,8 +127,9 @@
             <text v-for="i in 3" :key="i" class="star">{{ i <= (singStars || 0) ? '⭐' : '☆' }}</text>
           </view>
           <text v-if="singTranscript" class="sing-heard">听到：{{ singTranscript }}</text>
+          <view v-if="singWordSummary" class="sing-word-summary">{{ singWordSummary }}</view>
           <button
-            v-if="hasNextLine"
+            v-if="singMode === 'follow' && hasNextLine"
             class="ctrl-btn primary ghost-full"
             type="button"
             @tap.stop="goNextSingLine"
@@ -132,6 +153,8 @@
                 key: w.key,
                 on: w.word && wordIndexInLine(Math.max(0, activeIdx), wi) === activeWordIdx,
                 done: w.word && wordIndexInLine(Math.max(0, activeIdx), wi) < activeWordIdx,
+                ok: wordVerdict(Math.max(0, activeIdx), wi) === 'ok',
+                bad: wordVerdict(Math.max(0, activeIdx), wi) === 'bad',
               }"
               @tap.stop="onWordTap(w)"
               >{{ w.text }}</text
@@ -161,7 +184,12 @@
                 v-for="(w, wi) in lineParts[idx]"
                 :key="wi"
                 class="lw"
-                :class="{ key: w.key, on: idx === activeIdx && w.word && wordIndexInLine(idx, wi) === activeWordIdx }"
+                :class="{
+                  key: w.key,
+                  on: idx === activeIdx && w.word && wordIndexInLine(idx, wi) === activeWordIdx,
+                  ok: wordVerdict(idx, wi) === 'ok',
+                  bad: wordVerdict(idx, wi) === 'bad',
+                }"
                 @tap.stop="onWordTap(w)"
                 >{{ w.text }}</text
               >
@@ -201,7 +229,7 @@
       <view v-else class="panel">
         <view class="panel-back" @tap="panel = 'sing'">← 回歌曲</view>
         <text class="section">歌曲填空</text>
-        <text class="hint">在空格里填英文单词，填完点「检查答案」；喇叭可听原句</text>
+        <text class="hint">填英文单词后点「检查答案」：对的绿色 ✓，错的红色 ✗ 并显示正确答案</text>
         <view v-if="!blankExercises.length" class="empty">本首暂无可填空句</view>
 
         <view v-for="ex in blankExercises" :key="ex.lineIdx" class="blank-card">
@@ -212,39 +240,53 @@
           <view class="blank-line">
             <template v-for="(p, pi) in ex.parts" :key="pi">
               <text v-if="p.type === 'text'" class="blank-text">{{ p.text }}</text>
-              <input
-                v-else
-                class="blank-input"
-                :class="{
-                  ok: blankChecked && blankResults[p.slotKey] === true,
-                  bad: blankChecked && blankResults[p.slotKey] === false,
-                }"
-                type="text"
-                :value="blankAnswers[p.slotKey] || ''"
-                :disabled="blankChecked"
-                placeholder=""
-                @input="onBlankInput(p.slotKey, $event)"
-              />
+              <view v-else class="blank-slot">
+                <input
+                  class="blank-input"
+                  :class="{
+                    ok: blankChecked && blankResults[p.slotKey] === true,
+                    bad: blankChecked && blankResults[p.slotKey] === false,
+                  }"
+                  :style="blankInputStyle(p.slotKey)"
+                  type="text"
+                  :value="blankAnswers[p.slotKey] || ''"
+                  placeholder="____"
+                  @input="onBlankInput(p.slotKey, $event)"
+                />
+                <text
+                  v-if="blankChecked"
+                  class="blank-mark"
+                  :class="{
+                    ok: blankResults[p.slotKey] === true,
+                    bad: blankResults[p.slotKey] === false,
+                  }"
+                >{{ blankResults[p.slotKey] ? '✓' : '✗' }}</text>
+              </view>
             </template>
           </view>
           <text class="blank-zh">{{ ex.zh }}</text>
-          <text
+          <view
             v-if="blankChecked && ex.slotKeys.some((k) => blankResults[k] === false)"
-            class="blank-ans"
+            class="blank-ans-row"
           >
-            正确答案：{{ ex.slotKeys.map((k) => blankAnswerMap[k]).join(' / ') }}
-          </text>
+            <text class="blank-ans-label">正确答案：</text>
+            <text
+              v-for="k in ex.slotKeys"
+              :key="k"
+              class="blank-ans-word"
+              :class="{ ok: blankResults[k] === true, bad: blankResults[k] === false }"
+            >{{ blankAnswerMap[k] }}</text>
+          </view>
+          <view v-else-if="blankChecked" class="blank-line-ok">本句全对 ✓</view>
         </view>
 
         <view v-if="blankExercises.length" class="blank-actions">
-          <button class="ctrl-btn primary" type="button" @tap="checkBlanks">
-            {{ blankChecked ? '再检查一次' : '检查答案' }}
-          </button>
+          <button class="ctrl-btn primary" type="button" @tap="checkBlanks">检查答案</button>
           <button class="ctrl-btn" type="button" @tap="resetBlanks">清空重填</button>
         </view>
-        <view v-if="blankChecked" class="blank-score">
-          对了 {{ blankCorrectCount }} / {{ blankTotalCount }} 个空
-          {{ blankCorrectCount === blankTotalCount ? ' · 全对！' : '' }}
+        <view v-if="blankChecked" class="blank-score" :class="{ all: blankCorrectCount === blankTotalCount }">
+          {{ blankCorrectCount === blankTotalCount ? '全对！' : '部分正确' }}
+          · {{ blankCorrectCount }} / {{ blankTotalCount }} 个空
         </view>
       </view>
     </template>
@@ -308,12 +350,16 @@ const scrollInto = ref('')
 const printOpen = ref(false)
 const printing = ref(false)
 const printSecs = ref({ vocab: true, phrases: true, blanks: true })
+const singMode = ref<'follow' | 'free'>('follow')
 const singRecording = ref(false)
 const singAssessing = ref(false)
 const singAssessMsg = ref('')
 const singStars = ref<number | null>(null)
 const singTranscript = ref('')
 const singHint = ref('')
+/** lineIdx -> wordIdx -> ok/bad */
+const wordVerdicts = ref<Record<number, Record<number, 'ok' | 'bad'>>>({})
+const singWordSummary = ref('')
 
 let singRecorder: UniApp.RecorderManager | null = null
 let singRecPath = ''
@@ -322,11 +368,64 @@ let singLineIdx = 0
 let singLineEnd = 0
 let singAutoStopTimer: ReturnType<typeof setTimeout> | null = null
 const SING_BGM_VOLUME = 0.48
+const FREE_BGM_VOLUME = 0.42
 const NORMAL_VOLUME = 1
 
 const hasNextLine = computed(
   () => lyrics.value.length > 0 && Math.max(0, activeIdx.value) < lyrics.value.length - 1,
 )
+
+const singMicLabel = computed(() => {
+  if (singRecording.value) return singMode.value === 'free' ? '结束录歌' : '结束跟唱'
+  return singMode.value === 'free' ? '开始录歌' : '开始跟唱'
+})
+
+const singModeTip = computed(() =>
+  singMode.value === 'free'
+    ? '伴奏自唱：放背景音乐并录音，唱完点结束；适合学会后再录'
+    : '逐字跟唱：唱完一句后，对的词变绿、错的词变红',
+)
+
+function wordVerdict(lineIdx: number, partIdx: number): 'ok' | 'bad' | '' {
+  const wi = wordIndexInLine(lineIdx, partIdx)
+  if (wi < 0) return ''
+  return wordVerdicts.value[lineIdx]?.[wi] || ''
+}
+
+function extractWords(text: string) {
+  return (text.match(/[A-Za-z']+/g) || []).map((w) => w.toLowerCase())
+}
+
+/** 用评测 matched/missed + transcript 给本句每个词打对错 */
+function applyWordVerdicts(
+  lineIdx: number,
+  reference: string,
+  matched: string[] = [],
+  missed: string[] = [],
+  transcript = '',
+) {
+  const refWords = extractWords(reference)
+  if (!refWords.length) return
+  const matchedSet = new Set(matched.map((w) => w.toLowerCase().replace(/[^a-z']/g, '')))
+  const missedSet = new Set(missed.map((w) => w.toLowerCase().replace(/[^a-z']/g, '')))
+  const heardWords = extractWords(transcript)
+  const heardSet = new Set(heardWords)
+  const map: Record<number, 'ok' | 'bad'> = {}
+  let okN = 0
+  refWords.forEach((w, i) => {
+    const clean = w.replace(/[^a-z']/g, '')
+    let verdict: 'ok' | 'bad'
+    if (matchedSet.has(clean)) verdict = 'ok'
+    else if (missedSet.has(clean)) verdict = 'bad'
+    else if (heardSet.has(clean)) verdict = 'ok'
+    else if (matchedSet.size || missedSet.size) verdict = 'bad'
+    else verdict = 'bad'
+    map[i] = verdict
+    if (verdict === 'ok') okN += 1
+  })
+  wordVerdicts.value = { ...wordVerdicts.value, [lineIdx]: map }
+  singWordSummary.value = `本句单词：对 ${okN} · 错 ${refWords.length - okN}`
+}
 
 function currentSingLineIdx() {
   return activeIdx.value >= 0 ? activeIdx.value : 0
@@ -359,24 +458,9 @@ function stopSingAlongMedia() {
   restoreSongVolume()
 }
 
-function ensureRecordAuth(): Promise<boolean> {
-  return new Promise((resolve) => {
-    uni.authorize({
-      scope: 'scope.record',
-      success: () => resolve(true),
-      fail: () => {
-        uni.showModal({
-          title: '需要麦克风',
-          content: '跟唱评分需要使用麦克风，请在设置中允许录音权限。',
-          confirmText: '去设置',
-          success: (res) => {
-            if (res.confirm) uni.openSetting({})
-          },
-        })
-        resolve(false)
-      },
-    })
-  })
+async function ensureRecordAuth() {
+  const { ensureRecordPermission } = await import('@/utils/privacy')
+  return ensureRecordPermission('跟唱评分需要使用麦克风，请在设置中允许录音权限。')
 }
 
 async function toggleSingAlong() {
@@ -408,25 +492,38 @@ async function toggleSingAlong() {
   activeIdx.value = idx
   scrollInto.value = 'L' + idx
   singLineIdx = idx
-  singLineEnd = tl?.end ?? (tl?.start ?? 0) + 5
+  const startAt = tl?.start ?? 0
+  const isFree = singMode.value === 'free'
+  // 伴奏自唱：从当前句唱到后几句；逐字跟唱：只录本句
+  const endIdx = isFree
+    ? Math.min(lyrics.value.length - 1, idx + 3)
+    : idx
+  const endTl = timeline.value[endIdx]
+  singLineEnd = endTl?.end ?? endTl?.start ?? startAt + (isFree ? 20 : 5)
 
   singAssessMsg.value = ''
   singStars.value = null
   singTranscript.value = ''
-  singHint.value = '背景音乐已起，跟着唱；结束可点按钮或等本句播完'
+  singWordSummary.value = ''
+  if (!isFree) {
+    const nextVerdicts = { ...wordVerdicts.value }
+    delete nextVerdicts[idx]
+    wordVerdicts.value = nextVerdicts
+  }
+  singHint.value = isFree
+    ? '伴奏已开，放开唱；结束点「结束录歌」'
+    : '背景音乐已起，跟着唱这一句；对错会标在单词上'
   singRecording.value = true
   singRecStartedAt = Date.now()
   singRecPath = ''
 
-  // 背景音乐：跳到本句开头，略降音量，边播边录
-  const startAt = tl?.start ?? 0
-  controller.setVolume(SING_BGM_VOLUME)
+  controller.setVolume(isFree ? FREE_BGM_VOLUME : SING_BGM_VOLUME)
   controller.seek(startAt)
   controller.play()
 
   const lineMs = Math.min(
-    18000,
-    Math.max(2500, Math.round((singLineEnd - startAt + 0.6) * 1000)),
+    isFree ? 60000 : 18000,
+    Math.max(2500, Math.round((singLineEnd - startAt + 0.8) * 1000)),
   )
   clearSingAutoStop()
   singAutoStopTimer = setTimeout(() => {
@@ -439,6 +536,12 @@ async function toggleSingAlong() {
     }
   }, lineMs)
 
+  const referenceLines = lyrics.value
+    .slice(idx, endIdx + 1)
+    .map((l) => l.en || '')
+    .filter(Boolean)
+  const reference = referenceLines.join(' ')
+
   rec.onStop(async (res) => {
     clearSingAutoStop()
     singRecording.value = false
@@ -450,7 +553,7 @@ async function toggleSingAlong() {
       return
     }
     singRecPath = res.tempFilePath
-    await runSingAssess(line.en || '')
+    await runSingAssess(reference, idx, endIdx)
   })
   rec.onError(() => {
     clearSingAutoStop()
@@ -464,7 +567,7 @@ async function toggleSingAlong() {
   try {
     rec.start({
       format: 'mp3',
-      duration: Math.min(20000, lineMs + 1000),
+      duration: Math.min(isFree ? 62000 : 20000, lineMs + 1000),
       sampleRate: 16000,
       numberOfChannels: 1,
     })
@@ -477,7 +580,7 @@ async function toggleSingAlong() {
   }
 }
 
-async function runSingAssess(reference: string) {
+async function runSingAssess(reference: string, fromIdx: number, toIdx: number) {
   if (!singRecPath) return
   singAssessing.value = true
   singAssessMsg.value = '正在评分…'
@@ -487,12 +590,24 @@ async function runSingAssess(reference: string) {
     if (r.degraded) {
       singAssessMsg.value = r.message || '评测暂不可用，可再唱一次或自评'
       singStars.value = null
+      // 降级：用 transcript 粗对齐当前句
+      if (r.transcript) {
+        applyWordVerdicts(fromIdx, lyrics.value[fromIdx]?.en || reference, [], [], r.transcript)
+      }
       return
     }
     singStars.value = r.stars ?? (r.pass ? 2 : 0)
     singTranscript.value = r.transcript || ''
     singAssessMsg.value =
       r.feedback || r.message || (r.pass ? '唱得不错！' : '再唱一遍会更好')
+
+    // 逐句上色（伴奏自唱覆盖所选多句）
+    for (let i = fromIdx; i <= toIdx; i++) {
+      const en = lyrics.value[i]?.en || ''
+      if (!en) continue
+      applyWordVerdicts(i, en, r.matched || [], r.missed || [], r.transcript || '')
+    }
+
     if (!markedComplete && (r.pass || (r.score ?? 0) >= 60)) {
       markedComplete = true
       learning.completeByRoute('songs', {
@@ -501,6 +616,7 @@ async function runSingAssess(reference: string) {
         evaluationSource: 'speech',
         rawAnswer: {
           songId: song.value?.id,
+          mode: singMode.value,
           line: reference,
           transcript: r.transcript,
         },
@@ -520,7 +636,11 @@ function goNextSingLine() {
   singAssessMsg.value = ''
   singStars.value = null
   singTranscript.value = ''
-  singHint.value = '点「开始跟唱」：音乐会从头句播放，你跟着唱'
+  singWordSummary.value = ''
+  singHint.value =
+    singMode.value === 'free'
+      ? '点「开始录歌」：伴奏响起后自唱'
+      : '点「开始跟唱」：唱完后单词会变绿/红'
   if (controller && audioReady.value && timeline.value[next]) {
     controller.seek(timeline.value[next].start)
   }
@@ -645,6 +765,15 @@ const blankCorrectCount = computed(
   () => Object.values(blankResults.value).filter(Boolean).length,
 )
 
+function blankInputStyle(slotKey: string) {
+  if (!blankChecked.value) return {}
+  const ok = blankResults.value[slotKey] === true
+  return {
+    color: ok ? '#1b5e20' : '#b71c1c',
+    fontWeight: '800',
+  }
+}
+
 function onBlankInput(slotKey: string, e: { detail?: { value?: string } }) {
   blankAnswers.value = {
     ...blankAnswers.value,
@@ -659,22 +788,28 @@ function onBlankInput(slotKey: string, e: { detail?: { value?: string } }) {
 function checkBlanks() {
   const map: Record<string, string> = {}
   const results: Record<string, boolean> = {}
+  let filled = 0
   for (const ex of blankExercises.value) {
     for (const p of ex.parts) {
       if (p.type !== 'blank') continue
       map[p.slotKey] = p.answer
       const got = (blankAnswers.value[p.slotKey] || '').trim().toLowerCase()
+      if (got) filled += 1
       results[p.slotKey] = got === p.answer.toLowerCase()
     }
+  }
+  if (!filled) {
+    uni.showToast({ title: '先填几个空再检查', icon: 'none' })
+    return
   }
   blankAnswerMap.value = map
   blankResults.value = results
   blankChecked.value = true
-  const ok = Object.values(results).filter(Boolean).length
+  const correct = Object.values(results).filter(Boolean).length
   const total = Object.keys(results).length
   uni.showToast({
-    title: ok === total ? '全对！' : `对了 ${ok}/${total}`,
-    icon: ok === total ? 'success' : 'none',
+    title: correct === total ? `全对！${correct}/${total}` : `对了 ${correct}/${total}`,
+    icon: correct === total ? 'success' : 'none',
   })
 }
 
@@ -1163,6 +1298,29 @@ onUnload(() => {
   opacity: 0.88;
   transform: scale(0.98);
 }
+.mode-row {
+  margin-top: 4rpx;
+}
+.mode-chip {
+  flex: 1;
+  margin: 0;
+  padding: 12rpx 0;
+  border-radius: 999rpx;
+  border: 2rpx solid #c5d3e4;
+  background: #fff;
+  font-size: 24rpx;
+  font-weight: 800;
+  color: var(--c-navy);
+  line-height: 1.2;
+}
+.mode-chip.on {
+  border-color: #1cb0f6;
+  background: #e8f7ff;
+  color: #0b6e99;
+}
+.mode-chip[disabled] {
+  opacity: 0.55;
+}
 .sing-hint {
   margin-top: 4rpx;
   font-size: 22rpx;
@@ -1197,6 +1355,28 @@ onUnload(() => {
   font-size: 22rpx;
   color: var(--c-muted);
   font-weight: 700;
+}
+.sing-word-summary {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  font-weight: 800;
+  color: #1f6fad;
+}
+.nw.ok,
+.lw.ok {
+  color: #1b5e20 !important;
+  background: #e8f5e9;
+  border-radius: 8rpx;
+  padding: 0 4rpx;
+}
+.nw.bad,
+.lw.bad {
+  color: #b71c1c !important;
+  background: #ffebee;
+  border-radius: 8rpx;
+  padding: 0 4rpx;
+  text-decoration: underline;
 }
 .progress-wrap {
   margin-top: 4rpx;
@@ -1437,14 +1617,20 @@ onUnload(() => {
   color: var(--c-navy);
   line-height: 1.6;
 }
+.blank-slot {
+  display: inline-flex;
+  align-items: center;
+  gap: 6rpx;
+  margin: 0 4rpx;
+}
 .blank-input {
   min-width: 120rpx;
   max-width: 220rpx;
   height: 56rpx;
   padding: 0 12rpx;
-  margin: 0 4rpx;
+  margin: 0;
   border-radius: 12rpx;
-  border: 2rpx solid #c5d3e4;
+  border: 3rpx solid #c5d3e4;
   background: #f7fbff;
   font-size: 26rpx;
   font-weight: 800;
@@ -1454,17 +1640,57 @@ onUnload(() => {
 .blank-input.ok {
   border-color: #58cc02;
   background: #edffe0;
+  color: #1b5e20;
 }
 .blank-input.bad {
-  border-color: #ff6b6b;
-  background: #fff0f0;
+  border-color: #e53935;
+  background: #ffebee;
+  color: #b71c1c;
 }
-.blank-ans {
-  display: block;
-  margin-top: 10rpx;
+.blank-mark {
+  font-size: 28rpx;
+  font-weight: 900;
+  line-height: 1;
+}
+.blank-mark.ok {
+  color: #2e7d32;
+}
+.blank-mark.bad {
+  color: #c62828;
+}
+.blank-ans-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10rpx;
+  margin-top: 12rpx;
+}
+.blank-ans-label {
   font-size: 22rpx;
   font-weight: 700;
-  color: #c62828;
+  color: var(--c-muted);
+}
+.blank-ans-word {
+  padding: 4rpx 12rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  font-weight: 800;
+  background: #eee;
+  color: var(--c-navy);
+}
+.blank-ans-word.ok {
+  background: #e8f5e9;
+  color: #1b5e20;
+}
+.blank-ans-word.bad {
+  background: #ffebee;
+  color: #b71c1c;
+}
+.blank-line-ok {
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  font-weight: 800;
+  color: #2e7d32;
 }
 .blank-actions {
   display: flex;
@@ -1477,5 +1703,8 @@ onUnload(() => {
   font-size: 28rpx;
   font-weight: 900;
   color: var(--c-navy);
+}
+.blank-score.all {
+  color: #2e7d32;
 }
 </style>

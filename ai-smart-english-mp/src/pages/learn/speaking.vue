@@ -1,6 +1,6 @@
 <template>
   <view class="page">
-    <text class="chip">口语跟读</text>
+    <text class="chip">口语练习</text>
     <text class="h1">读出第 {{ idx + 1 }} / {{ bank.length }} 句</text>
     <text class="sub">先听示范，再录音评测；也可以听读参与</text>
 
@@ -162,12 +162,16 @@ async function listenParticipate() {
   }
 }
 
-function toggleRecord() {
+async function toggleRecord() {
   const r = getRecorder()
   if (recording.value) {
     r.stop()
     return
   }
+  const { ensureRecordPermission } = await import('@/utils/privacy')
+  const ok = await ensureRecordPermission('口语评测需要使用麦克风，请在设置中允许录音权限。')
+  if (!ok) return
+
   stopSpeakEnglish()
   demoPlaying.value = false
   recErr.value = false

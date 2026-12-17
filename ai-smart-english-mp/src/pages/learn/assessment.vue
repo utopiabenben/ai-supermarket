@@ -1,8 +1,8 @@
 <template>
   <view class="page">
-    <text class="chip">能力测评</text>
-    <text class="h1">{{ levelId }} 初筛</text>
-    <text class="sub">答完会给出建议等级，并生成一周任务</text>
+    <text class="hello">英语测评</text>
+    <text class="h1">能力测评 · {{ levelId }}</text>
+    <text class="sub">了解学生英语水平，并生成一周任务</text>
 
     <view v-if="!done" class="card">
       <text class="progress">第 {{ idx + 1 }} / {{ items.length }} 题</text>
@@ -105,12 +105,19 @@ function goHome() {
 </script>
 
 <style scoped>
+.hello {
+  display: block;
+  color: #347da6;
+  font-weight: 600;
+  font-size: 26rpx;
+  margin-bottom: 6rpx;
+}
 .progress {
   display: block;
   margin-bottom: 12rpx;
   font-size: 24rpx;
   font-weight: 800;
-  color: #1f5f9a;
+  color: #347da6;
 }
 .q-row {
   display: flex;

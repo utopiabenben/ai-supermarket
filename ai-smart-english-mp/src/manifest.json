@@ -1,9 +1,9 @@
 {
-    "name" : "AI Smart English",
+    "name" : "AI英语无痛学习库",
     "appid" : "wxa7ce01371234dd64",
-    "description" : "AI Smart English 微信小程序（uni-app）",
-    "versionName" : "0.1.0",
-    "versionCode" : "100",
+    "description" : "AI英语无痛学习库微信小程序（uni-app）",
+    "versionName" : "1.0.0",
+    "versionCode" : "1000",
     "transformPx" : false,
     /* 5+App特有相关 */
     "app-plus" : {
@@ -41,15 +41,16 @@
     "mp-weixin" : {
         "appid" : "wxa7ce01371234dd64",
         "setting" : {
-            "urlCheck" : false,
+            "urlCheck" : true,
             "es6" : true,
             "minified" : true
         },
         "usingComponents" : true,
         "lazyCodeLoading" : "requiredComponents",
+        "__usePrivacyCheck__" : true,
         "permission" : {
             "scope.record" : {
-                "desc" : "用于歌曲跟唱时录制你的声音并评分"
+                "desc" : "用于口语练习与歌曲乐园时录制声音并评分"
             }
         },
         "requiredPrivateInfos" : []

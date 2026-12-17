@@ -9,13 +9,13 @@
     {
       "path": "pages/home/home",
       "style": {
-        "navigationBarTitleText": "首页"
+        "navigationBarTitleText": "AI英语无痛学习库"
       }
     },
     {
       "path": "pages/learn/learn",
       "style": {
-        "navigationBarTitleText": "学习"
+        "navigationBarTitleText": "课本枢纽"
       }
     },
     {
@@ -45,13 +45,13 @@
     {
       "path": "pages/learn/report",
       "style": {
-        "navigationBarTitleText": "学习报告"
+        "navigationBarTitleText": "学习周报"
       }
     },
     {
       "path": "pages/parent/parent",
       "style": {
-        "navigationBarTitleText": "家长中心"
+        "navigationBarTitleText": "认知测评"
       }
     },
     {
@@ -63,7 +63,7 @@
     {
       "path": "pages/songs/list",
       "style": {
-        "navigationBarTitleText": "歌曲跟唱"
+        "navigationBarTitleText": "歌曲乐园"
       }
     },
     {
@@ -81,7 +81,7 @@
     {
       "path": "pages/learn/listen",
       "style": {
-        "navigationBarTitleText": "听力跟读"
+        "navigationBarTitleText": "听力练习"
       }
     },
     {
@@ -93,14 +93,20 @@
     {
       "path": "pages/learn/speaking",
       "style": {
-        "navigationBarTitleText": "口语跟读"
+        "navigationBarTitleText": "口语练习"
+      }
+    },
+    {
+      "path": "pages/legal/legal",
+      "style": {
+        "navigationBarTitleText": "协议"
       }
     }
   ],
   "globalStyle": {
     "navigationBarTextStyle": "black",
-    "navigationBarTitleText": "AI Smart English",
-    "navigationBarBackgroundColor": "#8fd4ff",
-    "backgroundColor": "#eef9ff"
+    "navigationBarTitleText": "AI英语无痛学习库",
+    "navigationBarBackgroundColor": "#96d7fa",
+    "backgroundColor": "#e8edf0"
   }
 }

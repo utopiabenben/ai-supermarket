@@ -1,9 +1,11 @@
 /**
- * 学习内容数据（从 H5 版 ai-smart-english 的 mock/levelContent.ts 与 mock/books.ts 迁移）。
- * 当前按等级 L1 提供；后续接入中台内容服务后可替换为远端数据。
+ * 内置学习内容包（词汇 / 听力课 / 口语句）。
+ * 绘本统一走 Storybooks 服务，不再内置 emoji 绘本。
  */
 
-export type LevelId = 'L1' | 'L2' | 'L3' | 'L4' | 'L5' | 'L6' | 'L7' | 'L8'
+import type { LevelId } from '@/types/learning'
+
+export type { LevelId }
 
 export type WordPair = {
   id: string
@@ -26,39 +28,6 @@ export type ListenLesson = {
     correctId: string
   }
 }
-
-export type SceneProp = { value: string; x: number; y: number; size: number }
-
-export type BookPage = {
-  text: string
-  cnHint: string
-  hotspotWords?: string[]
-  scene: {
-    sky: [string, string]
-    ground: string
-    sun?: boolean
-    clouds?: boolean
-    stars?: boolean
-    props: SceneProp[]
-  }
-}
-
-export type Book = {
-  contentId: string
-  title: string
-  subtitle: string
-  levelId: LevelId
-  coverEmoji: string
-  pages: BookPage[]
-  quiz: { questionId: string; prompt: string; options: string[]; correctIndex: number }
-}
-
-const p = (value: string, x: number, y: number, size: number): SceneProp => ({
-  value,
-  x,
-  y,
-  size,
-})
 
 export const WORD_BANK: Record<LevelId, WordPair[]> = {
   L1: [
@@ -241,161 +210,19 @@ export const LISTEN_LESSONS: ListenLesson[] = [
   },
 ]
 
-export const BOOKS: Book[] = [
-  {
-    contentId: 'book_animal_friends',
-    title: 'Animal Friends',
-    subtitle: '小狐狸找朋友',
-    levelId: 'L1',
-    coverEmoji: '🦊',
-    pages: [
-      {
-        text: 'Hello! I am Fox.',
-        cnHint: '你好！我是小狐狸。',
-        hotspotWords: ['Hello', 'Fox'],
-        scene: {
-          sky: ['#9ad8ff', '#e8f4ff'],
-          ground: '#8fd48a',
-          sun: true,
-          clouds: true,
-          props: [p('🦊', 48, 58, 88), p('🌼', 18, 72, 28), p('🌸', 78, 74, 26)],
-        },
-      },
-      {
-        text: 'Hello, cat!',
-        cnHint: '你好，小猫！',
-        hotspotWords: ['cat'],
-        scene: {
-          sky: ['#9ad8ff', '#fff6e8'],
-          ground: '#95d98f',
-          sun: true,
-          clouds: true,
-          props: [p('🦊', 28, 58, 78), p('🐱', 68, 56, 82), p('🧶', 52, 78, 24)],
-        },
-      },
-      {
-        text: 'Hello, dog!',
-        cnHint: '你好，小狗！',
-        hotspotWords: ['dog'],
-        scene: {
-          sky: ['#b6e7ff', '#ffe9d6'],
-          ground: '#9adb93',
-          sun: true,
-          clouds: true,
-          props: [p('🦊', 22, 58, 72), p('🐱', 42, 60, 70), p('🐶', 70, 54, 86), p('🦴', 82, 78, 22)],
-        },
-      },
-      {
-        text: 'Hello, bird!',
-        cnHint: '你好，小鸟！',
-        hotspotWords: ['bird'],
-        scene: {
-          sky: ['#89d2ff', '#dff3ff'],
-          ground: '#8fd48a',
-          sun: true,
-          clouds: true,
-          props: [p('🌳', 18, 48, 90), p('🐦', 55, 28, 48), p('🦊', 70, 60, 70)],
-        },
-      },
-      {
-        text: 'We play together.',
-        cnHint: '我们一起玩。',
-        scene: {
-          sky: ['#9ad8ff', '#ffe8f4'],
-          ground: '#8fd48a',
-          sun: true,
-          clouds: true,
-          props: [p('🦊', 22, 58, 70), p('🐱', 42, 60, 68), p('🐶', 62, 56, 72), p('🐦', 78, 30, 40), p('⚽', 50, 78, 30)],
-        },
-      },
-      {
-        text: 'We are friends!',
-        cnHint: '我们是好朋友！',
-        hotspotWords: ['friends'],
-        scene: {
-          sky: ['#ffd6f0', '#c9e8ff'],
-          ground: '#9adb93',
-          sun: true,
-          stars: true,
-          props: [p('💖', 50, 22, 42), p('🦊', 28, 58, 74), p('🐱', 50, 56, 74), p('🐶', 72, 58, 74)],
-        },
-      },
-    ],
-    quiz: {
-      questionId: 'book_animal_q1',
-      prompt: '故事里谁先说 Hello？',
-      options: ['Fox 小狐狸', 'Car 汽车', 'Cake 蛋糕'],
-      correctIndex: 0,
-    },
-  },
-  {
-    contentId: 'book_my_family',
-    title: 'My Family',
-    subtitle: '这是我的家',
-    levelId: 'L1',
-    coverEmoji: '🏠',
-    pages: [
-      {
-        text: 'This is my home.',
-        cnHint: '这是我的家。',
-        scene: {
-          sky: ['#87ceeb', '#fff1d6'],
-          ground: '#7ecf7a',
-          sun: true,
-          clouds: true,
-          props: [p('🏠', 50, 48, 110), p('🌳', 18, 52, 70), p('👧', 78, 62, 56)],
-        },
-      },
-      {
-        text: 'This is my mum.',
-        cnHint: '这是我的妈妈。',
-        hotspotWords: ['mum'],
-        scene: {
-          sky: ['#b7e4ff', '#ffe8f2'],
-          ground: '#efe0c8',
-          props: [p('🛋️', 50, 70, 70), p('👩', 42, 48, 78), p('👧', 62, 52, 64), p('💕', 52, 24, 30)],
-        },
-      },
-      {
-        text: 'This is my dad.',
-        cnHint: '这是我的爸爸。',
-        hotspotWords: ['dad'],
-        scene: {
-          sky: ['#b7e4ff', '#e8fff2'],
-          ground: '#efe0c8',
-          props: [p('👨', 38, 48, 80), p('👧', 60, 52, 64), p('⚽', 78, 72, 28)],
-        },
-      },
-      {
-        text: 'This is my family.',
-        cnHint: '这是我的家人。',
-        hotspotWords: ['family'],
-        scene: {
-          sky: ['#ffd9e8', '#c9e8ff'],
-          ground: '#efe0c8',
-          sun: true,
-          props: [p('👩', 28, 50, 70), p('👨', 48, 48, 74), p('👧', 68, 52, 66), p('🏠', 85, 30, 40)],
-        },
-      },
-      {
-        text: 'I love my family!',
-        cnHint: '我爱我的家人！',
-        scene: {
-          sky: ['#ffcce0', '#ffe9b0'],
-          ground: '#efe0c8',
-          stars: true,
-          props: [p('❤️', 50, 28, 48), p('👩', 30, 55, 68), p('👨', 50, 52, 72), p('👧', 70, 55, 66)],
-        },
-      },
-    ],
-    quiz: {
-      questionId: 'book_family_q1',
-      prompt: '故事最后一句是什么？',
-      options: ['I love my family!', 'I love my car!', 'I love cake!'],
-      correctIndex: 0,
-    },
-  },
-]
 
-/** 当前等级（后续接中台学习档案后由后端下发）。 */
-export const CURRENT_LEVEL: LevelId = 'L1'
+export function listenLessonsForLevel(levelId: LevelId): ListenLesson[] {
+  const list = LISTEN_LESSONS.filter((l) => l.levelId === levelId)
+  return list.length ? list : LISTEN_LESSONS.filter((l) => l.levelId === 'L1')
+}
+
+export function listenLessonByContentId(contentId: string): ListenLesson | null {
+  return LISTEN_LESSONS.find((l) => l.contentId === contentId) ?? null
+}
+
+/** 周计划第 1 / 第 2 次听力对应的 contentId */
+export function listenContentIdForDay(levelId: LevelId, which: 1 | 2): string {
+  const list = listenLessonsForLevel(levelId)
+  const lesson = list[which - 1] || list[0]
+  return lesson.contentId
+}
